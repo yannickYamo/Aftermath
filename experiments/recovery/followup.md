@@ -1,0 +1,9 @@
+# Frozen recovery check
+
+Before running, fix the moderate study's baseline, rule and candidate. Each controller runs from reset. Use 20 previously unused even ticks from 142 to 180. They interleave the balance pilot's odd ticks, so the result measures sensitivity to timing in one gait and cannot establish independent generalization. No parameter search or training. Three separate disturbances use the same schedule. The pilot motivated the 5 N pulse. The other two conditions probe moderate friction and latency between severity levels.
+
+At every timing under each controller, run clean once, then original and unchanged control for each condition. Require all comparison gates against that timing's clean run. An invalid triplet stops the study. Identical clean resets count once per controller. Never claim equal pre-event state across policies.
+
+Primary measure is six-second task completion under the existing rule. Compare each supervisor with baseline by paired wins and losses. Resample the 20 onset blocks together across all three conditions for percentile 95% intervals. The pre-existing zero-regression requirement remains. This study cannot promote the held candidate.
+
+Report sustained lean, confirmed stable progress, time to first confirmation, task completion after confirmation, falls and recovery after falls using frozen motion metrics. Report counts with denominators. Missing confirmation by six seconds is censored. Do not infer a causal recovery advantage from rates conditional on leaning, as each controller may destabilize on different trials. Report the joint event of loss, return and completion across all attempts too. A meaningful recovery claim requires further independent evidence, including uncertainty across trained models. Keep these timings out of future tuning.

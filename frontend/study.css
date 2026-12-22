@@ -1,0 +1,460 @@
+/* Each row shares the same ordered disturbance times. The symbols distinguish
+   changed outcomes when color is unavailable. */
+.policy-study {
+  font-variant-numeric: tabular-nums;
+}
+.policy-study strong {
+  color: var(--ink);
+}
+.policy-study h2 {
+  margin-top: 20px;
+}
+/* One aligned column per tested onset. Fixed-width counts share the grid
+   with the marks, while the heading counts the complete study. */
+.outcomes {
+  --mint: #5fd4c4;
+  --amber: #ffcb30;
+  --faint: #c2bcac;
+  --rule: #403e35;
+  --columns: 6.25rem minmax(0, 1fr) repeat(3, 3.1rem);
+  background: #1b1a16;
+  color: #efebe0;
+  margin: 14px 0;
+  padding: 12px clamp(10px, 2vw, 18px) 4px;
+  border-radius: 10px;
+  font: 500 12px/1.4 var(--mono);
+}
+.outcomes figcaption, .matrixKey, .lossFocus, .scoreline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+}
+.outcomes figcaption, .lossFocus, .scoreline {
+  justify-content: space-between;
+}
+.outcomes figcaption {
+  color: var(--faint);
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+}
+.outcomes figcaption span:first-child {
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: #efebe0;
+}
+.scoreline {
+  gap: 6px;
+  font: 550 14px/1.2 var(--sans);
+  padding-block: 14px;
+}
+.scoreline b {
+  display: inline-block;
+  margin-right: 3px;
+  vertical-align: middle;
+  font: 600 clamp(24px, 3.6vw, 34px)/1.1 var(--mono);
+  letter-spacing: -.055em;
+}
+.outcomes .plus { color: var(--mint); }
+.outcomes .minus { color: var(--amber); }
+.outcomes .strip, .matrixHead {
+  display: grid;
+  align-items: center;
+  grid-template-columns: var(--columns);
+  width: 100%;
+  text-align: right;
+  padding: 0;
+}
+.matrixHead {
+  color: var(--faint);
+  padding-block: 5px;
+}
+.matrixHead > :first-child,
+.outcomes .strip > :first-child {
+  text-align: left;
+}
+.matrixHead :nth-child(2) { text-align: center; }
+.outcomes .strip {
+  font: 550 13px var(--mono);
+  border-top: 1px solid var(--rule);
+  border-radius: 0;
+  min-height: 44px;
+}
+.outcomes .strip > :first-child {
+  font: 600 14px var(--sans);
+}
+.outcomes .strip b { font-weight: 750; }
+.outcomes .marks {
+  display: grid;
+  grid-template-columns: repeat(20, minmax(0, 1fr));
+  align-items: center;
+  height: 100%;
+  background: repeating-linear-gradient(90deg, #ffffff08 0 25%, transparent 25% 50%);
+}
+.outcomes [data-read] {
+  outline: 1px solid #efebe0;
+  outline-offset: 2px;
+}
+.matrixTime {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  column-gap: 12px;
+  color: var(--faint);
+}
+.matrixTime input {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  height: 44px;
+  accent-color: var(--mint);
+  cursor: ew-resize;
+}
+.matrixTime input:focus-visible { outline-color: #6cb6ff; }
+.matrixTime output { color: #efebe0; }
+@media (max-width: 580px) {
+  .matrixTime { grid-template-columns: 1fr; }
+  .matrixTime span { display: none; }
+  .matrixTime output { text-align: center; }
+  .matrixTime input { grid-row: 2; }
+}
+.matrixKey {
+  border-top: 1px solid var(--rule);
+  padding-top: 12px;
+  font-family: var(--sans);
+  font-size: 13px;
+}
+.matrixKey span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.outcomes i {
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  width: min(88%, 13px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--mint);
+}
+.outcomes .same {
+  width: min(65%, 7px);
+  border: 1px solid #aca699;
+  background: transparent;
+}
+.outcomes .both { background: #efebe0; }
+.outcomes .loss {
+  background: var(--amber);
+  border-radius: 1px;
+}
+.matrixKey i { width: 12px; }
+.matrixKey .same { width: 7px; }
+.outcomes .gain::before,
+.outcomes .gain::after,
+.outcomes .loss::before {
+  content: '';
+  grid-area: 1 / 1;
+  width: 64%;
+  height: 2px;
+  background: #141310;
+}
+.outcomes .gain::after {
+  width: 2px;
+  height: 64%;
+}
+.outcomes p {
+  font: 450 13px/1.4 var(--sans);
+  color: var(--faint);
+  margin-bottom: 10px;
+}
+.outcomes .lossFocus {
+  border-top: 1px solid var(--rule);
+  border-radius: 0;
+  color: var(--amber);
+  padding: 10px 0;
+  width: 100%;
+  text-align: left;
+}
+.outcomes button:is(:hover,:active,:focus-visible) {
+  background: #34322a;
+  box-shadow: inset 0 -2px var(--amber);
+}
+.outcomes button:focus-visible { outline-color: #6cb6ff; }
+.policy-study .verdict { font-size: 14px; }
+dialog:has(.policy-study) { width: min(95%, 760px); }
+@media (max-width: 640px) {
+  .outcomes { --columns: 4.25rem minmax(0, 1fr) repeat(3, 2.3rem); }
+  .outcomes .strip > :first-child { font-size: 12px; }
+  .scoreline b { display: block; }
+  .outcomes .gain::before, .outcomes .loss::before { height: 1px; }
+  .outcomes .gain::after { width: 1px; }
+}
+@media (max-width: 450px) {
+  .outcomes { --columns: minmax(0, 1fr) repeat(3, 2.6rem); }
+  .outcomes .marks {
+    grid-row: 2;
+    grid-column: 1/-1;
+    height: 20px;
+  }
+  .outcomes .strip { padding-block: 4px; }
+  .matrixHead :nth-child(2) { display: none; }
+  .matrixKey { gap: 6px 10px; }
+  .scoreline { font-size: 13px; }
+}
+.policy-study #followupFall,
+.policy-study .returnLink {
+  color: var(--teal);
+  background: var(--wash);
+  margin-block: 2px 10px;
+}
+.policy-study .losses button + button {
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+}
+dialog:has(.policy-study) {
+  scroll-padding-top: 52px;
+}
+@media (forced-colors: active) {
+  .outcomes i {
+    forced-color-adjust: none;
+    background: CanvasText;
+    border-color: CanvasText;
+  }
+  .outcomes .same:not(.both) { background: Canvas; }
+  .outcomes .gain::before, .outcomes .gain::after,
+  .outcomes .loss::before { background: Canvas; }
+}
+
+/* A common, zero-based length scale preserves the near-zero severe results. */
+#studies {
+  clear: both;
+  max-width: 100%;
+}
+#studies button {
+  min-width: 0;
+  padding-inline: clamp(6px, 2.5vw, 16px);
+}
+.rankings {
+  margin: 18px 0 10px;
+  font-size: 14px;
+}
+.rankings > :is(div, figcaption) {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 6em 1fr 4em 3em;
+  gap: 0.5em;
+  padding-block: 5px;
+  text-align: right;
+}
+.rankings figcaption {
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  font-weight: 600;
+}
+.rankings > :is(div, figcaption) > :first-child {
+  text-align: left;
+}
+.rankings .better {
+  color: var(--teal);
+}
+.rankings .worse {
+  color: #983f0b;
+  font-weight: 720;
+}
+.successTrack {
+  display: grid;
+  grid-template-columns: 1fr 3.6em;
+  align-items: center;
+  font-weight: 650;
+}
+.successTrack i {
+  display: block;
+  height: 11px;
+  border-radius: 3px;
+  background: var(--wash);
+}
+.successTrack i i {
+  background: var(--teal);
+}
+[data-controller='base'] .successTrack i i {
+  background: var(--ink);
+}
+.rankings p,
+#studyData p {
+  font-size: 13px;
+  margin: 6px 0 10px;
+}
+.verdict strong {
+  color: #913e09;
+}
+.studyActions,
+.filterCount {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.studyActions #exampleLoss {
+  margin: 0;
+}
+#exploreController,
+#exportTrials,
+.change-loss button {
+  background: var(--wash);
+  color: var(--teal);
+}
+#studyData {
+  border-bottom: 1px solid var(--line);
+}
+#studyData summary {
+  color: var(--teal);
+}
+.filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.filters label {
+  font-size: 13px;
+  font-weight: 650;
+}
+.filters select {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  padding-inline: 6px;
+  border: 1px solid #739692;
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 7px;
+}
+.filterCount {
+  justify-content: space-between;
+}
+.matchScroll {
+  max-height: min(45dvh, 410px);
+  overflow: auto;
+  margin-bottom: 14px;
+}
+.matchScroll table {
+  margin: 0;
+  border-spacing: 0;
+  text-align: right;
+  font-size: 14px;
+}
+.matchScroll tr > * {
+  padding: 7px 3px;
+  border-bottom: 1px solid var(--line);
+}
+.matchScroll thead th {
+  position: sticky;
+  top: 0;
+  background: var(--wash);
+}
+.matchScroll th:first-child {
+  text-align: left;
+}
+.matchScroll span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.9em;
+  font-weight: 500;
+}
+.change-loss,
+.change-loss button {
+  color: #913e09;
+  background: #fff1d7;
+}
+.change-loss button {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.change-gain {
+  color: var(--teal);
+}
+@media (max-width: 500px) {
+  .rankings,
+  .matchScroll table {
+    font-size: 12px;
+  }
+  .rankings > :is(div, figcaption) {
+    grid-template-columns: 5.5em 1fr 3.6em 2.8em;
+    gap: 4px;
+  }
+  .filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .filters label:first-child {
+    grid-column: 1/-1;
+  }
+  #studies button {
+    font-size: 13px;
+  }
+}
+
+/* Lead with the release decision and a concrete replay before the matrix.
+   Keep numbers aligned when a single trial needs extra decimal places. */
+.policy-study .studyVerdict p { margin: 6px 0 12px; text-wrap: pretty; }
+.policy-study .studyVerdict strong { color: var(--alert); }
+.studyActions:empty { display: none; }
+.studyActions > button { flex: 1 1 16rem; min-height: 44px; }
+#finish .pairPolicy { display: grid; text-align: left; gap: 2px; }
+#finish .pairPolicy span { font-size: 12px; color: var(--ink); }
+#finish .pairPolicy b { color: var(--teal); }
+#finish button[aria-pressed=true] .pairPolicy b { color: var(--gold); }
+#pairLead .pairCondition {
+  display: block;
+  margin-top: 6px;
+  font: 500 12px/1.45 var(--mono);
+  color: var(--muted);
+  text-wrap: pretty;
+}
+
+/* Keep the decision and timing matrix together. The secondary comparisons
+   open in place so the study, timing cursor and filters survive inspection. */
+.policy-study .cleanCheck tr > * {
+  border-bottom: 1px solid var(--rail);
+  padding-bottom: 8px;
+  color: var(--muted);
+}
+.policy-study .studyLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.policy-study .studyLinks :is(button, #driftLink) {
+  min-height: 44px;
+  flex: 1 1 11rem;
+  margin: 0;
+  font-size: 14px;
+  text-align: left;
+  color: var(--teal);
+  background: var(--wash);
+}
+.policy-study > details > summary {
+  min-height: 44px;
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+.policy-study #studyData {
+  border-bottom: 0;
+}
+@media (max-width: 410px) {
+  .policy-study .policy-grid th {
+    font-size: 11px;
+    word-break: normal;
+  }
+  .policy-study .policy-grid th:first-child {
+    width: auto;
+  }
+  .policy-study .policy-grid td {
+    min-width: 42px;
+  }
+  .policy-study .studyLinks button {
+    width: 100%;
+  }
+}

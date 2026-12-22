@@ -1,0 +1,230 @@
+{
+  "weights": [
+    1.1441164031159132,
+    0.5562254318967461,
+    0.09243899468332528
+  ],
+  "rule": [
+    1.15,
+    2,
+    0.04
+  ],
+  "recommendation": "Hold",
+  "cells": [
+    {
+      "scenario": "clean",
+      "policy": "base",
+      "n": 1,
+      "success": 1,
+      "at": 100,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.6506982827067331,
+      "low": 0,
+      "high": 1
+    },
+    {
+      "scenario": "clean",
+      "policy": "rule",
+      "n": 1,
+      "success": 1,
+      "at": 100,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.6506982827067331,
+      "low": 0,
+      "high": 1
+    },
+    {
+      "scenario": "clean",
+      "policy": "learned",
+      "n": 1,
+      "success": 1,
+      "at": 100,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.6465612537756261,
+      "low": 0,
+      "high": 1
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "n": 20,
+      "success": 0,
+      "at": 136,
+      "wins": 0,
+      "losses": 0,
+      "falls": 11,
+      "meanX": 0.13492613820472907,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "n": 20,
+      "success": 0,
+      "at": 138,
+      "wins": 0,
+      "losses": 0,
+      "falls": 9,
+      "meanX": 0.0947749565146,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "n": 20,
+      "success": 0,
+      "at": 96,
+      "wins": 0,
+      "losses": 0,
+      "falls": 10,
+      "meanX": 0.15736596423682042,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "n": 20,
+      "success": 1,
+      "at": 133,
+      "wins": 0,
+      "losses": 0,
+      "falls": 16,
+      "meanX": 0.11494531377798112,
+      "low": 0.008881219432873143,
+      "high": 0.23613589351256678
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "n": 20,
+      "success": 1,
+      "at": 80,
+      "wins": 1,
+      "losses": 1,
+      "falls": 10,
+      "meanX": 0.014641886377333737,
+      "low": 0.008881219432873143,
+      "high": 0.23613589351256678
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "n": 20,
+      "success": 0,
+      "at": 96,
+      "wins": 0,
+      "losses": 1,
+      "falls": 11,
+      "meanX": 0.15150019217211225,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "n": 20,
+      "success": 0,
+      "at": 99,
+      "wins": 0,
+      "losses": 0,
+      "falls": 19,
+      "meanX": 0.44865735429219306,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "n": 20,
+      "success": 0,
+      "at": 91,
+      "wins": 0,
+      "losses": 0,
+      "falls": 20,
+      "meanX": 0.45447174376893223,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "n": 20,
+      "success": 0,
+      "at": 112,
+      "wins": 0,
+      "losses": 0,
+      "falls": 19,
+      "meanX": 0.3631104840011594,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "n": 20,
+      "success": 0,
+      "at": 87,
+      "wins": 0,
+      "losses": 0,
+      "falls": 20,
+      "meanX": 0.2676331148185812,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "n": 20,
+      "success": 0,
+      "at": 110,
+      "wins": 0,
+      "losses": 0,
+      "falls": 20,
+      "meanX": 0.18927575053555404,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "n": 20,
+      "success": 0,
+      "at": 96,
+      "wins": 0,
+      "losses": 0,
+      "falls": 20,
+      "meanX": 0.2849296201171606,
+      "low": 0,
+      "high": 0.1611301254949332
+    }
+  ],
+  "totals": [
+    {
+      "policy": "base",
+      "n": 81,
+      "success": 2,
+      "worst": 0
+    },
+    {
+      "policy": "rule",
+      "n": 81,
+      "success": 2,
+      "worst": 0
+    },
+    {
+      "policy": "learned",
+      "n": 81,
+      "success": 1,
+      "worst": 0
+    }
+  ]
+}

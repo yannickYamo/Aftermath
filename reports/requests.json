@@ -1,0 +1,934 @@
+{
+  "node": "v22.22.0",
+  "hashes": {
+    "experiments/recovery/followup.json": "16ea399221c64f5f746e9be7459c4d281e74360eef95d585d9ad93f09b6bce71",
+    "experiments/recovery/followup.js": "913a6015ed57f03527341209260a4c82f43fae5e5050e1bdb2f2c0a9cf573a7d",
+    "experiments/evaluate.js": "d1bd46b706618fcc4cc526f09af80139edc0cba299bc6da89d310ab92c2154d8",
+    "experiments/local.js": "75450cfe9996a9629a9ab59c177ee7bcbd9b3d97f00e57e9d9d57ad0a65d22bb",
+    "frontend/runtime.js": "7d6cfe0d282a1a16afdb121b0f9d51a7f198ee5638dad3c58a5ed1276f95b959",
+    "frontend/comparison.js": "16209875f7a645c2e95904a0c7057ffa75410703f9f89859230515dea03cf9e7",
+    "frontend/replay.js": "6870981fcbd8415331faba5a934971c750a3d1f8d2c0668af11744889d820413",
+    "frontend/contract.js": "553dc5d775578e00e53451644914df1d325108ebde8decbfe3950a30d0a9b6e9",
+    "frontend/velstand.js": "a6de2da1733b3de036a434b031189f55c0104cf5a27ab18fb6d10a927c5cd6b1",
+    "frontend/motion-metrics.js": "056d653e035d49e458cdc29dad436fee045b935a9b4528a291447b4324cb963c",
+    "backend/assets.lock.json": "0448fa178c58679c19669c195713615f7e2f60b3aa79b71cee12597907815623",
+    "backend/runtime.lock.json": "7cafa91988d4342558bb08ae9fce4d5af45ba679b9ac0e915a654a03f5ffea48",
+    "reports/followup.json": "b950be5d4cde3f4d109c7bf2d04b75ecf4342d305cb6f8e055ff246b1d142a0d",
+    "backend/inspect.js": "6b33dab0acb077cd98a0b0c127bd861a7fb5c41b1b51b340ef3fde0eb7522cd2",
+    "experiments/recovery/method.js": "c3a86055b214d9cdad0a6007a0cd4f5e5856542da34435a50382011dedf86349",
+    "experiments/request/plan.json": "cd831501c1219e36fa33fc163a6331ec0e0ed5ba9388ddbb48d8e02f7ded3779",
+    "experiments/request/protocol.md": "ea1696f07bc848d61d21e610585c7308b9a688eceb5842298ba93a7599c68213",
+    "experiments/request/study.js": "c02fc75a3e5c5d8bde38936610a948cb9916b316902e20cd11fa557937fbc783",
+    "experiments/request/run.js": "94e31507120c85abb3d588cb38105b2fe508e2fde9a6aca6891121dfa3d501e8"
+  },
+  "plan": {
+    "version": 1,
+    "scenario": "delay",
+    "settings": {
+      "forceN": 5,
+      "friction": 0.3,
+      "lagTicks": 3
+    },
+    "speedMps": 0.2,
+    "discovery": [
+      {
+        "at": 158,
+        "fork": 249
+      },
+      {
+        "at": 168,
+        "fork": 254
+      },
+      {
+        "at": 174,
+        "fork": 285
+      },
+      {
+        "at": 176,
+        "fork": 254
+      },
+      {
+        "at": 180,
+        "fork": 274
+      }
+    ],
+    "prospective": [
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200
+    ],
+    "lastEligibleTick": 298,
+    "bootstrapSeed": 451206,
+    "draws": 10000
+  },
+  "weights": [
+    1.0424992215121165,
+    1.7064142422750592,
+    0.06332684352993966
+  ],
+  "summary": {
+    "discovery": {
+      "n": 5,
+      "triggered": 5,
+      "falls": {
+        "original": 5,
+        "alternative": 5,
+        "added": 0,
+        "removed": 0,
+        "deltaPp": 0
+      },
+      "completion": {
+        "original": 0,
+        "alternative": 0,
+        "added": 0,
+        "removed": 0,
+        "deltaPp": 0
+      }
+    },
+    "prospective": {
+      "n": 20,
+      "triggered": 13,
+      "falls": {
+        "original": 1,
+        "alternative": 1,
+        "added": 0,
+        "removed": 0,
+        "deltaPp": 0,
+        "timingIntervalPp": [
+          0,
+          0
+        ]
+      },
+      "completion": {
+        "original": 15,
+        "alternative": 14,
+        "added": 0,
+        "removed": 1,
+        "deltaPp": -5,
+        "timingIntervalPp": [
+          -15,
+          0
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "cohort": "discovery",
+      "at": 158,
+      "fork": 249,
+      "first": 251,
+      "action": 249,
+      "target": 250,
+      "tiltAtForkRad": 0.5462139569834021,
+      "fallShiftTicks": 0,
+      "original": {
+        "traceHash": "3bfba4e7b62123accb3434c33bb6231e89bf0dcff1fda6e671b149899fbfcbe6",
+        "x": 0.41816735924910875,
+        "y": -0.21923189687209188,
+        "fallAt": 257,
+        "success": false
+      },
+      "control": {
+        "traceHash": "3bfba4e7b62123accb3434c33bb6231e89bf0dcff1fda6e671b149899fbfcbe6",
+        "x": 0.41816735924910875,
+        "y": -0.21923189687209188,
+        "fallAt": 257,
+        "success": false
+      },
+      "alternative": {
+        "traceHash": "295cc3fed6736dc9c9ad58ba70ba4a8cbd18b51fcda86b100652fc3529ac1124",
+        "x": 0.42694521097654964,
+        "y": -0.23499926979684857,
+        "fallAt": 257,
+        "success": false
+      },
+      "artifactSha256": "9523bc4fd1b728868041b072df2bef111d6e6669ef50e0eda879082dc5b90a19"
+    },
+    {
+      "cohort": "discovery",
+      "at": 168,
+      "fork": 254,
+      "first": 256,
+      "action": 254,
+      "target": 255,
+      "tiltAtForkRad": 0.7255296848764979,
+      "fallShiftTicks": 0,
+      "original": {
+        "traceHash": "2b59cf3eb0885c4046994ed06f053d0ee8444c812772a2a02920e6b38db490ff",
+        "x": 0.1646019242706125,
+        "y": 0.5013628639220891,
+        "fallAt": 258,
+        "success": false
+      },
+      "control": {
+        "traceHash": "2b59cf3eb0885c4046994ed06f053d0ee8444c812772a2a02920e6b38db490ff",
+        "x": 0.1646019242706125,
+        "y": 0.5013628639220891,
+        "fallAt": 258,
+        "success": false
+      },
+      "alternative": {
+        "traceHash": "807356ef5970e8bee086308d2ac881b0e7ead8e8e376cd146dcdda3dcec4b846",
+        "x": 0.10675448291372905,
+        "y": 0.5198753884104295,
+        "fallAt": 258,
+        "success": false
+      },
+      "artifactSha256": "6eb5a04ed56ebd8e6a18e2bad244810c3d94017dbfff10918ed90b9da109e424"
+    },
+    {
+      "cohort": "discovery",
+      "at": 174,
+      "fork": 285,
+      "first": 287,
+      "action": 285,
+      "target": 286,
+      "tiltAtForkRad": 0.7334493177444711,
+      "fallShiftTicks": 0,
+      "original": {
+        "traceHash": "b10214910b370d74c1167202cbd2c4cc35911ec56de9bd7ca2e308bcaf4d0f30",
+        "x": 0.5745766801909162,
+        "y": -0.25913157064000103,
+        "fallAt": 295,
+        "success": false
+      },
+      "control": {
+        "traceHash": "b10214910b370d74c1167202cbd2c4cc35911ec56de9bd7ca2e308bcaf4d0f30",
+        "x": 0.5745766801909162,
+        "y": -0.25913157064000103,
+        "fallAt": 295,
+        "success": false
+      },
+      "alternative": {
+        "traceHash": "b132033f4d071b7957beef8d43c5991b3998a939a2a90b8b2edb5e7c66346b27",
+        "x": 0.5756421271802769,
+        "y": -0.25977180156882185,
+        "fallAt": 295,
+        "success": false
+      },
+      "artifactSha256": "0c3457758dbb3c931bf5008874829c5fc78a6c3de0e9b1e87a4a79e4239735b7"
+    },
+    {
+      "cohort": "discovery",
+      "at": 176,
+      "fork": 254,
+      "first": 256,
+      "action": 254,
+      "target": 255,
+      "tiltAtForkRad": 0.9721927396888639,
+      "fallShiftTicks": 0,
+      "original": {
+        "traceHash": "f0ea964c48561e4cd355f928c50a03039708f9e64a52a87f1b1c7a2c1dd002cd",
+        "x": 0.1097265753438926,
+        "y": -0.01056657161437639,
+        "fallAt": 256,
+        "success": false
+      },
+      "control": {
+        "traceHash": "f0ea964c48561e4cd355f928c50a03039708f9e64a52a87f1b1c7a2c1dd002cd",
+        "x": 0.1097265753438926,
+        "y": -0.01056657161437639,
+        "fallAt": 256,
+        "success": false
+      },
+      "alternative": {
+        "traceHash": "895237e93e17604acf6214012356af02e74afbd1e292e3a9d668814520df23b4",
+        "x": 0.11072701525663867,
+        "y": 0.006519132141087786,
+        "fallAt": 256,
+        "success": false
+      },
+      "artifactSha256": "bda0c62dfb1b7a39f8966b486f0147e82cfd3d2a21743ee9be0c844f8201a880"
+    },
+    {
+      "cohort": "discovery",
+      "at": 180,
+      "fork": 274,
+      "first": 276,
+      "action": 274,
+      "target": 275,
+      "tiltAtForkRad": 0.4449186699772985,
+      "fallShiftTicks": 0,
+      "original": {
+        "traceHash": "71bd66d840a012f5182f2d223a004568b9c6256071421cc9611b12c832259c68",
+        "x": 0.5624688065300211,
+        "y": -0.20390572658532707,
+        "fallAt": 284,
+        "success": false
+      },
+      "control": {
+        "traceHash": "71bd66d840a012f5182f2d223a004568b9c6256071421cc9611b12c832259c68",
+        "x": 0.5624688065300211,
+        "y": -0.20390572658532707,
+        "fallAt": 284,
+        "success": false
+      },
+      "alternative": {
+        "traceHash": "ee5e16832fe0b7c5418a9dea8549e79bd9e5404a79cbc1e6da37044da4e47b1d",
+        "x": 0.5698568825042838,
+        "y": -0.20845120363619044,
+        "fallAt": 284,
+        "success": false
+      },
+      "artifactSha256": "2165576fc0872e3abd465290c04dc97a837a9eff917759b80b491414cedb7446"
+    },
+    {
+      "cohort": "prospective",
+      "at": 181,
+      "fork": null,
+      "first": null,
+      "action": null,
+      "target": null,
+      "tiltAtForkRad": null,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "7112d38dbd7b8212d44fb6a6060dcdde72b40b17cc92f66e2f9ea3fff9fdcb5d",
+        "x": 0.4621146952861362,
+        "y": 0.10657238198908588,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "7112d38dbd7b8212d44fb6a6060dcdde72b40b17cc92f66e2f9ea3fff9fdcb5d",
+        "x": 0.4621146952861362,
+        "y": 0.10657238198908588,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "7112d38dbd7b8212d44fb6a6060dcdde72b40b17cc92f66e2f9ea3fff9fdcb5d",
+        "x": 0.4621146952861362,
+        "y": 0.10657238198908588,
+        "fallAt": null,
+        "success": true
+      },
+      "artifactSha256": "aa862e743eddf840e9dd14d6f08b0ee827013f0d2c17c468cc856c487e0ee437"
+    },
+    {
+      "cohort": "prospective",
+      "at": 182,
+      "fork": 287,
+      "first": 289,
+      "action": 287,
+      "target": 288,
+      "tiltAtForkRad": 0.5352452024830345,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "6ea96dfda29093672eccccb61c83a6f165c92a647ab2d918980b696fb647fe5a",
+        "x": 0.5763589528639481,
+        "y": 0.0024542257726899333,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "6ea96dfda29093672eccccb61c83a6f165c92a647ab2d918980b696fb647fe5a",
+        "x": 0.5763589528639481,
+        "y": 0.0024542257726899333,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "45ed3d7e2fcec4b8839c47d349f22a5e59f5ec5f85e1afca57a61b4db1ba64ea",
+        "x": 0.5759234656088026,
+        "y": -0.0016439102211167054,
+        "fallAt": null,
+        "success": true
+      },
+      "artifactSha256": "6cce20813cec0d757e1d2f5a8632ddb96383516570ee5334a765dd2fda6fc01b"
+    },
+    {
+      "cohort": "prospective",
+      "at": 183,
+      "fork": null,
+      "first": null,
+      "action": null,
+      "target": null,
+      "tiltAtForkRad": null,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "922c7185b2fc5a797ab3326e739803891252f7c1d9d14e78b3af1803a6ce9552",
+        "x": 0.46176795236514073,
+        "y": 0.13656070560346936,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "922c7185b2fc5a797ab3326e739803891252f7c1d9d14e78b3af1803a6ce9552",
+        "x": 0.46176795236514073,
+        "y": 0.13656070560346936,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "922c7185b2fc5a797ab3326e739803891252f7c1d9d14e78b3af1803a6ce9552",
+        "x": 0.46176795236514073,
+        "y": 0.13656070560346936,
+        "fallAt": null,
+        "success": true
+      },
+      "artifactSha256": "4eef4d1b241aae0cbdf2bb57558f16a16a24aa027e84c632e6876d0c9fe3f5c1"
+    },
+    {
+      "cohort": "prospective",
+      "at": 184,
+      "fork": null,
+      "first": null,
+      "action": null,
+      "target": null,
+      "tiltAtForkRad": null,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "d1619c66b88e50e0693bef38743296d03072004c48e2eee02e8b12330f95037f",
+        "x": 0.5179084324867663,
+        "y": 0.032348780433975495,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "d1619c66b88e50e0693bef38743296d03072004c48e2eee02e8b12330f95037f",
+        "x": 0.5179084324867663,
+        "y": 0.032348780433975495,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "d1619c66b88e50e0693bef38743296d03072004c48e2eee02e8b12330f95037f",
+        "x": 0.5179084324867663,
+        "y": 0.032348780433975495,
+        "fallAt": null,
+        "success": true
+      },
+      "artifactSha256": "7cdc472c692b2275df199c5b2aa36e33d28c2804b511c2c28323eacef33ac021"
+    },
+    {
+      "cohort": "prospective",
+      "at": 185,
+      "fork": 275,
+      "first": 277,
+      "action": 275,
+      "target": 276,
+      "tiltAtForkRad": 0.44176666748610516,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "c4a31e56870c9f73c8696c9b46e4c4db0dce95d7456c917f721a14099028329f",
+        "x": 0.5003229095329668,
+        "y": 0.03565244871393402,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "c4a31e56870c9f73c8696c9b46e4c4db0dce95d7456c917f721a14099028329f",
+        "x": 0.5003229095329668,
+        "y": 0.03565244871393402,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "1bde318a1ffee0e32b8cde61183e24e6e201892424be5626b28af0a91bf99370",
+        "x": 0.49050278230951133,
+        "y": 0.036275902662088355,
+        "fallAt": null,
+        "success": true
+      },
+      "artifactSha256": "5626ec3b2223f00e2222082886196db14490c6231eec6ed441c3903cd996a0f0"
+    },
+    {
+      "cohort": "prospective",
+      "at": 186,
+      "fork": null,
+      "first": null,
+      "action": null,
+      "target": null,
+      "tiltAtForkRad": null,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "341b52ca05ba27381c89afcda1ba0003cd4753d38a482fe8696ad95531ee0dd0",
+        "x": 0.5174730379409839,
+        "y": 0.04842699963240715,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "341b52ca05ba27381c89afcda1ba0003cd4753d38a482fe8696ad95531ee0dd0",
+        "x": 0.5174730379409839,
+        "y": 0.04842699963240715,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "341b52ca05ba27381c89afcda1ba0003cd4753d38a482fe8696ad95531ee0dd0",
+        "x": 0.5174730379409839,
+        "y": 0.04842699963240715,
+        "fallAt": null,
+        "success": true
+      },
+      "artifactSha256": "117d19ca9863f616dd2d1729599e56c306a1fc0bf182664e22b87086a2da1d8a"
+    },
+    {
+      "cohort": "prospective",
+      "at": 187,
+      "fork": null,
+      "first": null,
+      "action": null,
+      "target": null,
+      "tiltAtForkRad": null,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "81b63a1d9f3624699b36d554280ab24ec1abc410d04aae459fab55364a6c3b2e",
+        "x": 0.3428435039613254,
+        "y": 0.02963893787229504,
+        "fallAt": null,
+        "success": false
+      },
+      "control": {
+        "traceHash": "81b63a1d9f3624699b36d554280ab24ec1abc410d04aae459fab55364a6c3b2e",
+        "x": 0.3428435039613254,
+        "y": 0.02963893787229504,
+        "fallAt": null,
+        "success": false
+      },
+      "alternative": {
+        "traceHash": "81b63a1d9f3624699b36d554280ab24ec1abc410d04aae459fab55364a6c3b2e",
+        "x": 0.3428435039613254,
+        "y": 0.02963893787229504,
+        "fallAt": null,
+        "success": false
+      },
+      "artifactSha256": "b71ae7eaac0fcf8b0478d9cb101271598206c0ac0708410889fa37588204934b"
+    },
+    {
+      "cohort": "prospective",
+      "at": 188,
+      "fork": 285,
+      "first": 287,
+      "action": 285,
+      "target": 286,
+      "tiltAtForkRad": 0.5322454240106598,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "6b84e61f4bfc9322d380e6779b88f6898fc9f8172c441566c6768a65b48a4445",
+        "x": 0.42371435079202663,
+        "y": -0.01877629387126928,
+        "fallAt": null,
+        "success": false
+      },
+      "control": {
+        "traceHash": "6b84e61f4bfc9322d380e6779b88f6898fc9f8172c441566c6768a65b48a4445",
+        "x": 0.42371435079202663,
+        "y": -0.01877629387126928,
+        "fallAt": null,
+        "success": false
+      },
+      "alternative": {
+        "traceHash": "6b0f4b4c579583f007b225b4147a9cd4bb7ccdd6b9a3fbf96c8916f357931f83",
+        "x": 0.42473264518795095,
+        "y": -0.021636562969682242,
+        "fallAt": null,
+        "success": false
+      },
+      "artifactSha256": "7b1cf214455383a47971949ad026312f03bd764196c8263a84ab31e949b862b2"
+    },
+    {
+      "cohort": "prospective",
+      "at": 189,
+      "fork": 285,
+      "first": 287,
+      "action": 285,
+      "target": 286,
+      "tiltAtForkRad": 0.5065507814899697,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "a8b4699010561270ac774c5d3f6c6cbf229604059c8320fff0f4e29f0ce7ae14",
+        "x": 0.3313888575951388,
+        "y": 0.05747365568174738,
+        "fallAt": null,
+        "success": false
+      },
+      "control": {
+        "traceHash": "a8b4699010561270ac774c5d3f6c6cbf229604059c8320fff0f4e29f0ce7ae14",
+        "x": 0.3313888575951388,
+        "y": 0.05747365568174738,
+        "fallAt": null,
+        "success": false
+      },
+      "alternative": {
+        "traceHash": "eada898b208fdc7a1d15f096e12a644a1babbb0206fa51cba71729824c23bd25",
+        "x": 0.33679131566434073,
+        "y": 0.05778269622094745,
+        "fallAt": null,
+        "success": false
+      },
+      "artifactSha256": "a1142073c7b0c77458f130238d9c4c77da8d31f84980790b21c94eed58a43293"
+    },
+    {
+      "cohort": "prospective",
+      "at": 190,
+      "fork": null,
+      "first": null,
+      "action": null,
+      "target": null,
+      "tiltAtForkRad": null,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "b5336f5bd9cb9de1af4f4435e2e91173036742e8a10f0bc44be91ae86626c77b",
+        "x": 0.4836940067710012,
+        "y": 0.11510948617334153,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "b5336f5bd9cb9de1af4f4435e2e91173036742e8a10f0bc44be91ae86626c77b",
+        "x": 0.4836940067710012,
+        "y": 0.11510948617334153,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "b5336f5bd9cb9de1af4f4435e2e91173036742e8a10f0bc44be91ae86626c77b",
+        "x": 0.4836940067710012,
+        "y": 0.11510948617334153,
+        "fallAt": null,
+        "success": true
+      },
+      "artifactSha256": "2c875d009c73cfd0cbf1238dd2181c2a91b37726038499e09b85c81d3841f1f8"
+    },
+    {
+      "cohort": "prospective",
+      "at": 191,
+      "fork": 281,
+      "first": 283,
+      "action": 281,
+      "target": 282,
+      "tiltAtForkRad": 0.7194637841949562,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "3db2f19778724d76a9d1e46ec593d1b4a8d8df08b4b01e903afb60149d4b0553",
+        "x": 0.31403897540781384,
+        "y": 0.10274379727847026,
+        "fallAt": null,
+        "success": false
+      },
+      "control": {
+        "traceHash": "3db2f19778724d76a9d1e46ec593d1b4a8d8df08b4b01e903afb60149d4b0553",
+        "x": 0.31403897540781384,
+        "y": 0.10274379727847026,
+        "fallAt": null,
+        "success": false
+      },
+      "alternative": {
+        "traceHash": "bb35272d7fd7803982d188714c0abc117820268e8c4d98cf0af9ffe5a5c40cd5",
+        "x": 0.3265249083106113,
+        "y": 0.08911954081773367,
+        "fallAt": null,
+        "success": false
+      },
+      "artifactSha256": "5eefe30f136e5365d82748d72fe867b9f2c8e7d7b52a0dfa70cf067303d2e52a"
+    },
+    {
+      "cohort": "prospective",
+      "at": 192,
+      "fork": 277,
+      "first": 279,
+      "action": 277,
+      "target": 278,
+      "tiltAtForkRad": 0.6812838757642823,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "159a85e1bcee415d0a3acce39ae6dc8c321cf22b39d4da0769af4210335220e2",
+        "x": 0.6028164337196112,
+        "y": 0.02739480352505116,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "159a85e1bcee415d0a3acce39ae6dc8c321cf22b39d4da0769af4210335220e2",
+        "x": 0.6028164337196112,
+        "y": 0.02739480352505116,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "1958347177351eb5a8f16d6c27841a9564b47d33edb94b5a742bd3be4b10e60f",
+        "x": 0.6097462295425291,
+        "y": 0.012161017880725893,
+        "fallAt": null,
+        "success": true
+      },
+      "artifactSha256": "dbfba8f74aedb01f3bb12e7b6de9d487818a721df48b4d6def4b954a003d5a75"
+    },
+    {
+      "cohort": "prospective",
+      "at": 193,
+      "fork": 284,
+      "first": 286,
+      "action": 284,
+      "target": 285,
+      "tiltAtForkRad": 0.44821671276102226,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "fac81c29f1be129a77fec04ac104e6112760850a0aae2e7f85c810b79fcdf909",
+        "x": 0.5559150255224622,
+        "y": -0.0958294855575829,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "fac81c29f1be129a77fec04ac104e6112760850a0aae2e7f85c810b79fcdf909",
+        "x": 0.5559150255224622,
+        "y": -0.0958294855575829,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "19ed96e1d322ddea703b1716f21dceed763aa462958eaab0bcf897816030542a",
+        "x": 0.5552678658425506,
+        "y": -0.0994322984079713,
+        "fallAt": null,
+        "success": true
+      },
+      "artifactSha256": "147dea62fd99456b2f25518778d89050ed9aea04a50b8a72b37a1aa618668866"
+    },
+    {
+      "cohort": "prospective",
+      "at": 194,
+      "fork": 282,
+      "first": 284,
+      "action": 282,
+      "target": 283,
+      "tiltAtForkRad": 0.4924431219686275,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "f1acb4042237ccf5121b0828902168ca8c22c69862fa6e52a76fda388a8d7a42",
+        "x": 0.47765274726105056,
+        "y": -0.04625743017313452,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "f1acb4042237ccf5121b0828902168ca8c22c69862fa6e52a76fda388a8d7a42",
+        "x": 0.47765274726105056,
+        "y": -0.04625743017313452,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "5933d0aa49f64d9b11ef57cfd4f969c3f5d2b8a9836129f658a8b5bf1d33ffac",
+        "x": 0.47995982549876104,
+        "y": -0.05236908766641076,
+        "fallAt": null,
+        "success": true
+      },
+      "artifactSha256": "776eacaa3665d0da414126894b84cad1e287a4d105dd956ff3a63b8f4d589ca3"
+    },
+    {
+      "cohort": "prospective",
+      "at": 195,
+      "fork": 281,
+      "first": 283,
+      "action": 281,
+      "target": 282,
+      "tiltAtForkRad": 0.5494604146980085,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "069bd09aa6a6d8b1cbe39f4eae1898fb7267f6dfa53449f75ddf2317f245d0bc",
+        "x": 0.4530794943956395,
+        "y": 0.03370855025433913,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "069bd09aa6a6d8b1cbe39f4eae1898fb7267f6dfa53449f75ddf2317f245d0bc",
+        "x": 0.4530794943956395,
+        "y": 0.03370855025433913,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "bc80559d62c7464857a7f10558db62ebb27871b875240b7bc02bbbb933c916ff",
+        "x": 0.4448806542751486,
+        "y": 0.034247991409921505,
+        "fallAt": null,
+        "success": false
+      },
+      "artifactSha256": "8c61b33bf483e62e527d7ffb1f85b8f210ae75f693b9e8e82924a2c296f3fe98"
+    },
+    {
+      "cohort": "prospective",
+      "at": 196,
+      "fork": 281,
+      "first": 283,
+      "action": 281,
+      "target": 282,
+      "tiltAtForkRad": 0.6630569000473934,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "baa6e142f9c2e56956671e0db243d85cb6861105cd9e328209d871b8ff107830",
+        "x": 0.5207509709308444,
+        "y": 0.11312610570087353,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "baa6e142f9c2e56956671e0db243d85cb6861105cd9e328209d871b8ff107830",
+        "x": 0.5207509709308444,
+        "y": 0.11312610570087353,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "ff288415c0026583218a72c0bc4af6212d6408c1b73b153fbba2ada59fde2ea2",
+        "x": 0.516067993245354,
+        "y": 0.1123678087543083,
+        "fallAt": null,
+        "success": true
+      },
+      "artifactSha256": "cf8afcc194f122385b2a05d0172299879f8fdae0db83ce15a3c60b0117898209"
+    },
+    {
+      "cohort": "prospective",
+      "at": 197,
+      "fork": 281,
+      "first": 283,
+      "action": 281,
+      "target": 282,
+      "tiltAtForkRad": 0.48432836137184954,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "47326e8633d3e66dc1d6d4a4681333aa907024c0320e823cdfa2f342bd0deebe",
+        "x": 0.5849073135700611,
+        "y": 0.045479129742899235,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "47326e8633d3e66dc1d6d4a4681333aa907024c0320e823cdfa2f342bd0deebe",
+        "x": 0.5849073135700611,
+        "y": 0.045479129742899235,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "efefd819de47d6514297cdf9b208258a14f65c6853f9ba5fe515be39961bff81",
+        "x": 0.5980487106101264,
+        "y": 0.04740228607175073,
+        "fallAt": null,
+        "success": true
+      },
+      "artifactSha256": "424e8e447d52961daf7a9def0ffc6c44b514f423e437535235552206d7fb425b"
+    },
+    {
+      "cohort": "prospective",
+      "at": 198,
+      "fork": 285,
+      "first": 287,
+      "action": 285,
+      "target": 286,
+      "tiltAtForkRad": 0.431581857743567,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "323fc9a4d8fba2e63fb7eae0cffe375e306a0d12ecc1d9aae68b44fe46705341",
+        "x": 0.5000222164420629,
+        "y": -0.054275001188994254,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "323fc9a4d8fba2e63fb7eae0cffe375e306a0d12ecc1d9aae68b44fe46705341",
+        "x": 0.5000222164420629,
+        "y": -0.054275001188994254,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "8aa655d36a11399f1b33da7be0b8a55195e3eab28af2c6aa1abe58775db25184",
+        "x": 0.5002242522394132,
+        "y": -0.053750167158498605,
+        "fallAt": null,
+        "success": true
+      },
+      "artifactSha256": "9fdcb80848d4d6ecb4c4c3bc21c983d89b082faf62425732dc9fbd51cb2fbeb2"
+    },
+    {
+      "cohort": "prospective",
+      "at": 199,
+      "fork": null,
+      "first": null,
+      "action": null,
+      "target": null,
+      "tiltAtForkRad": null,
+      "fallShiftTicks": null,
+      "original": {
+        "traceHash": "fc89f2e3e061c7536f3c5d902548d06ae5f96917e0125e7f5744a7b6a4ca2fed",
+        "x": 0.47959051698478694,
+        "y": -0.006614476864054194,
+        "fallAt": null,
+        "success": true
+      },
+      "control": {
+        "traceHash": "fc89f2e3e061c7536f3c5d902548d06ae5f96917e0125e7f5744a7b6a4ca2fed",
+        "x": 0.47959051698478694,
+        "y": -0.006614476864054194,
+        "fallAt": null,
+        "success": true
+      },
+      "alternative": {
+        "traceHash": "fc89f2e3e061c7536f3c5d902548d06ae5f96917e0125e7f5744a7b6a4ca2fed",
+        "x": 0.47959051698478694,
+        "y": -0.006614476864054194,
+        "fallAt": null,
+        "success": true
+      },
+      "artifactSha256": "bb77d11f4179391020cb25417ea6a58a264f74a72c7e673838e0590bce8f5771"
+    },
+    {
+      "cohort": "prospective",
+      "at": 200,
+      "fork": 270,
+      "first": 272,
+      "action": 270,
+      "target": 271,
+      "tiltAtForkRad": 0.4172846762027243,
+      "fallShiftTicks": 2,
+      "original": {
+        "traceHash": "9c9b31f11ba4c34ec555feb22b5b353789acde8b12e6474eacddf15f1ca1650a",
+        "x": 0.29527214890854886,
+        "y": 0.3125095340865809,
+        "fallAt": 282,
+        "success": false
+      },
+      "control": {
+        "traceHash": "9c9b31f11ba4c34ec555feb22b5b353789acde8b12e6474eacddf15f1ca1650a",
+        "x": 0.29527214890854886,
+        "y": 0.3125095340865809,
+        "fallAt": 282,
+        "success": false
+      },
+      "alternative": {
+        "traceHash": "153357d3af85c1ba495a82acbf7a04a0d3a8d0653b1b6472ce52a57de2017966",
+        "x": 0.282910112760791,
+        "y": 0.3204602378016441,
+        "fallAt": 284,
+        "success": false
+      },
+      "artifactSha256": "f53ab7a9f37c012e2b38f1c3c522e77af90fc62357f1d46cd02213d9de9c7c7b"
+    }
+  ]
+}

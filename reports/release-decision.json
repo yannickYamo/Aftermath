@@ -1,0 +1,351 @@
+{
+  "version": 1,
+  "decision": "Hold",
+  "recommendation": "Keep VelStand. Investigate lost walks before testing a new controller on fresh timings.",
+  "reasons": [
+    "The candidate lost 7 walks the baseline completed.",
+    "Completion dropped under side push and sensor lag."
+  ],
+  "gates": [
+    {
+      "id": "beatsControls",
+      "label": "Beat all three controls",
+      "passed": true
+    },
+    {
+      "id": "coverage",
+      "label": "Finish at least once in every condition",
+      "passed": true
+    },
+    {
+      "id": "preserved",
+      "label": "Keep every baseline success",
+      "passed": false
+    },
+    {
+      "id": "completion",
+      "label": "Match or improve completion in each condition",
+      "passed": false
+    },
+    {
+      "id": "falls",
+      "label": "Avoid extra falls in each condition",
+      "passed": true
+    }
+  ],
+  "studies": {
+    "moderate": {
+      "n": 81,
+      "base": {
+        "completed": 42,
+        "falls": 0
+      },
+      "candidate": {
+        "completed": 48,
+        "falls": 0
+      },
+      "wins": 13,
+      "losses": 7,
+      "worst": {
+        "base": [
+          "slip"
+        ],
+        "candidate": [
+          "delay"
+        ]
+      },
+      "slices": [
+        {
+          "scenario": "clean",
+          "n": 1,
+          "base": {
+            "completed": 1,
+            "falls": 0
+          },
+          "candidate": {
+            "completed": 1,
+            "falls": 0
+          },
+          "wins": 0,
+          "losses": 0
+        },
+        {
+          "scenario": "push",
+          "n": 20,
+          "base": {
+            "completed": 14,
+            "falls": 0
+          },
+          "candidate": {
+            "completed": 12,
+            "falls": 0
+          },
+          "wins": 0,
+          "losses": 2
+        },
+        {
+          "scenario": "delay",
+          "n": 20,
+          "base": {
+            "completed": 7,
+            "falls": 0
+          },
+          "candidate": {
+            "completed": 5,
+            "falls": 0
+          },
+          "wins": 2,
+          "losses": 4
+        },
+        {
+          "scenario": "slip",
+          "n": 20,
+          "base": {
+            "completed": 1,
+            "falls": 0
+          },
+          "candidate": {
+            "completed": 11,
+            "falls": 0
+          },
+          "wins": 10,
+          "losses": 0
+        },
+        {
+          "scenario": "combined",
+          "n": 20,
+          "base": {
+            "completed": 19,
+            "falls": 0
+          },
+          "candidate": {
+            "completed": 19,
+            "falls": 0
+          },
+          "wins": 1,
+          "losses": 1
+        }
+      ],
+      "replays": [
+        {
+          "scenario": "push",
+          "at": 129,
+          "index": 35
+        },
+        {
+          "scenario": "push",
+          "at": 130,
+          "index": 37
+        },
+        {
+          "scenario": "delay",
+          "at": 89,
+          "index": 45
+        },
+        {
+          "scenario": "delay",
+          "at": 116,
+          "index": 43
+        },
+        {
+          "scenario": "delay",
+          "at": 124,
+          "index": 39
+        },
+        {
+          "scenario": "delay",
+          "at": 129,
+          "index": 41
+        },
+        {
+          "scenario": "combined",
+          "at": 69,
+          "index": 47
+        }
+      ],
+      "interval": {
+        "n": 80,
+        "deltaPp": 7.5,
+        "lowPp": -2.5,
+        "highPp": 16.25
+      },
+      "controls": {
+        "matched": null,
+        "total": 324
+      }
+    },
+    "followup": {
+      "n": 60,
+      "base": {
+        "completed": 26,
+        "falls": 10
+      },
+      "candidate": {
+        "completed": 14,
+        "falls": 14
+      },
+      "wins": 7,
+      "losses": 19,
+      "worst": {
+        "base": [
+          "push"
+        ],
+        "candidate": [
+          "push",
+          "delay"
+        ]
+      },
+      "slices": [
+        {
+          "scenario": "push",
+          "n": 20,
+          "base": {
+            "completed": 4,
+            "falls": 2
+          },
+          "candidate": {
+            "completed": 4,
+            "falls": 2
+          },
+          "wins": 2,
+          "losses": 2
+        },
+        {
+          "scenario": "delay",
+          "n": 20,
+          "base": {
+            "completed": 8,
+            "falls": 8
+          },
+          "candidate": {
+            "completed": 4,
+            "falls": 12
+          },
+          "wins": 2,
+          "losses": 6
+        },
+        {
+          "scenario": "slip",
+          "n": 20,
+          "base": {
+            "completed": 14,
+            "falls": 0
+          },
+          "candidate": {
+            "completed": 6,
+            "falls": 0
+          },
+          "wins": 3,
+          "losses": 11
+        }
+      ],
+      "replays": [
+        {
+          "scenario": "push",
+          "at": 152,
+          "index": 57
+        },
+        {
+          "scenario": "push",
+          "at": 172,
+          "index": 71
+        },
+        {
+          "scenario": "delay",
+          "at": 142,
+          "index": 51
+        },
+        {
+          "scenario": "delay",
+          "at": 158,
+          "index": 61
+        },
+        {
+          "scenario": "delay",
+          "at": 168,
+          "index": 67
+        },
+        {
+          "scenario": "delay",
+          "at": 174,
+          "index": 77
+        },
+        {
+          "scenario": "delay",
+          "at": 176,
+          "index": 81
+        },
+        {
+          "scenario": "delay",
+          "at": 180,
+          "index": 85
+        },
+        {
+          "scenario": "slip",
+          "at": 142,
+          "index": 49
+        },
+        {
+          "scenario": "slip",
+          "at": 146,
+          "index": 53
+        },
+        {
+          "scenario": "slip",
+          "at": 148,
+          "index": 55
+        },
+        {
+          "scenario": "slip",
+          "at": 156,
+          "index": 59
+        },
+        {
+          "scenario": "slip",
+          "at": 162,
+          "index": 63
+        },
+        {
+          "scenario": "slip",
+          "at": 164,
+          "index": 65
+        },
+        {
+          "scenario": "slip",
+          "at": 170,
+          "index": 69
+        },
+        {
+          "scenario": "slip",
+          "at": 172,
+          "index": 73
+        },
+        {
+          "scenario": "slip",
+          "at": 174,
+          "index": 75
+        },
+        {
+          "scenario": "slip",
+          "at": 176,
+          "index": 79
+        },
+        {
+          "scenario": "slip",
+          "at": 178,
+          "index": 83
+        }
+      ],
+      "interval": {
+        "n": 60,
+        "deltaPp": -20,
+        "lowPp": -33.33333333333333,
+        "highPp": -6.666666666666666
+      },
+      "controls": {
+        "matched": 180,
+        "total": 180
+      }
+    }
+  }
+}

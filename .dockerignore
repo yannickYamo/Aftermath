@@ -1,0 +1,9 @@
+*
+!frontend/
+!backend/
+!experiments/
+!reports/
+!package*.json
+!build.js
+**/.pomeranian/
+**/__pycache__/

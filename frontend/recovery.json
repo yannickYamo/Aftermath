@@ -1,0 +1,322 @@
+{
+  "cells": [
+    {
+      "scenario": "clean",
+      "policy": "base",
+      "n": 1,
+      "success": 1,
+      "at": 100,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.6506982827067331,
+      "low": 0,
+      "high": 1
+    },
+    {
+      "scenario": "clean",
+      "policy": "rule",
+      "n": 1,
+      "success": 1,
+      "at": 100,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.6506982827067331,
+      "low": 0,
+      "high": 1
+    },
+    {
+      "scenario": "clean",
+      "policy": "prior",
+      "n": 1,
+      "success": 1,
+      "at": 100,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.6465612537756261,
+      "low": 0,
+      "high": 1
+    },
+    {
+      "scenario": "clean",
+      "policy": "candidate",
+      "n": 1,
+      "success": 1,
+      "at": 100,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.6168321609625459,
+      "low": 0,
+      "high": 1
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "n": 20,
+      "success": 14,
+      "at": 137,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.4865795102774787,
+      "low": 0.4810232237710205,
+      "high": 0.8545247260310062
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "n": 20,
+      "success": 14,
+      "at": 73,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.48123274294504864,
+      "low": 0.4810232237710205,
+      "high": 0.8545247260310062
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "n": 20,
+      "success": 13,
+      "at": 137,
+      "wins": 0,
+      "losses": 1,
+      "falls": 0,
+      "meanX": 0.4654811209741494,
+      "low": 0.43285051021946475,
+      "high": 0.8188104521320554
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "n": 20,
+      "success": 12,
+      "at": 120,
+      "wins": 0,
+      "losses": 2,
+      "falls": 0,
+      "meanX": 0.4543547351111221,
+      "low": 0.38657794231520604,
+      "high": 0.7811960325858073
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "n": 20,
+      "success": 1,
+      "at": 119,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.2863918194414266,
+      "low": 0.008881219432873143,
+      "high": 0.23613589351256678
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "n": 20,
+      "success": 1,
+      "at": 116,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.2538214575772083,
+      "low": 0.008881219432873143,
+      "high": 0.23613589351256678
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "n": 20,
+      "success": 0,
+      "at": 124,
+      "wins": 0,
+      "losses": 1,
+      "falls": 0,
+      "meanX": 0.22197248825499144,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "n": 20,
+      "success": 11,
+      "at": 119,
+      "wins": 10,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.4433859111353217,
+      "low": 0.34208200830759966,
+      "high": 0.741804979142907
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "n": 20,
+      "success": 7,
+      "at": 93,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.5317437749007234,
+      "low": 0.1811895478679446,
+      "high": 0.5671494897805353
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "n": 20,
+      "success": 5,
+      "at": 119,
+      "wins": 1,
+      "losses": 3,
+      "falls": 0,
+      "meanX": 0.4983272589166883,
+      "low": 0.11186005278940306,
+      "high": 0.4687050099580635
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "n": 20,
+      "success": 9,
+      "at": 119,
+      "wins": 6,
+      "losses": 4,
+      "falls": 0,
+      "meanX": 0.5108360056723581,
+      "low": 0.25819502085709295,
+      "high": 0.6579179916924003
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "n": 20,
+      "success": 5,
+      "at": 89,
+      "wins": 2,
+      "losses": 4,
+      "falls": 0,
+      "meanX": 0.4890667610425602,
+      "low": 0.11186005278940306,
+      "high": 0.4687050099580635
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "n": 20,
+      "success": 19,
+      "at": 95,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.624390520418119,
+      "low": 0.7638641064874331,
+      "high": 0.9911187805671267
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "n": 20,
+      "success": 19,
+      "at": 130,
+      "wins": 1,
+      "losses": 1,
+      "falls": 0,
+      "meanX": 0.6222777009337731,
+      "low": 0.7638641064874331,
+      "high": 0.9911187805671267
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "n": 20,
+      "success": 17,
+      "at": 137,
+      "wins": 0,
+      "losses": 2,
+      "falls": 0,
+      "meanX": 0.6215547065283343,
+      "low": 0.6395767041130426,
+      "high": 0.9476322080405041
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "n": 20,
+      "success": 19,
+      "at": 131,
+      "wins": 1,
+      "losses": 1,
+      "falls": 0,
+      "meanX": 0.6036639549609515,
+      "low": 0.7638641064874331,
+      "high": 0.9911187805671267
+    }
+  ],
+  "totals": [
+    {
+      "policy": "base",
+      "n": 81,
+      "success": 42,
+      "worst": 0.05
+    },
+    {
+      "policy": "rule",
+      "n": 81,
+      "success": 40,
+      "worst": 0.05
+    },
+    {
+      "policy": "prior",
+      "n": 81,
+      "success": 40,
+      "worst": 0
+    },
+    {
+      "policy": "candidate",
+      "n": 81,
+      "success": 48,
+      "worst": 0.25
+    }
+  ],
+  "comparisons": [
+    {
+      "policy": "base",
+      "wins": 13,
+      "losses": 7,
+      "delta": 0.075,
+      "low": -0.025,
+      "high": 0.1625
+    },
+    {
+      "policy": "rule",
+      "wins": 13,
+      "losses": 5,
+      "delta": 0.1,
+      "low": 0.0125,
+      "high": 0.175
+    },
+    {
+      "policy": "prior",
+      "wins": 15,
+      "losses": 7,
+      "delta": 0.1,
+      "low": 0,
+      "high": 0.2
+    }
+  ],
+  "recommendation": "Hold",
+  "weights": [
+    1.0424992215121165,
+    1.7064142422750592,
+    0.06332684352993966
+  ]
+}

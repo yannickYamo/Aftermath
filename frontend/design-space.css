@@ -1,0 +1,395 @@
+#designSpace {
+  container-type: inline-size;
+  font-variant-numeric: tabular-nums;
+}
+#designSpace h2 {
+  margin: 0 0 6px;
+}
+#designSpace p {
+  line-height: 1.4;
+}
+.designCompare,
+.designBrief {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+  gap: 12px;
+  align-items: center;
+  margin-top: 14px;
+}
+#designPick {
+  padding: 6px 12px 6px 0;
+}
+#designSpace > p {
+  margin-block: 8px 12px;
+}
+.designCompare {
+  border-block-start: 1px solid var(--line);
+  align-items: start;
+  gap: clamp(16px, 3cqw, 36px);
+  padding-block: 16px;
+}
+#designMatrix table {
+  width: 100%;
+  border-spacing: 3px;
+  border-collapse: separate;
+  margin-bottom: 6px;
+}
+#designMatrix caption {
+  text-align: left;
+  font-weight: 650;
+}
+#designMatrix :is(td, th) {
+  padding: 0;
+  text-align: center;
+  border: 0;
+  color: var(--muted);
+  font: 500 12px/1.7 var(--mono);
+}
+#designMatrix th:first-child {
+  width: 16%;
+  text-align: start;
+}
+#designMatrix button {
+  width: 100%;
+  min-height: 44px;
+  padding: 0;
+  background: var(--wash);
+  color: var(--teal);
+  font: 600 clamp(11px, 2.5cqw, 14px)/1.4 var(--mono);
+  border: 1px solid transparent;
+}
+#designMatrix button[data-excluded='true'] {
+  background: var(--instrument);
+  color: var(--alert);
+}
+#designMatrix button[data-pick='true'] {
+  color: var(--gold);
+}
+#designMatrix button[aria-pressed='true'] {
+  border-color: currentColor;
+}
+#designMatrix button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+#designMatrixKey {
+  color: var(--alert);
+}
+.designInspect {
+  min-width: 0;
+}
+#designCounts > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  margin-block: 3px;
+}
+#designCounts b {
+  min-width: 10ch;
+  color: var(--ink);
+}
+#designCounts span:last-child {
+  margin-left: auto;
+}
+#designReturn:disabled {
+  display: none;
+}
+#designPick small {
+  color: var(--gold);
+}
+#designPick strong {
+  display: block;
+  margin: 8px 0;
+  font: 760 clamp(24px, 4cqw, 34px)/1.1 var(--display);
+  font-stretch: 84%;
+}
+#designPick p {
+  margin: 7px 0 0;
+  font-size: 14px;
+}
+.designControls label {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  align-items: center;
+  font-size: 14px;
+}
+.designControls label span {
+  font: 550 12px var(--mono);
+  color: var(--teal);
+  text-align: right;
+}
+.designControls input[type='range'] {
+  width: 100%;
+  height: 40px;
+  margin: 0;
+  display: block;
+  cursor: ew-resize;
+}
+.designControls .designGuard {
+  justify-content: start;
+  gap: 9px;
+  cursor: pointer;
+  min-height: 44px;
+}
+.designGuard input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+}
+#designSpace .designNote,
+#designChart p {
+  font-size: 13px;
+}
+#designChart {
+  margin: 12px 0 0;
+  padding: 12px 14px;
+  background: var(--instrument);
+}
+#designChart figcaption,
+.designReading,
+.designActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+#designChart figcaption {
+  font-weight: 600;
+}
+#designChart figcaption span,
+.designKey,
+.designPlot {
+  color: var(--muted);
+  font: 500 12px/1.5 var(--mono);
+}
+.designPlot {
+  position: relative;
+  margin: 24px 9px 36px 40px;
+  height: clamp(144px, 25cqw, 198px);
+}
+.designPlot > div {
+  height: 100%;
+}
+.designY {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  text-indent: -40px;
+  line-height: 0;
+  border-bottom: 1px solid var(--line);
+}
+.designX {
+  position: absolute;
+  top: 100%;
+  padding-top: 9px;
+  transform: translateX(-50%);
+}
+#designMarks svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  color: var(--teal);
+}
+#designMarks {
+  position: absolute;
+  inset: 0;
+}
+#designMarks i,
+#designProbe::after {
+  width: 9px;
+  height: 9px;
+  border-radius: 100%;
+  background: var(--instrument);
+  border: 1.5px solid var(--muted);
+  position: absolute;
+  transform: translate(-50%, 50%);
+}
+#designMarks i.efficient {
+  background: var(--teal);
+  border-color: var(--teal);
+}
+#designMarks i.pick {
+  background: var(--gold);
+  border-color: var(--gold);
+  transform: translate(-50%, 50%) rotate(45deg);
+  border-radius: 0;
+}
+#designMarks i.excluded {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--alert);
+  font: 600 17px/9px var(--mono);
+  text-align: center;
+}
+#designMarks i.excluded::before {
+  content: '×';
+}
+#designProbe {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(var(--ink) 45%, transparent 45%) 0 0 / 1px 6px;
+}
+#designProbe::after {
+  content: '';
+  bottom: var(--finish);
+  width: 17px;
+  height: 17px;
+  box-sizing: border-box;
+  background: transparent;
+  border-color: var(--ink);
+}
+/* The input covers the plot. Thumb centers coincide with the two extreme samples. */
+#designPoint {
+  display: block;
+  appearance: none;
+  position: absolute;
+  top: -10px;
+  left: -8px;
+  width: calc(100% + 16px);
+  height: calc(100% + 20px);
+  cursor: ew-resize;
+  background: transparent;
+  padding: 0;
+  border: 0;
+  margin: 0;
+}
+#designPoint::-webkit-slider-thumb {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  background: transparent;
+}
+#designPoint::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  background: transparent;
+  border: 0;
+}
+.designKey {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+}
+.designKey span:first-child {
+  color: var(--gold);
+}
+.designKey span:nth-child(2) {
+  color: var(--teal);
+}
+#designCross {
+  color: var(--alert);
+}
+#designChart p,
+#designSample p {
+  margin: 5px 0 0;
+}
+#designSample strong {
+  font: 670 clamp(18px, 3cqw, 23px)/1.2 var(--display);
+}
+#designSample p:last-child {
+  color: var(--muted);
+  font-size: 13px;
+}
+#designSample p,
+#designCounts {
+  font-size: 14px;
+}
+#designCounts {
+  padding-top: 10px;
+}
+.designReplay {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+}
+.designReplay button {
+  min-width: 0;
+  min-height: 44px;
+}
+.designReplay label {
+  font-size: 14px;
+}
+.designReplay select {
+  margin-right: 6px;
+  min-height: 44px;
+}
+#designSpace button {
+  color: var(--teal);
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+}
+#designSpace button:enabled:hover {
+  background: var(--wash);
+  border-color: var(--teal);
+}
+#designSpace details,
+.designActions {
+  border-top: 1px solid var(--line);
+}
+#designSpace summary {
+  padding: 12px 0;
+  min-height: 44px;
+}
+#designSpace table {
+  table-layout: fixed;
+  text-align: left;
+}
+#designWalks caption {
+  text-align: left;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+#designWalks th:first-child {
+  width: 23%;
+}
+#designWalks :is(td, th) {
+  padding: 7px 2px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+#designWalks b {
+  display: block;
+}
+#designWalks span {
+  font: 500 12px/1.3 var(--mono);
+  color: var(--muted);
+}
+#designWalks .fall {
+  color: var(--alert);
+}
+#designWalks .pass {
+  color: var(--teal);
+}
+.designActions {
+  padding-top: 12px;
+}
+@container (max-width: 690px) {
+  .designCompare,
+  .designBrief {
+    grid-template-columns: 1fr;
+  }
+  #designChart {
+    padding: 10px;
+  }
+  #designSpace button {
+    padding-inline: 8px;
+  }
+}
+/* The matrix still has four targets at phone widths. Reserve the full
+   width for the result and allow an excluded count to wrap at the space. */
+#designSpace #designMatrix button {
+  padding: 3px 1px;
+}
+#designSpace #designMatrix [data-excluded='true'] {
+  font: 600 clamp(12px, 2.5cqw, 14px) / 1.25 var(--sans);
+  white-space: normal;
+}

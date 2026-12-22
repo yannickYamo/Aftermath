@@ -1,0 +1,549 @@
+/* Keep progress where the visitor is trying to act. The worker reports
+   phases, not a reliable completion percentage. */
+#labActions {
+  position: relative;
+  isolation: isolate;
+}
+#workState:not([hidden]) {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  gap: 12px;
+  color: var(--ink);
+  background: var(--instrument);
+  font: 560 14px/1.35 var(--mono);
+  border-top: 1px solid var(--line);
+}
+#workState i {
+  flex: none;
+  width: 24px;
+  height: 10px;
+  background: repeating-linear-gradient(115deg, transparent 0 3px, var(--gold) 3px 6px);
+}
+@media (prefers-reduced-motion: no-preference) {
+  #workState i { animation: prepare 850ms ease-in-out infinite alternate; }
+}
+#mobileFleet, #factoryShortcut { display: none; }
+main:not([data-tools],[data-factory],[data-run]) #intro[data-welcome] #factoryShortcut {
+  display: block;
+  grid-column: 1 / -1;
+  min-height: 44px;
+  margin-top: 4px;
+  padding: 6px 0;
+  text-align: left;
+  color: var(--teal);
+  background: transparent;
+  font: 590 14px/1.3 var(--sans);
+}
+#factoryShortcut:is(:hover,:focus-visible) { text-decoration: underline; text-underline-offset: 4px; }
+#releasePreview span:not(:last-child) { grid-template-columns: 7ch 1fr 5ch; }
+#evidence #releasePreview {
+  background: transparent;
+  padding-inline: 0;
+  text-align: left;
+  border-radius: 0;
+}
+#releasePreview span i i { background: var(--teal); }
+#releasePreview span + span i i { background: var(--gold); }
+#releasePreview strong { color: var(--ink); }
+#releasePreview:is(:hover,:focus-visible) strong { color: var(--teal); }
+
+/* One local question and one fleet decision. They use different evidence. */
+#nextDecision {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 4px;
+  border-block: 1px solid var(--line);
+  margin-block: 8px;
+}
+#evidence #nextDecision button {
+  color: var(--teal);
+  font: 630 14px/1.3 var(--sans);
+  background: transparent;
+  text-align: left;
+  border: 0;
+  padding: 9px 2px;
+  margin: 0;
+  min-height: 44px;
+  width: 100%;
+}
+#evidence #nextDecision #reviewFleet { color: var(--gold); }
+#nextDecision.slickDecision { border: 0; }
+#evidence #nextDecision.slickDecision #testWalkRule {
+  background: var(--wash);
+  box-shadow: inset 0 0 0 1px var(--teal);
+  text-align: center;
+  font-weight: 680;
+  padding-inline: 5px;
+}
+#nextDecision.slickDecision #testWalkRule small { color: inherit; }
+/* Compare first. Once the walks are paired, hand focus to the rule. */
+#evidence #nextDecision.slickDecision #testWalkRule:is(:not(:only-child),:hover,:focus-visible) {
+  color: var(--field);
+  background: var(--teal);
+}
+#evidence #nextDecision button:is(:hover,:focus-visible) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  background: var(--wash);
+}
+#nextDecision small {
+  display: block;
+  color: var(--muted);
+  font: 540 11px/1.3 var(--mono);
+  margin-bottom: 3px;
+}
+#intro:has(.responseOrder) h1 {
+  font-size: clamp(25px, 14cqi, 46px);
+  margin-block: 14px 10px;
+}
+.responseReadings, dialog article .modelTopic {
+  border-top: 1px solid var(--line);
+}
+.responseReadings summary, dialog article .modelTopic summary {
+  padding: 12px 0;
+  min-height: 44px;
+  font: 590 15px/1.4 var(--sans);
+  color: var(--teal);
+  cursor: pointer;
+}
+dialog article .modelTopic p { max-width: 68ch; }
+
+/* These actions share the same walk. Keep both on the same line before
+   the optional trace comparison, even when Lab tools are open. */
+#evidence .compareTools {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  margin-bottom: 6px;
+}
+#evidence .compareTools :is(#print, #openBlackBox) {
+  padding-inline: 3px;
+  text-align: center;
+}
+#evidence .compareTools #openBlackBox {
+  background: var(--wash);
+  border: 1px solid var(--line);
+}
+#evidence .compareTools #signals { grid-column: 1 / -1; }
+@media (min-width: 851px) and (max-height: 880px) {
+  #intro, aside { padding-block: 12px 6px; }
+  #intro > #offsets { margin-top: 10px; padding-top: 4px; }
+  #intro .responseOrder { margin: 10px 0 0; }
+  #intro .responseOrder p { margin: 4px 0 8px; }
+  aside:has(.moments, #test) #label { float: left; margin-right: 10px; }
+  aside:has(.moments, #test) #evidence .outcome { display: inline; margin: 0; }
+  #evidence h2 { margin-block: 5px; }
+  #evidence > p { margin-block: 4px 9px; }
+  #evidence .moments, #nextDecision { margin-block: 6px; }
+  #evidence #nextDecision button { padding-block: 6px; font-size: 13px; }
+  #nextDecision small { letter-spacing: 0; }
+  #evidence #releasePreview { margin-block: 14px 0; padding-block: 12px; }
+  #console #labActions nav button { min-height: 52px; }
+  #console .ruler { padding-block: 1px; min-height: 46px; }
+  /* Pay for the taller Explore target with plot margins on short screens. */
+  #console #plotNotes { padding-block: 0; }
+  #console #rail { margin-top: 0; }
+  #console .track { padding-bottom: 0; }
+}
+@media (min-width: 1151px) and (max-height: 880px) {
+  aside { padding-inline: clamp(16px, 1.4vw, 26px); }
+}
+/* Do not constrain the evidence to a fixed height. Zoomed text and an
+   expanded finding must remain readable at every width. */
+@media (min-width: 1151px), (max-width: 850px) {
+  #evidence .replayNotes:has(.investigation:not([open])) {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: stretch;
+    font-size: 13px;
+  }
+  #evidence .replayNotes .fallJump { padding-inline: 4px; }
+}
+@media (max-width: 850px) {
+  #intro[data-welcome] #mobileFleet {
+    display: block;
+    grid-column: 1/-1;
+    text-align: left;
+    background: transparent;
+    min-height: 44px;
+    color: var(--teal);
+    padding: 6px 0;
+    font: 590 14px/1.3 var(--sans);
+  }
+  #intro[data-welcome] #mobileFleet:hover { text-decoration: underline; }
+  #evidence #nextDecision button { padding-block: 6px; font-size: 13px; }
+  #nextDecision { margin-block: 4px; }
+  /* Let the page carry the fall, actions and expanded findings together. */
+  main:has(aside #test):has(#nextDecision) { grid-template-rows: auto minmax(264px,1fr) auto; }
+  aside:has(#test):has(#nextDecision) { overflow: visible; }
+  main:has(.moments):has(#nextDecision) { grid-template-rows: 284px minmax(264px,1fr) auto; }
+  main:has(.mixScores):has(.moments):has(#nextDecision) { grid-template-rows: 350px minmax(264px,1fr) auto; }
+}
+header #map span { white-space: nowrap; }
+@media (max-width: 480px) {
+  /* The insignia occupies the first 48 units of a 254-unit wordmark.
+     Preserve its accessible name and the full text on every action. */
+  header:not(:has(#runToggle[aria-pressed=true])) strong.brand {
+    width: 30px;
+    overflow: hidden;
+  }
+  header strong.brand svg { flex: none; }
+  header:not(:has(#runToggle[aria-pressed=true])) strong.brand svg {
+    width: calc(100% * 254 / 48);
+  }
+  header { padding-inline: 8px; gap: 4px; }
+  header #engineeringOpen, header #map { padding-inline: 5px; font-size: 12px; }
+}
+@media (max-width: 365px) {
+  header { padding-inline: 5px; gap: 2px; }
+  header:not(:has(#runToggle[aria-pressed=true])) strong.brand { width: 24px; }
+  header #engineeringOpen { padding-inline: 3px; font-size: 11px; }
+  header #map { font-size: 11px; padding-inline: 2px; }
+  header #runToggle { padding-inline: 3px; }
+  #nextDecision small { font-size: 10px; }
+  main:has(.moments):has(#nextDecision) { grid-template-rows: 308px minmax(264px,1fr) auto; }
+}
+
+/* One reading order from experiment to decision. The existing buttons
+   stay reachable at narrow widths without a second navigation rail. */
+@media (min-width: 921px) {
+  header:not(:has(#runToggle[aria-pressed=true])) :is(#experiment, #engineeringOpen, #map) {
+    background: transparent;
+    display: grid;
+    justify-items: start;
+    align-content: center;
+    border-width: 0 0 0 1px;
+    border-color: var(--line);
+    padding-inline: clamp(10px,1.5vw,26px);
+    gap: 3px;
+  }
+  header :is(#experiment, #engineeringOpen, #map) svg { display:none; }
+  header :is(#experiment, #engineeringOpen, #map)::before {
+    font: 540 11px/1.15 var(--mono);
+    letter-spacing: .055em;
+    color: var(--muted);
+  }
+  header #experiment::before { content: "01  /  WALK"; }
+  header #engineeringOpen::before { content: "02  /  EXPLORE"; }
+  header #map::before { content: "03  /  PUBLISHED"; }
+  header:not(:has(#runToggle[aria-pressed=true])) :is(#experiment, #engineeringOpen, #map):enabled:hover {
+    color: var(--teal);
+    background: var(--wash);
+  }
+  header #about { width: 44px; padding: 0; margin-inline-end: 6px; }
+  header #about span { display: none; }
+  header #about .icon { display: block; height: 20px; width: 20px; }
+}
+
+/* Leave all sampled values scrubbable. The plot starts at y=21 and the
+   button occupies its own 24 px strip plus the empty chart header. */
+#console #rail:has(.editEvent) { margin-top: 24px; }
+#rail:has(.editEvent) #scrub { top: 20px; height: 72px; }
+#rail:has(.editEvent) #scrub::-webkit-slider-thumb { height: 70px; }
+#rail:has(.editEvent) #scrub::-moz-range-thumb { height: 70px; }
+#rail .editEvent {
+  position: absolute;
+  top: -24px;
+  transform: translateX(-50%);
+  padding: 0 6px;
+  height: 44px;
+  min-height: 44px;
+  z-index: 1;
+  background: var(--instrument);
+  color: #ffb38b;
+  font: 630 12px/1 var(--sans);
+  border: 1px solid #935e43;
+  border-radius: 3px;
+  white-space: nowrap;
+  user-select: none;
+  touch-action: none;
+  cursor: grab;
+}
+#rail .editEvent::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 11px;
+  vertical-align: -1px;
+  margin-right: 5px;
+  background: radial-gradient(circle,currentColor 1px,transparent 1.3px) 0 0/4px 4px;
+}
+#rail .editEvent:is(:hover,:focus-visible,:active) {
+  background: #ffb38b;
+  color: var(--field);
+}
+#rail .editEvent:active { cursor: grabbing; z-index: 2; }
+#rail .eventHandles[data-drag]::before {
+  content: '';
+  position: absolute;
+  left: var(--onset);
+  top: 15px;
+  bottom: 23px;
+  border-left: 2px dashed var(--gold);
+  pointer-events: none;
+}
+main:is([data-preview],:has(#scrub:disabled)) .eventHandles { visibility: hidden; }
+dialog:has(#eventEditor) { --section: 'Edit event'; width: min(96%, 594px); }
+#eventEditor h2 { font-size: clamp(24px,4vw,34px); margin: 8px 0 14px; }
+#eventEditor :is(button,select,input) { min-height: 44px; }
+#eventEditor label { display: block; padding: 6px 0; font: 600 15px/1.4 var(--sans); }
+#eventEditor input[type=range] {
+  width: 100%;
+  display: block;
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  accent-color: var(--teal);
+}
+#eventEditor output { color: var(--teal); font: 530 14px var(--mono); float: right; }
+#eventEditor button { background: var(--wash); margin: 0 4px 5px 0; padding-inline: 12px; }
+#eventEditor button[aria-pressed=true] { color: var(--field); background: var(--teal); }
+#eventEditor #applyEvent { color: var(--field); background: var(--gold); font-weight: 700; }
+#eventEditor #applyEvent:disabled { opacity: .54; }
+#eventEditor p { font-size: 15px; color: var(--muted); margin: 6px 0 14px; }
+#eventFields { margin: 8px 0; padding-block: 10px; border-block: 1px solid var(--line); }
+#evidence .editHistory { display: flex; flex-wrap: wrap; gap: 0 10px; }
+#evidence .editHistory button {
+  min-height: 44px;
+  padding-inline: 3px;
+  color: var(--teal);
+  text-align: left;
+  font: 600 13px var(--sans);
+}
+#evidence .editHistory button:hover { text-decoration: underline; }
+@media (max-width: 530px) {
+  #eventEditor .pushDial { width: 136px; }
+  #rail .editEvent { font-size: 11px; padding-inline: 4px; }
+}
+#console :is(#traceLoop,#editTiming) {
+  min-height: 44px;
+  padding-inline: 5px;
+  color: var(--teal);
+  font: 650 13px var(--sans);
+}
+#console :is(#traceLoop,#editTiming):hover { text-decoration: underline; }
+main[data-tools] #traceLoop, #eventHint { display: none; }
+#console #plotNotes:has(#traceLoop:not([hidden])) #explore { margin-right: 0; }
+@media (min-width: 851px) {
+  #console .track:has(.editEvent) #eventHint { display: block; }
+  #console #slow { margin-left: auto; }
+  #console #slow[hidden] + #limit { margin-left: auto; }
+}
+@media (max-width: 530px) {
+  #console #plotNotes { justify-content: start; gap: 0 4px; }
+  #console #plotNotes :is(#slow,#limit) { font-size: 11px; margin-left: auto; }
+}
+#console #editTiming { color: #ffb38b; }
+
+#nextDecision:has(#trainRoute) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-flow: row;
+}
+#evidence #nextDecision #trainRoute:last-child:nth-child(3) {
+  grid-column: 1/-1;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+}
+
+/* A third route action and 44px timeline markers need room on short
+   laptops. Let the page grow with the rails rather than clip the result. */
+@media (min-width: 1151px) {
+  main:has(#trainRoute):not([data-tools]) {
+    height: auto;
+    min-height: max(626px, 100dvh - var(--header));
+    grid-template-rows: minmax(408px, 1fr) auto;
+  }
+}
+
+/* Lab tools reflows the mounted walk. Keep the camera, chart and event
+   buttons on one shared clock. Run and Factory own their own layouts. */
+main[data-tools]:not([data-run],[data-factory]):has(#labDesk) {
+  grid-template-columns: minmax(0, 1.1fr) minmax(390px, 1fr);
+  grid-template-rows: auto minmax(310px, auto) auto auto;
+  height: auto;
+  min-height: calc(100dvh - var(--header));
+  align-content: start;
+}
+main[data-run] #labDesk { display: none; }
+main[data-tools]:not([data-run],[data-factory]) #labDesk {
+    grid-area: 1/1/2/-1;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 20px;
+    padding: 10px var(--gutter);
+    border-bottom: 1px solid var(--line);
+    background: var(--instrument);
+}
+main[data-tools] #labSource { display: block; color: var(--muted); font: 500 12px/1.6 var(--mono); }
+main[data-tools] #labTime { color: var(--gold); font: 550 16px var(--mono); }
+main[data-tools] #labDesk [role=group] { display: flex; margin-left: auto; gap: 8px; }
+main[data-tools] #labDesk button { min-height: 44px; padding-inline: 16px; color: var(--muted); }
+main[data-tools] #labBackWalk, main[data-tools] #labDesk button:hover { color: var(--ink); background: var(--wash); }
+main[data-tools] #labDesk button[aria-pressed=true] { color: var(--teal); box-shadow: inset 0 -3px var(--teal); }
+main[data-tools]:not([data-run],[data-factory]) #stage { grid-area: 2/1; min-height: clamp(295px, 48dvh, 560px); }
+main[data-tools]:not([data-run],[data-factory]):has(#labDesk) aside {
+    display: block;
+    grid-area: 2/2;
+    overflow: visible;
+    padding: 16px var(--gutter);
+    margin: 0;
+    min-width: 0;
+}
+main[data-tools] #label, main[data-tools] #tools { display: none; }
+main[data-tools]:not([data-run],[data-factory]) #console { grid-area: 3/1/4/-1; }
+main[data-tools] #labActions { grid-template-columns: minmax(0,1fr); }
+main[data-tools]:not(:has([data-welcome])) #labActions nav { display: none; }
+main[data-tools] #labActions:has(#workState:not([hidden])) { min-height: 52px; }
+main[data-tools] #instruments:not([hidden]) { display: block; background: transparent; border: 0; }
+main[data-tools] #instruments p { margin: 0 0 12px; color: var(--muted); line-height: 1.4; }
+main[data-tools] #instruments #labDraft { color: var(--ink); }
+main[data-tools] #exports { background: transparent; justify-content: start; gap: 12px; }
+main[data-tools] #controlLoop {
+    padding: 10px;
+    width: 100%;
+    grid-template-columns: minmax(120px,1.65fr) repeat(3,minmax(0,1fr));
+}
+main[data-tools] #evidence :is(button,summary) { min-height: 44px; }
+main[data-tools] #evidence [aria-current=time] { text-decoration: underline; text-underline-offset: 4px; }
+main[data-tools] #evidence #strength { gap: 8px; background: transparent; border: 0; }
+main[data-tools] #evidence #strength::before { padding: 0; }
+main[data-tools] #evidence #strength button { margin: 0; text-align: center; }
+main[data-tools] #evidence #strength [aria-pressed=true] { box-shadow: inset 0 -3px var(--teal); }
+main[data-tools]:not([data-run],[data-factory]) #intro { display: none; }
+main[data-tools] #evidence > :is(#nextDecision,#releasePreview) { display: none; }
+main[data-tools=inspect] #evidence > :is(.displacement, .result, .traceScores, .outcome, .hypothesis, .finishLine) { display: none; }
+main[data-tools=adjust] #controlLoop, main[data-tools=adjust] #exports button { display: none; }
+main[data-tools=adjust] #evidence > :not(#strength,#timing,#timings,#pilot,#aimFault,.outcome,h2,#test,.mixInputs,.keptInputs,.hypothesis,.result) { display: none; }
+main[data-tools=adjust] #evidence .outcome:not(:has(#surfaceSettings)) { display: none; }
+main[data-tools=adjust] #evidence { display: flex; flex-direction: column; align-items: stretch; }
+main[data-tools=adjust] #evidence > :is(#strength,#timing,.mixInputs) { order: -1; margin-block: 10px; }
+main[data-tools=adjust] #evidence > :is(#timings,#pilot,#aimFault) { order: 1; }
+main[data-tools=adjust] #evidence #test { align-self: start; }
+main[data-tools=inspect]:not([data-run],[data-factory]) #exports, main[data-tools=inspect]:not([data-run],[data-factory]) #evidence > :is(#strength,#timing,#timings,#pilot,#aimFault,.displacement) { display: none; }
+main[data-tools=inspect]:not([data-run],[data-factory]) #intro {
+    grid-area: 4/1/5/-1;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(min(100%,320px),1fr));
+    text-align: start;
+    gap: 20px;
+    padding: 0 var(--gutter);
+    overflow: visible;
+    border: 0;
+}
+main[data-tools=inspect]:not([data-run],[data-factory]) #intro > :is(small,h1,p,#mobileFleet) { display: none; }
+main[data-tools=inspect]:not([data-run],[data-factory]) #intro > #offsets:not([hidden]) { display: block; margin-block: 20px; }
+main[data-tools=inspect]:not([data-run],[data-factory]) #intro:not(:has(.responseOrder,#offsets:not([hidden]))) { display: none; }
+
+/* Inspect pairs the camera with the measured signals. Keep comparison
+   evidence in its original rail and single-walk traces above the controls. */
+#gait { display: none; }
+main[data-tools=inspect] #instruments #gait:not([hidden]) {
+  display: block;
+  margin: 10px 0 0;
+  width: 100%;
+  max-width: none;
+  border: 0;
+  padding: 0;
+}
+main[data-tools=inspect] #controlLoop { height: auto; }
+main[data-tools=inspect]:has(#intro[data-welcome]) :is(#labGuide, #evidence > h2) { display: none; }
+main[data-tools=inspect] #gait figcaption {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}
+#gaitSignal, main[data-tools=inspect] #gait button {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 4px 8px;
+  font: 600 14px/1.25 var(--sans);
+  border-radius: 2px;
+}
+#gaitSignal { color: var(--ink); background: var(--wash); border: 1px solid var(--line); margin-right: auto; }
+#gait button:is(:hover,[aria-pressed=true]) { background: var(--wash); }
+main[data-tools=inspect] #gait .ankles {
+  justify-content: start;
+  gap: 4px 20px;
+  font: 500 13px/1.45 var(--mono);
+  margin: 6px 0 0;
+}
+#gait .ankles b { font: 550 14px var(--sans); }
+#gait .ankles output { color: var(--ink); font-weight: 600; }
+#gait .ankles time { margin-left: auto; }
+#gait .ankles span::before { width: 18px; height: 0; border-top: 2px solid var(--teal); background: none; border-radius: 0; }
+#gait .ankles span + span::before { border-color: var(--gold); border-top-style: dashed; }
+#gait[data-motor] .ankles span:first-child::before { border-top-style: dashed; }
+#gait[data-motor] .ankles span + span::before { border-top-style: solid; }
+#gait .chart { height: clamp(170px, 21dvh, 310px); }
+#gait .chart svg { margin: 0; max-height: none; }
+#gait .chart .spread { display: none; }
+#gait .chart .s0 { stroke: var(--teal); }
+#gait .chart .s1, #gait[data-motor] .chart .s0 { stroke: var(--gold); }
+#gait .chart polyline.s1 { stroke-dasharray: 5 3; }
+#gait .chart .appliedLine { fill: none; stroke: var(--teal); stroke-dasharray: 5 3; }
+#gait .chart .targetDot { stroke: var(--teal); }
+#gait .chart .cursor circle { fill: var(--field); stroke-width: 2; }
+#gait .chart .cursor line { stroke: var(--ink); }
+#gait .chart .grid { stroke: var(--line); stroke-dasharray: 2 4; }
+#gait .chart text { fill: var(--muted); font: 500 12px var(--mono); }
+#gait .chart .annotation { fill: var(--alert); }
+#gait .chart .onset { stroke: var(--alert); }
+main[data-tools=inspect] #console #rail { height: clamp(138px, 17dvh, 240px); }
+main[data-tools=inspect] #rail #scrub, #gaitTick { top: 0; height: 100%; touch-action: pan-y; }
+main[data-tools=inspect] #gait :is(polyline,.appliedLine),
+main[data-tools] #rail .series {
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}
+@media (max-width: 600px) {
+  main[data-tools=inspect] #gait .ankles { gap: 4px 10px; }
+  main[data-tools=inspect] #gait figcaption { gap: 0 6px; }
+  main[data-tools=inspect] #gait button { padding-inline: 4px; }
+}
+main[data-tools=export] #controlLoop, main[data-tools=export] #exports :is(label,select), main[data-tools=export] #evidence { display: none; }
+main[data-tools=export] #exports { display: grid; }
+main[data-tools=export] #exports button { background: var(--paper); color: var(--teal); padding: 14px; text-align: start; }
+main[data-tools=export] #exports button span { display: block; color: var(--ink); font: 500 14px/1.5 var(--sans); }
+main[data-tools=export] #exports button:hover { background: var(--wash); }
+main:has(#intro[data-welcome]) #labActions [data-case=slip]::before { content: 'Try'; }
+main:has(#intro[data-welcome]) #console #labActions [data-case=slip] .icon { display: none; }
+#tools[data-draft]::after { content: 'Draft'; font: 600 12px var(--mono); color: var(--gold); }
+@media (max-width: 850px) {
+  main[data-tools]:not([data-run],[data-factory]):has(#labDesk) {
+    grid-template-columns: minmax(0,1fr);
+    grid-template-rows: auto auto auto auto auto;
+  }
+  main[data-tools]:not([data-run],[data-factory]) #labDesk { gap: 8px; justify-content: space-between; }
+  main[data-tools] #labDesk [role=group] { width: 100%; }
+  main[data-tools] #labDesk [role=group] button { flex: 1; padding: 0; }
+  main[data-tools]:not([data-run],[data-factory]):has(#labDesk) #labBackWalk { padding-inline: 6px; }
+  main[data-tools] #labDesk > div:first-of-type { order: 1; width: 100%; }
+  main[data-tools] #labDesk [role=group] { order: 2; }
+  main[data-tools]:not([data-run],[data-factory]):has(#labDesk) #stage { grid-area: 3/1; min-height: clamp(260px,32dvh,360px); }
+  main[data-tools]:not([data-run],[data-factory]):has(#labDesk) aside { grid-area: 2/1; border-left: 0; }
+  main[data-tools]:not([data-run],[data-factory]):has(#labDesk) #console { grid-area: 4/1; }
+  main[data-tools]:not([data-run],[data-factory]):has(#labDesk) #intro { grid-area: 5/1; }
+  main[data-tools]:not([data-run],[data-factory]):has(#labDesk) #controlLoop { grid-template-columns: 1.6fr repeat(3,minmax(0,1fr)); padding: 8px 2px; gap: 4px; }
+}
+
+/* Motor instruments remain reachable from every Lab tools section. */
+main[data-tools] #labDesk #labMotors { color: var(--teal); background: var(--wash); }
+main[data-tools] #labDesk #labLoop { color: var(--ink); }
+main[data-tools] #labDesk :is(#labLoop,#labMotors):hover { box-shadow: inset 0 -2px currentColor; }
+@media (max-width: 600px) {
+  main[data-tools] #labDesk [role=group] { display: grid; grid-template-columns: repeat(6,minmax(0,1fr)); gap: 4px; }
+  main[data-tools] #labDesk [role=group] [data-lab] { grid-column: span 2; }
+  main[data-tools] #labDesk :is(#labLoop,#labMotors) { grid-column: span 3; }
+}

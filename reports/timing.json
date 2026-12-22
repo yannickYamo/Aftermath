@@ -1,0 +1,48 @@
+{
+  "scope": "Exploratory timing pair, excluded from controller scores",
+  "hz": 50,
+  "trials": [
+    {
+      "at": 100,
+      "first": 101,
+      "forceN": 4,
+      "durationMs": 100,
+      "original": {
+        "hash": "be321620e3e23ae97dc50bc6c7abb4d00eb4aa3a24e4764f855fb04abbc37e5f",
+        "fall": null,
+        "completed": true,
+        "forwardM": 0.46275617803304786,
+        "sidewaysM": -0.10397501313241207
+      },
+      "unchanged": "be321620e3e23ae97dc50bc6c7abb4d00eb4aa3a24e4764f855fb04abbc37e5f",
+      "without": {
+        "hash": "0944de73bd5f710a83d784cb698e29c5d64880366f7a4afe3a3fa0792627c00e",
+        "fall": null,
+        "completed": true,
+        "forwardM": 0.6506982827067331,
+        "sidewaysM": 0.01575919727601522
+      }
+    },
+    {
+      "at": 119,
+      "first": 120,
+      "forceN": 4,
+      "durationMs": 100,
+      "original": {
+        "hash": "09cffb3293a51bd809065c4d90d4d92c97d2fb2e36e2088e4fc03aacc219ee39",
+        "fall": null,
+        "completed": false,
+        "forwardM": 0.3038476667396581,
+        "sidewaysM": -0.15270915563810103
+      },
+      "unchanged": "09cffb3293a51bd809065c4d90d4d92c97d2fb2e36e2088e4fc03aacc219ee39",
+      "without": {
+        "hash": "7882915819e8f41aaed8169e44c00fcba1cb199c1d9d249338d780c793282d71",
+        "fall": null,
+        "completed": true,
+        "forwardM": 0.6506982827067331,
+        "sidewaysM": 0.01575919727601522
+      }
+    }
+  ]
+}

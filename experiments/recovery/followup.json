@@ -1,0 +1,13 @@
+{
+  "purpose": "Frozen evaluation only. Separate regaining stable progress from completing the task. No tuning or promotion on this schedule.",
+  "onsets": [142, 144, 146, 148, 150, 152, 154, 156, 158, 160, 162, 164, 166, 168, 170, 172, 174, 176, 178, 180],
+  "conditions": ["push", "slip", "delay"],
+  "settings": { "forceN": 5, "friction": 0.3, "lagTicks": 3 },
+  "weights": {
+    "base": null,
+    "rule": [1.15, 2, 0.04],
+    "candidate": [1.0424992215121165, 1.7064142422750592, 0.06332684352993966]
+  },
+  "bootstrapSeed": 241951,
+  "draws": 10000
+}

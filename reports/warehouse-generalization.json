@@ -1,0 +1,652 @@
+{
+  "route": [
+    [
+      0,
+      0
+    ],
+    [
+      0.29,
+      0.16
+    ],
+    [
+      0.59,
+      0.16
+    ],
+    [
+      0.88,
+      0
+    ]
+  ],
+  "training": "Clear floor",
+  "rounds": [
+    0,
+    1,
+    3,
+    5
+  ],
+  "policies": [
+    {
+      "speed": 0.2,
+      "gain": 0.6
+    },
+    {
+      "speed": 0.245,
+      "gain": 4.12
+    },
+    {
+      "speed": 0.25,
+      "gain": 4.047
+    },
+    {
+      "speed": 0.267,
+      "gain": 4.422
+    }
+  ],
+  "slices": [
+    {
+      "fault": "none",
+      "docks": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "starts": [
+        {
+          "seed": 8200,
+          "onset": null,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            481,
+            369,
+            363,
+            351
+          ],
+          "hashes": [
+            "36871306db42ace6745dfd9bb5b8f2ad77b033284acaaf3e1eb1478c9021e5d4",
+            "b6060c18d99b78cbf2e212a494ad0eec92a7bc1bd34ace825b969452ae2761d6",
+            "7c3b4b54df90a98cafdf775973fb300679b8b26587970dbb97bc28dcf986a401",
+            "5915658345bdfbf8b6cc05006e2b3ebf25ba6ff0a5dc655dc8154fe7c176a945"
+          ]
+        },
+        {
+          "seed": 8251,
+          "onset": null,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            461,
+            369,
+            369,
+            352
+          ],
+          "hashes": [
+            "6879ca2334f7aaa61e365d2a1d1592da678ccc4d658ee3a03fe2e7784932a1d6",
+            "fc441859abe8355f588b24322a59c560570d85d8a7a1ea384a15c755d81ab45e",
+            "c6ade933f5a763b1080937e9fd16e3db4268102c95e793cf1092278917524508",
+            "80ec86561315ce444a9c7a90ee4f54d7fe056ade8baf9481f2385f08bb1a9f4a"
+          ]
+        },
+        {
+          "seed": 8302,
+          "onset": null,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            497,
+            369,
+            362,
+            350
+          ],
+          "hashes": [
+            "5751b588451bc3a82687890b0ef46251b1ba86fa80ade96de1047d4b4dcb67d9",
+            "85b4ebad97dddd1d1c3ad9fd50a0a7498756d76981791d4276d524faee8b87a6",
+            "b1452aa0470695b8731406009c014c25f22be4aad37cfec12852e536244c9fef",
+            "903775df041d80903d39c69ddba247c76038788bacd368336c790b644d63a973"
+          ]
+        },
+        {
+          "seed": 8353,
+          "onset": null,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            481,
+            366,
+            360,
+            351
+          ],
+          "hashes": [
+            "72d10e215b565addf7f28330ae3735ec9687d62386b0873d47c7578b79ffd5ec",
+            "b79c4bd10382392b361cc6bc0aed6e9338adc0af2aea0906725590cfc7e56ecf",
+            "bce5033d155a42ae8ffaf1fc30b9ba6ff9caa53bae4c2d8047d2886b541419ab",
+            "dea2cfba2afd3a78b71084e428ad9dbfc17875fbdaf2c67166e49d6c80f5b2d2"
+          ]
+        },
+        {
+          "seed": 8404,
+          "onset": null,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            477,
+            367,
+            360,
+            348
+          ],
+          "hashes": [
+            "38350811f7a1c0665f11dd8157bb10e303617695e30284e57deb1439f643199e",
+            "7eee6ddda3a7f20c6094dcacbbe40d825210c522a559d42ac233dbeb0081f3c9",
+            "ba5ae487c0f371f841ca4baefa1e1ae66f4b7676ad8367d480cc7a1cd74dee56",
+            "c6878ebb3edb540f60c4cd7fe2d8bc07f134d76f56eda3f042e4c43dcb961356"
+          ]
+        }
+      ]
+    },
+    {
+      "fault": "push",
+      "docks": [
+        2,
+        5,
+        5,
+        5
+      ],
+      "starts": [
+        {
+          "seed": 8200,
+          "onset": 85,
+          "outcomes": [
+            "Fell",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            132,
+            350,
+            348,
+            338
+          ],
+          "hashes": [
+            "908276abac36167d17984f1aff930019da70f683044820a6d0fe41fd4daf0d12",
+            "8b18fc344c5be55f86b1a14eabd4373cf107f83d15a5394e90259d53983ca07a",
+            "2112e132aa093c2c14bd1d36c7397d4cd679718fd3e8d186a24f525b7a8f47bc",
+            "307e0f556dbf66ecbb680d6ae8beb3e51905caef5365311bbae14d6d5170f947"
+          ]
+        },
+        {
+          "seed": 8251,
+          "onset": 95,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            481,
+            340,
+            339,
+            325
+          ],
+          "hashes": [
+            "c74d7d5b4a45ab7114a2897f0bfc461ea4a1506eb7264f5670b09939b3fb2c6e",
+            "034d6454cf0ecc35df399fc3236021612835326055b8eff7b87ae188dfbfbc8d",
+            "a3bc3449b7057fb77f8373e8b358f7d0d1297f1fb17207787606d12de2d97f3a",
+            "e7faf363ae65935f9d5efd1155221eeba6188af4e05490fab2f865bf617a42db"
+          ]
+        },
+        {
+          "seed": 8302,
+          "onset": 105,
+          "outcomes": [
+            "Keep out",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            395,
+            377,
+            377,
+            343
+          ],
+          "hashes": [
+            "3c418a78ee7398fb3fd1dac154ccf309fbb7b1aeb9e9a40137f3a73e47589f34",
+            "3356497444f789a3be4050964d9bcf4935f9833244ccc93bcf7afa0e141286d9",
+            "b2418102a9b7cbca284b6daf73efdc288a1fad45d9c21b718ed6cc4afbca5265",
+            "220aff1e348ba1e6dc110282b1e662a43aa91729a42c5c65ea583cca911763c0"
+          ]
+        },
+        {
+          "seed": 8353,
+          "onset": 115,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            483,
+            352,
+            359,
+            357
+          ],
+          "hashes": [
+            "ff8b0e234e49b91524e133b50a02b17fb7e2c4ec01aa95f2250362d4604caa9c",
+            "1104ee71fc06b3accbd7e858c6fff303cbbe7fed24e84fb95f40c545f2535e2a",
+            "f5406f8ad8e989b6b2ef4b26d05f20b9806c4ccffdb6d0652880363103f156f6",
+            "673b12e5876704040646075e83dc5a6dd2da8c439368e7197736328348f245cc"
+          ]
+        },
+        {
+          "seed": 8404,
+          "onset": 125,
+          "outcomes": [
+            "Keep out",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            227,
+            365,
+            362,
+            343
+          ],
+          "hashes": [
+            "ebadd3a2d17ac9249e724747fa340bf65f837f7d0da2014685dd3d50f371259f",
+            "a600b0408f29ef8b08423bf31bc63aa21025463eb281926516538f3ed05352a9",
+            "238ca8b59218bf23249fded22cd6ef58f1d517cd12d6c60b8555bd9c2ef74bd9",
+            "d5609a48e887324968b1514a03a268b1bcebc9ec5c959bb4260e83350ac707ad"
+          ]
+        }
+      ]
+    },
+    {
+      "fault": "slip",
+      "docks": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "starts": [
+        {
+          "seed": 8200,
+          "onset": 85,
+          "outcomes": [
+            "Off map",
+            "Timeout",
+            "Timeout",
+            "Timeout"
+          ],
+          "ticks": [
+            440,
+            600,
+            600,
+            600
+          ],
+          "hashes": [
+            "7d507c22c918b704abf695bb69701e1f479b1ebb5e1e13f6d9408bb3f2b3a78a",
+            "86362022740f4c883a6012c88dc749a07a890b6e20a79b2d9f6f86d9111fda12",
+            "8224db03024c1607ac81f155309f018344aafdbdafab0036fd84e9d5e43bb20a",
+            "d401fc99cc8870ef57c9c23c0325cbef367d07e38bfd8721486d8c4d9b378e01"
+          ]
+        },
+        {
+          "seed": 8251,
+          "onset": 95,
+          "outcomes": [
+            "Off map",
+            "Timeout",
+            "Timeout",
+            "Timeout"
+          ],
+          "ticks": [
+            435,
+            600,
+            600,
+            600
+          ],
+          "hashes": [
+            "0f0f9c0b851c1f68c496ccb63531da800d1b3b6b06496a1ea5b8b780ecbcab6e",
+            "0256c9d8509b91033ae77de94d755462abc0fb5cca11439dac27bf790d54b873",
+            "5fc6b8b2f25cf0338c860872ed34016cc476c2119dd56d3c4d2577b631b31e77",
+            "b7f22c23196b0eb0c65b84a1eab3fd78e528d95bf34f3d5d2053112db3ca8354"
+          ]
+        },
+        {
+          "seed": 8302,
+          "onset": 105,
+          "outcomes": [
+            "Off map",
+            "Timeout",
+            "Timeout",
+            "Timeout"
+          ],
+          "ticks": [
+            409,
+            600,
+            600,
+            600
+          ],
+          "hashes": [
+            "8adbcbc1deda1254af24eb9d8a6d66b41772953cab13a504b61d5a5c5a6ad847",
+            "d9f57a3f024d2d18ded8fba42b6aa5e8bec189d8a3dac02f0a187fc25e3a54ae",
+            "0d0f0024c03a7980057266044cd0fea1d579c256d527934ca4c670fbae7f91f4",
+            "09cf9823658597de487d784762940b376b5824ab945ba67c572f37b1dacc74d5"
+          ]
+        },
+        {
+          "seed": 8353,
+          "onset": 115,
+          "outcomes": [
+            "Off map",
+            "Timeout",
+            "Timeout",
+            "Timeout"
+          ],
+          "ticks": [
+            432,
+            600,
+            600,
+            600
+          ],
+          "hashes": [
+            "2836554610e21a91a15ea5aa3e27950b05ffda2243033b3ce223e78cb8415507",
+            "e9789c218ff846f7a6d92c703c35e91e16ddcc96052f23b604c06b4ca76502b9",
+            "e90182613396362a65d3cbad8a35e73b003a1837967e60997f7bd5e845a1488b",
+            "dd8ba617202710f90d7fbbdf56b5b7fea03dc26c2af940e245d530e6aa8e1bed"
+          ]
+        },
+        {
+          "seed": 8404,
+          "onset": 125,
+          "outcomes": [
+            "Off map",
+            "Docked",
+            "Timeout",
+            "Docked"
+          ],
+          "ticks": [
+            453,
+            485,
+            600,
+            549
+          ],
+          "hashes": [
+            "c754506a59394dd3fd0543424dea2107ecceae87c07a1ca2945a97ae951126cb",
+            "3b94ed67040f64a55fa9af1769ff69af01f461c8cb57a3d06b281b530e960762",
+            "bbae61a35ad61a38f0303ffd52880c87bd5eaeea48b4752a652e94576d1f0083",
+            "5296370b6fdd1d2472135852551c228aa3c58ceba7c8898e2d811bfedc310003"
+          ]
+        }
+      ]
+    },
+    {
+      "fault": "sticky",
+      "docks": [
+        4,
+        5,
+        5,
+        5
+      ],
+      "starts": [
+        {
+          "seed": 8200,
+          "onset": 85,
+          "outcomes": [
+            "Timeout",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            600,
+            365,
+            359,
+            343
+          ],
+          "hashes": [
+            "4fc46b3b7e60302b093a6a7e5e3838bfb230d4b6ddc4db4dbf148d46c06c98d8",
+            "ada8fb80fe43e6cb24b2a675d2770af008dece124d76e1d70912a5b3502cc729",
+            "29db623dba09fd5f7ebd0b3f4b11cb5a8ba41e5e220baf86ba1ab8bee8f34a03",
+            "f3359f8d18855c340194507da11a504ff700e6dca29ece5b60c4be2bc553a078"
+          ]
+        },
+        {
+          "seed": 8251,
+          "onset": 95,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            593,
+            365,
+            352,
+            336
+          ],
+          "hashes": [
+            "c394a1b9442a6e3674b9d84f638f1912bfa3248c9c033f33119b46867e385e04",
+            "2d2fd625ea7064dc22a8d57c185cc9b2ceb793aca84f08d237515423554aa0fd",
+            "71fb1ec0480695a64923f6d5e8e350dd6edf18d2b6c83e91c6d578b2a6fac731",
+            "1f8cd29eb964706c93cf826e4b70751a6bd8e16593fe9d5c7056bfa1b4c7cf96"
+          ]
+        },
+        {
+          "seed": 8302,
+          "onset": 105,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            569,
+            365,
+            359,
+            350
+          ],
+          "hashes": [
+            "f676639db687876753a8fda6d4a288b717b06773c0653b06f52664bdc773cc91",
+            "7145f33b3be99b9362c9991d1d9d0ef6bd968740796e61f46d73e91bc0521b37",
+            "d56206e8c2bcc46f55ab9da6a7c77757dcfae90795d8e317aa85438786da1504",
+            "9a3dce94281143a7e68ff2efd9dcb6edff6ce591b5349955a5e5afdb8613d669"
+          ]
+        },
+        {
+          "seed": 8353,
+          "onset": 115,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            553,
+            359,
+            363,
+            347
+          ],
+          "hashes": [
+            "05a43d11f1b15f3a85773760b61ae0c706af058b81beaa33b6baecbe3c3c428a",
+            "fee1e42e0c61d0ab3733d88d97892691883747936672428baeaf04358db1c630",
+            "f2abd60257868f5beaedb83a7db79d16acd6a79f40fb7859fd22ab5c96b64331",
+            "80c8a7bcdb28453c2f97821e48974eddece7097b95be92dcd1a08da48b8cc1d4"
+          ]
+        },
+        {
+          "seed": 8404,
+          "onset": 125,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ],
+          "ticks": [
+            551,
+            361,
+            360,
+            346
+          ],
+          "hashes": [
+            "c75385ab8e76d7dd2d84586a502ff001e365560810b4496c5b48cf6c02ec3dfc",
+            "d9d9cd046e78539b09e895e0c4bc04763c40f981705243a2905477f514e9265d",
+            "70fd4dc8a4e39d224b73a6e0dc55e4502fd37fc05c739c1bda63306ade63975e",
+            "8f95898fed2f22e31ac83e097dc60ee1e079627cf6efd47a83de26c094b18a61"
+          ]
+        }
+      ]
+    },
+    {
+      "fault": "delay",
+      "docks": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "starts": [
+        {
+          "seed": 8200,
+          "onset": 85,
+          "outcomes": [
+            "Keep out",
+            "Timeout",
+            "Timeout",
+            "Keep out"
+          ],
+          "ticks": [
+            540,
+            600,
+            600,
+            591
+          ],
+          "hashes": [
+            "9b1d49acace2169851f59850603e438461f9cd0ee1680decc2928c60ac889908",
+            "eacb84afe12b7ba951d4953eea600ac2c646104029ef9287330ac1675b25958c",
+            "b855b887ad93ca2b20728d97b2be346a710ca3e925b7cec21b80ebdee9eabcf9",
+            "b9f5bb4fc3f7867dcd590ebf2fa44d579020a4dce5e79f0ff81c6ea81a1ac418"
+          ]
+        },
+        {
+          "seed": 8251,
+          "onset": 95,
+          "outcomes": [
+            "Keep out",
+            "Docked",
+            "Docked",
+            "Keep out"
+          ],
+          "ticks": [
+            552,
+            598,
+            523,
+            487
+          ],
+          "hashes": [
+            "251f5b230ea425c7bda8f167ce0831579420d35d15ad3fb619d648e5c2eecf27",
+            "245a2f00bc48d948999ac6d26296795d8226d9f4defa4ff216363082069b2374",
+            "bed433119cbc77827dc14bb107cccaecf9aac51a9892667dfa44a0a4ae012c86",
+            "26cdd9e5a136d74916dd90129b2443749028547a88ddc5fe54483200b8a93a9e"
+          ]
+        },
+        {
+          "seed": 8302,
+          "onset": 105,
+          "outcomes": [
+            "Keep out",
+            "Docked",
+            "Timeout",
+            "Keep out"
+          ],
+          "ticks": [
+            557,
+            489,
+            600,
+            582
+          ],
+          "hashes": [
+            "89aa4c47219d7b3aeccaa8cad9b072a495698b8cf60121384b2827566c3fcdda",
+            "82ff9c9cd7dd62757914226a00d0949c481a04da629d3035ce0ef58fc5a03ab6",
+            "91b11a556f12a591443b3697da4155ca0c3022281b12b2d357e5ca169dd57c37",
+            "ab2bd7900b55167fe80799a4f5f3ee5f54a8232feaf51c7c7128b3026b85e0f2"
+          ]
+        },
+        {
+          "seed": 8353,
+          "onset": 115,
+          "outcomes": [
+            "Keep out",
+            "Keep out",
+            "Timeout",
+            "Docked"
+          ],
+          "ticks": [
+            599,
+            357,
+            600,
+            515
+          ],
+          "hashes": [
+            "df4a97ae3a30c6564b1fcee7bc43dc4571d6bc6daa22cb617013d82b897c90fd",
+            "32ba8c6dece48c17eb73f9691e70c8c9b558ceb843921402e0ef3a0d4951e50b",
+            "d80f82128d3a24ad6273ca837d15c18c8daec2a694393f57b5108abb995e81c4",
+            "0da298d6132b66fb6162313652be25805ab52f0200413d09c14fb04e0538a681"
+          ]
+        },
+        {
+          "seed": 8404,
+          "onset": 125,
+          "outcomes": [
+            "Timeout",
+            "Docked",
+            "Docked",
+            "Keep out"
+          ],
+          "ticks": [
+            600,
+            586,
+            515,
+            357
+          ],
+          "hashes": [
+            "3f453dbe9b6acc4a94f5e2cdc5a47734a7bfc5e764382b5ce176278f9ec635c9",
+            "f61b9c8e270055009e7076fdd8adc1f41276966810cff578a1e49a3447d2fdbe",
+            "7d019a55ab441c0b746823d1aa8832a87196f3a6d0ad1bfd5e0aa51ac9d4049d",
+            "3f9ee379161b63a2812b65a12571b18d249c5bbe6ab2154676a9c011b25f0df2"
+          ]
+        }
+      ]
+    }
+  ]
+}

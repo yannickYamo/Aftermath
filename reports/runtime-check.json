@@ -1,0 +1,50 @@
+{
+  "scope": "Open-loop physics tape only. No controller feedback or hardware measurements.",
+  "provenance": "Digests checked against local locks. Source build not independently reproduced.",
+  "inputs": {
+    "revision": "1e79c29c97d8b38aee9eefde77a545860ba7658e",
+    "scene": "9ad82184844332f3999a3bb4e634700e8d8010f9974744c16f9ac174243cf488",
+    "runtime": {
+      "mujoco.js": "e583772f6b17400becf9d48622245fd06c29e52ec0135df7ba4db31646720c2e",
+      "mujoco.wasm": "ca22a3c3338c13bcfdbf8d9d19ebe698ac9bcab51af7cbab3d9cf57636998ea1",
+      "velstand.onnx": "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a"
+    }
+  },
+  "wasm": {
+    "engine": "3.5.1",
+    "version": 3005001,
+    "matchedFields": [
+      "time",
+      "qpos",
+      "qvel",
+      "qacc_warmstart"
+    ],
+    "physicsStepsPerInterval": 4,
+    "timestepSeconds": 0.005,
+    "imports": 147,
+    "exports": 33,
+    "cases": {
+      "clean": {
+        "traceHash": "d81e2f6074d2c65c3c125516f15a572d32befe070b834ebd5333265cc26f0cd0",
+        "sequentialMatches": 300,
+        "restoredMatches": 300
+      },
+      "push": {
+        "traceHash": "c458aaefb1ca2de91086a7fab5263c6243a91962df8f13e37f0d29f1727f6cbd",
+        "sequentialMatches": 300,
+        "restoredMatches": 300
+      },
+      "slip": {
+        "traceHash": "040f393ea1d4187b31b22be0907f236ed5857e197b5a0d4ce2c1417713f9da78",
+        "sequentialMatches": 300,
+        "restoredMatches": 300
+      },
+      "delay": {
+        "traceHash": "0b80ee47d7c68ec67351c9fe820c65d45403bba69b06597e38bece4bb78d5113",
+        "sequentialMatches": 300,
+        "restoredMatches": 300
+      }
+    }
+  },
+  "native": null
+}

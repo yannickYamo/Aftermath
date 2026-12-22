@@ -1,0 +1,179 @@
+.pathSensors {
+  container-type: inline-size;
+  margin-top: 8px;
+  border-top: 1px solid var(--line);
+}
+.pathSensors dl {
+  display: grid;
+  gap: 4px 8px;
+  margin: 0;
+  padding: 8px 0;
+  font: 520 13px/1.4 var(--sans);
+  color: var(--muted);
+}
+.pathSensors .psSignals {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.pathSensors .psJoints {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.pathSensors dd {
+  margin: 2px 0 0;
+  color: var(--ink);
+  font: 550 13px/1.4 var(--mono);
+}
+.pathSensors .psSignals div:nth-child(2) dd {
+  color: var(--gold);
+}
+.pathSensors summary span,
+.pathSensors h4 span {
+  float: right;
+  color: var(--muted);
+  font: 500 12px/1.5 var(--mono);
+}
+.pathSensors h4 {
+  margin: 12px 0 4px;
+  font: 650 14px/1.4 var(--sans);
+}
+.pathSensors p {
+  color: var(--muted);
+}
+.pathSensors p[data-ps='position'] {
+  color: var(--ink);
+  font: 500 12px/1.5 var(--mono);
+}
+@container (max-width: 430px) {
+  .pathSensors .psJoints {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .pathSensors dl,
+  .pathSensors dd {
+    font-size: 12px;
+  }
+}
+@container (max-width: 340px) {
+  .pathSensors .psSignals {
+    display: block;
+  }
+  .pathSensors .psSignals div {
+    display: flex;
+    justify-content: space-between;
+  }
+  .pathSensors summary span,
+  .pathSensors h4 span {
+    float: none;
+    display: block;
+  }
+}
+.psNav,
+.psSelect {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+}
+.psNav svg {
+  width: 24%;
+  flex: none;
+}
+.psNav > div {
+  flex: 1;
+}
+.psNav p,
+.pathSensors details p {
+  font-size: 13px;
+  line-height: 1.35;
+}
+.psInputs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  font-size: 12px;
+  margin-top: 10px;
+}
+.psInputs b,
+.psInputs span {
+  display: block;
+}
+.psInputs span {
+  color: var(--muted);
+  margin-top: 3px;
+}
+.psArrow,
+.psNetwork {
+  padding: 7px 0;
+  color: var(--teal);
+  border-block: 1px solid var(--line);
+  font-size: 13px;
+}
+.psNetwork {
+  margin: 10px 0;
+}
+.psSelect select,
+.pathSensors summary {
+  min-height: 44px;
+}
+.pathSensors summary {
+  padding-block: 10px;
+  cursor: pointer;
+}
+.psPlotLabel {
+  display: flex;
+  gap: 10px;
+  font-size: 12px;
+  line-height: 1.4;
+  margin: 5px 0;
+  color: var(--muted);
+}
+.psPlotLabel span:first-child {
+  color: var(--teal);
+  border-bottom: 1px dashed;
+}
+.psPlotLabel span:nth-child(2) {
+  color: var(--gold);
+  border-bottom: 1px solid;
+}
+.psPlotLabel span:last-child {
+  margin-left: auto;
+}
+.psPlot {
+  display: block;
+  width: 100%;
+  height: 60px;
+  fill: none;
+  stroke-width: 1.65;
+  background: var(--instrument);
+}
+.psDrive {
+  border-block: 1px solid var(--line);
+  padding-block: 8px;
+}
+.psDrive > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  color: var(--ink);
+}
+.psDrive [data-ps='torque'] {
+  color: var(--gold);
+  font: 550 13px var(--mono);
+}
+.psScale {
+  background: var(--line);
+  height: 6px;
+  position: relative;
+  margin: 9px 0;
+}
+.psScale::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -3px;
+  height: 12px;
+  border-left: 1px solid var(--ink);
+}
+.psScale i {
+  position: absolute;
+  height: 100%;
+  background: var(--gold);
+}

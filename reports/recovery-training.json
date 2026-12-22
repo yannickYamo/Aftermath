@@ -1,0 +1,2746 @@
+{
+  "node": "v22.22.0",
+  "hashes": {
+    "frontend/runtime.js": "7d6cfe0d282a1a16afdb121b0f9d51a7f198ee5638dad3c58a5ed1276f95b959",
+    "frontend/contract.js": "553dc5d775578e00e53451644914df1d325108ebde8decbfe3950a30d0a9b6e9",
+    "frontend/replay.js": "6870981fcbd8415331faba5a934971c750a3d1f8d2c0668af11744889d820413",
+    "frontend/velstand.js": "a6de2da1733b3de036a434b031189f55c0104cf5a27ab18fb6d10a927c5cd6b1",
+    "backend/assets.lock.json": "0448fa178c58679c19669c195713615f7e2f60b3aa79b71cee12597907815623",
+    "backend/runtime.lock.json": "7cafa91988d4342558bb08ae9fce4d5af45ba679b9ac0e915a654a03f5ffea48",
+    "experiments/local.js": "75450cfe9996a9629a9ab59c177ee7bcbd9b3d97f00e57e9d9d57ad0a65d22bb",
+    "experiments/evaluate.js": "d1bd46b706618fcc4cc526f09af80139edc0cba299bc6da89d310ab92c2154d8",
+    "experiments/recovery/protocol.json": "4e44ba003113c6b1cd8582316721b1da1f66e60079b3e58185939e1ef745c54d",
+    "experiments/recovery/README.md": "bffffd5ea6946df27b4b932c9e2b17cbaabaf84dc0106971729b103f767f62dd",
+    "experiments/recovery/method.js": "c3a86055b214d9cdad0a6007a0cd4f5e5856542da34435a50382011dedf86349",
+    "experiments/recovery/worker.js": "66e9826862324d3adf0b01918e56eb98efe8588f041fcfc9cc367de66d3134d4",
+    "experiments/recovery/pool.js": "bea0ab6ce49c3cc93384c4fa4979b02bbea06f80c30cc605521be6e3cbae7b79",
+    "experiments/recovery/train.js": "9c030a6cbd39cbd7268ba888173f8695b52ab7ec9f3a3c52640508ff17f3dd8f"
+  },
+  "training": [
+    {
+      "id": 0,
+      "weights": [
+        1.0424992215121165,
+        1.7064142422750592,
+        0.06332684352993966
+      ],
+      "reward": 0.2845072107476495,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 0,
+          "at": 100,
+          "traceHash": "111fc73065240debcc9fe7c3de0ef265580991c9a48e5b97ab7304624e2ace08",
+          "reward": 0.5389614560064083,
+          "x": 0.6168321609625459,
+          "y": 0.021607220085833618,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 0,
+          "at": 78,
+          "traceHash": "e5c5624f9d2ec514a9ee4a6f882e2c5bd28fc7ce93e2409cf6bbdedce72329c0",
+          "reward": 0.5145175786464256,
+          "x": 0.6276913064737969,
+          "y": 0.05561767021031183,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 0,
+          "at": 92,
+          "traceHash": "4f9019cf831871d7e24cb7fe6dd4ada3bd6b8755c4ae0d5f57cdf379ae68c284",
+          "reward": 0.5476086026304062,
+          "x": 0.6107519490277675,
+          "y": 0.005022922036264173,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 0,
+          "at": 114,
+          "traceHash": "326bf7648e9c377b49a39b30f7cb03d31fdab8958dcd52b2ee04ecea61969818",
+          "reward": 0.48730113631990646,
+          "x": 0.6136902236639064,
+          "y": 0.06992489034728655,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 0,
+          "at": 82,
+          "traceHash": "4ef856ae601b5620d08b8dbdd9b98943e035864e4ea9520ea21007da2b5bf864",
+          "reward": 0.3139916927074856,
+          "x": 0.5282409493032977,
+          "y": -0.14350822103869837,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 0,
+          "at": 78,
+          "traceHash": "0a9359fc260aea07767ac2fa7e30e4b903086468eadc8c07196db9399fcd2598",
+          "reward": 0.4331180691708051,
+          "x": 0.716866449919243,
+          "y": -0.1371237444694297,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 0,
+          "at": 92,
+          "traceHash": "bb9eb0a661889136353f2c0dd8945280fb7b2fcd09af12e717e92727b112f25c",
+          "reward": -0.3359514549648903,
+          "x": 0.19524183271608828,
+          "y": -0.38176699954668947,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 0,
+          "at": 114,
+          "traceHash": "e09f7e6b250692f5b825759c9b99f967be2ec5822e35653a38ab3ae118b8ae2a",
+          "reward": 0.44545084888663866,
+          "x": 0.6316613643424287,
+          "y": -0.058963677703124925,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 0,
+          "at": 82,
+          "traceHash": "88d01f72567755b615cf7d97005e55f8eb2276d4b3bc63220e1a8e5ed3d42dc0",
+          "reward": 0.4219149880996001,
+          "x": 0.589294492650064,
+          "y": 0.015565270894470407,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "delay",
+          "policy": 0,
+          "at": 78,
+          "traceHash": "692b9474a09363b295d7e0f0c4f74ae4473a89d37d6839942aa3e947b5869f81",
+          "reward": 0.06187053142779261,
+          "x": 0.44833309874133165,
+          "y": 0.3215626241463075,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 0,
+          "at": 92,
+          "traceHash": "283270cd90fdb4e969f496a7a37328dd24461433c5ad3a2d381a0ba6d2017a3d",
+          "reward": 0.18490432247657873,
+          "x": 0.5110680312564676,
+          "y": 0.2619728359050578,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 0,
+          "at": 114,
+          "traceHash": "78903cbaeb0288a1912e59b535f0d951c8ddc90cd0633973fc2b8e4966dbfa25",
+          "reward": 0.14803261040692198,
+          "x": 0.4598915186578512,
+          "y": 0.24438804095507852,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 0,
+          "at": 82,
+          "traceHash": "68bfbf8cd4e1c44d6223515e37bcb67d5b209965fe800d89a0bd2b6b0a54aa25",
+          "reward": -0.06312664209463555,
+          "x": 0.32551723257822596,
+          "y": 0.31873246760519525,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "weights": [
+        1.1652932970467178,
+        2.7535649684957764,
+        0.08257120406724505
+      ],
+      "reward": 0.20870456998136017,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 12,
+          "at": 100,
+          "traceHash": "330dd2daeb199506e41e8af982052306258a808a99e91c2e1b3f02eebb8fb9e2",
+          "reward": 0.6068170667962545,
+          "x": 0.6531689620298589,
+          "y": 0.014682755804988248,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 12,
+          "at": 78,
+          "traceHash": "e0f807a3ce35f7567247b6002dd711657788aa6f035becb77d5d6f4c15e4e14b",
+          "reward": 0.5964357604116229,
+          "x": 0.645703208288263,
+          "y": 0.013870897535565814,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 12,
+          "at": 92,
+          "traceHash": "b2b6fc2edb8f0b5433ed7fc6c54f40a266c31f15df378abbdc2665d42a1bdb43",
+          "reward": 0.40429028775743064,
+          "x": 0.5789120639518062,
+          "y": -0.13413228972651106,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 12,
+          "at": 114,
+          "traceHash": "4ddf11aca22695017aad892d23a2b0937338f527a6909451cdcf3cd5d7378328",
+          "reward": 0.5418331683766239,
+          "x": 0.6221114661455556,
+          "y": 0.04349277501194242,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 12,
+          "at": 82,
+          "traceHash": "eecf1f8f936172a489ab081bf738a9a666e02e2db3702b0ae41454a6b23aaa86",
+          "reward": 0.4477778198322874,
+          "x": 0.5908671505306254,
+          "y": -0.1009096058540629,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 12,
+          "at": 78,
+          "traceHash": "b6eff165fd9b8eea32db34c203809258260b95cb72f15d5c82ef3f169034c061",
+          "reward": -0.3509602397362406,
+          "x": 0.168768884896627,
+          "y": -0.36433276034695505,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 12,
+          "at": 92,
+          "traceHash": "41e9e703f8c28f0348c1457be71cbfc98550181d4a7e1428259a569707534e91",
+          "reward": -0.3053015990113391,
+          "x": 0.20183606124262968,
+          "y": -0.35702944430520284,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 12,
+          "at": 114,
+          "traceHash": "b56883129ac00b161c0ded564a51c7f1f525ce01b6fcea8ff38304a54bd8bfe9",
+          "reward": -0.21720911646346752,
+          "x": 0.23661792446038415,
+          "y": -0.31928841073795716,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 12,
+          "at": 82,
+          "traceHash": "d949682bbceb1adf802d6af72570e727095e2e20da4c19926966814d3a707b28",
+          "reward": 0.43247579364274075,
+          "x": 0.576619615646474,
+          "y": 0.00971015548978452,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "delay",
+          "policy": 12,
+          "at": 78,
+          "traceHash": "41444330ffd72346508169d4844266aa764c6878c8e471dcf13788f41b2507f7",
+          "reward": -0.01690345615774929,
+          "x": 0.3576960422956823,
+          "y": 0.3258999275293393,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 12,
+          "at": 92,
+          "traceHash": "9226020c55678821ff8b9a1830049c927f3617b66ed989fa0b8a2857aa746219",
+          "reward": 0.2852708380968093,
+          "x": 0.5636211121790464,
+          "y": 0.23690412581243903,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 12,
+          "at": 114,
+          "traceHash": "570fdba0a7d473e0e269f4fcd4007a1fec99b987679d1e4f0811f342c6570741",
+          "reward": 0.2621090252972403,
+          "x": 0.5360712142247099,
+          "y": 0.228760589621808,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 12,
+          "at": 82,
+          "traceHash": "321c49eb522dd4270f7211d8365f2ed15b3f3115ec446568281d6ccc2efb8d9a",
+          "reward": 0.026524060915468863,
+          "x": 0.38649886273533857,
+          "y": 0.3027159259537695,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "weights": [
+        1.1824515861575493,
+        3.5322592575103045,
+        0.08354637692682444
+      ],
+      "reward": 0.20549627026474512,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 1,
+          "at": 100,
+          "traceHash": "1006b05a2aa334103630fd00a74cc63272aa1c73ab5fb20255a0a2a98a5ef8fd",
+          "reward": 0.5613583148149656,
+          "x": 0.6304477122693473,
+          "y": 0.03496984334916754,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 1,
+          "at": 78,
+          "traceHash": "223fc94122037d1c43a4cc684723d61c9d641bb21a01aa9e332f7aca20432548",
+          "reward": 0.5538744257981328,
+          "x": 0.6264375179454593,
+          "y": -0.03443673531468251,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 1,
+          "at": 92,
+          "traceHash": "e1f68dcdc66ba882fc6c2dbe2bdb364c8e5e0800c38164d601c5e8be8730a972",
+          "reward": 0.5568790418523701,
+          "x": 0.615729729110179,
+          "y": -0.020750760109278368,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 1,
+          "at": 114,
+          "traceHash": "0832d6ec27285f2154769840269aa47b59bf5d8841139a771bb737ec75a5615f",
+          "reward": 0.5558295223027447,
+          "x": 0.6282774797790156,
+          "y": 0.03592267019581674,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 1,
+          "at": 82,
+          "traceHash": "ee408ecfaad5ba549fa6e103855431da17e1e0bef90391474a268d0d36c93de8",
+          "reward": 0.4124549956830928,
+          "x": 0.5731944211789729,
+          "y": -0.10616717427863998,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 1,
+          "at": 78,
+          "traceHash": "661694eb77cd5784cda06b2c1be0b906ce9559d203664dac3c018f88405da0bd",
+          "reward": -0.4747607893821099,
+          "x": 0.1380388684926307,
+          "y": -0.4332734359553747,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 1,
+          "at": 92,
+          "traceHash": "835111a309000e9caf69cb6651b7372b91acdac7ab9702d42bc2e7734182b8d4",
+          "reward": -0.3100396566139683,
+          "x": 0.18436775164085997,
+          "y": -0.3356921506340022,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 1,
+          "at": 114,
+          "traceHash": "58f68611dd83648e77c8936c515833e3a5c09be882b81b9d15f208c865f0ccf8",
+          "reward": -0.2821230087854637,
+          "x": 0.2009214390543473,
+          "y": -0.33376432219520863,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 1,
+          "at": 82,
+          "traceHash": "b08431ec77701539dbfaab19db65541cc3f419459632128a087e325378047145",
+          "reward": 0.37635271672509985,
+          "x": 0.5319393485828963,
+          "y": 0.0032322532704923616,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "delay",
+          "policy": 1,
+          "at": 78,
+          "traceHash": "94a6acfc43c01e7c4952de88b7cd4e022251258069aad7ecc87c79061f34ad17",
+          "reward": 0.22681191766505465,
+          "x": 0.4872836191860732,
+          "y": 0.17284284544745931,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "delay",
+          "policy": 1,
+          "at": 92,
+          "traceHash": "e3939a5c2b735dd691c170e3a3bdbc420a5a41550915e6197bb3ba4a22954ec0",
+          "reward": 0.22100381267628352,
+          "x": 0.4898743250479854,
+          "y": 0.22253056368509389,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 1,
+          "at": 114,
+          "traceHash": "8c4bcbd92ad83479bd923b9c2d5af556038f56f3a5d34d6d86b3d306ad77873c",
+          "reward": 0.26209775870480084,
+          "x": 0.5222539735291654,
+          "y": 0.21100681872544771,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 1,
+          "at": 82,
+          "traceHash": "6657f6c716cf2f497341df81b34c13a1971c3c78c3528e6a936a4cdd0fe0bc97",
+          "reward": 0.011712462000683075,
+          "x": 0.40546689134182384,
+          "y": 0.3441489393747852,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "weights": [
+        1.1097606953605414,
+        3.4674750805701176,
+        0.07710886356048643
+      ],
+      "reward": 0.19829703915007452,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 8,
+          "at": 100,
+          "traceHash": "e8c1b5c4db46361ea24fbbef6d9d5a342011624f1874a99627bedf79bde37e23",
+          "reward": 0.5561649368446164,
+          "x": 0.6196926257693873,
+          "y": 0.010198859848648649,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 8,
+          "at": 78,
+          "traceHash": "d15968f8595e3c9c2e38b968e96059e9dbe6cf9f8f94b8cb1ea747ccc4118cbf",
+          "reward": 0.5676471669255386,
+          "x": 0.6257599849245848,
+          "y": -0.002794504578988253,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 8,
+          "at": 92,
+          "traceHash": "f22410f145d329b7365656ad6af05225ffed846574311c1b8f1d40fd3b16f7c2",
+          "reward": 0.408869406541232,
+          "x": 0.5747293254284078,
+          "y": -0.10828700834488487,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 8,
+          "at": 114,
+          "traceHash": "4b1b1ab168cd4ee77eb826c0849bd99ca4df5cec978598a6fef81648da503add",
+          "reward": 0.49686266893852615,
+          "x": 0.5803796494590222,
+          "y": -0.022314932087401866,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 8,
+          "at": 82,
+          "traceHash": "691b790287026c969a0df65364a43dfebfc2e032dd481608d2313cacbd49ee80",
+          "reward": 0.38236446650174694,
+          "x": 0.5549802020676217,
+          "y": -0.10143554393367844,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 8,
+          "at": 78,
+          "traceHash": "39027ec34aa0949ac39818a1fbda68d21a38d9e2c8ffa8d93d9429286ea2e157",
+          "reward": 0.35900410998335874,
+          "x": 0.6651687442464238,
+          "y": -0.12324907668040662,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 8,
+          "at": 92,
+          "traceHash": "198e55c43ae9653ec6d978dea3423f9b30593bc04b1169c25debc0e3a987668f",
+          "reward": -0.4734802373248418,
+          "x": 0.12238985689590579,
+          "y": -0.4064750597964558,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 8,
+          "at": 114,
+          "traceHash": "d911cc5bab2824b24aaf11d69ffa4951d7baecd114f4a589fe23474c25952f29",
+          "reward": -0.39128826253927546,
+          "x": 0.17166114921516565,
+          "y": -0.38086470052080135,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 8,
+          "at": 82,
+          "traceHash": "d074192ecca50bfaab9bfbbcdb0b97e91d1d633dac5f8e259d2a28207df2103d",
+          "reward": 0.37730400695290156,
+          "x": 0.5674534841547009,
+          "y": -0.017419355720969545,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "delay",
+          "policy": 8,
+          "at": 78,
+          "traceHash": "2b8d201dde8d02a8cc47ff0b261570c962e2ccfbe365495741f7224b03a2a5a9",
+          "reward": 0.0021654472591649612,
+          "x": 0.4206433487123954,
+          "y": 0.35457704622960196,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 8,
+          "at": 92,
+          "traceHash": "4fd63023adca3a5f2a25d6934da6ba4c325ad66e581319377c311a83a054c685",
+          "reward": 0.20397087599888952,
+          "x": 0.4923853615514418,
+          "y": 0.21881562034681928,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 8,
+          "at": 114,
+          "traceHash": "9f9dd67f928f59d5ca899661907454f46c9fa1bf0458e9a90af04269e80e284e",
+          "reward": 0.13122462833136123,
+          "x": 0.4467868881846895,
+          "y": 0.2432656982012054,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 8,
+          "at": 82,
+          "traceHash": "f92733db38caba4ed4d7d2ea202f2e1411a4a6f19e81546d6b4b893bf1ebb25b",
+          "reward": -0.04294770546224947,
+          "x": 0.346324584459173,
+          "y": 0.31381313617977924,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "weights": [
+        1.35,
+        1.0285727722450944,
+        0.07987592495057821
+      ],
+      "reward": 0.16526133290062298,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 9,
+          "at": 100,
+          "traceHash": "f7d7060d2027474b45b542b97e7796c264d1959364cdd60495cc47413a3af8c4",
+          "reward": 0.6052146915740881,
+          "x": 0.6506982827067331,
+          "y": 0.01575919727601522,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 9,
+          "at": 78,
+          "traceHash": "54a5867fe67b0ce184557eb8d82cd7a7901aae067302225180d9a77a048982da",
+          "reward": 0.5066533169188834,
+          "x": 0.6303440119581268,
+          "y": -0.09071914410768749,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 9,
+          "at": 92,
+          "traceHash": "64c88a26fed29f1d644f35c0583fe8edbfa4426973a8df06100f176dbe058406",
+          "reward": 0.5506728687365463,
+          "x": 0.6275635203066948,
+          "y": -0.04391100405720601,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 9,
+          "at": 114,
+          "traceHash": "0304fdff3c1417cf16376e730ebd4837acedc9b2d049380a65fff721ba1e346b",
+          "reward": 0.5354512410797027,
+          "x": 0.624226934057255,
+          "y": 0.05697601034350915,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 9,
+          "at": 82,
+          "traceHash": "68c6795346be9a137ddd31db6179776294e5f6cb19038023c4d27f64b9c3026a",
+          "reward": 0.36354688659174766,
+          "x": 0.5635466975007437,
+          "y": -0.16459336250560452,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 9,
+          "at": 78,
+          "traceHash": "3001e8057d77dc0d10e5c8d2568542dd40f07ac2c3e208ea228b4df184f6e19e",
+          "reward": -0.37533495501760844,
+          "x": 0.16660604712833202,
+          "y": -0.4709239093369213,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 9,
+          "at": 92,
+          "traceHash": "02eb8ab3a87e7063f92586ba6a96b56cc114ecb6f91127c98aeb433e94e807b2",
+          "reward": -0.27224690849532185,
+          "x": 0.22104267981299677,
+          "y": -0.4285475691795539,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 9,
+          "at": 114,
+          "traceHash": "456e9a709ed8fec5297ddac39a99fcb1b1771c335cb7773a3705f7df4a0b0f63",
+          "reward": -0.055790989159289164,
+          "x": 0.30995173196807296,
+          "y": -0.30507202089782165,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 9,
+          "at": 82,
+          "traceHash": "73c6f5088c1ace753842e98244a898c2662eb30ac17c9c85e3dc7783690911be",
+          "reward": -0.3736032842192859,
+          "x": 0.17103412488045933,
+          "y": -0.47543085230742,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 9,
+          "at": 78,
+          "traceHash": "702112fb6c8cd0e6b17e96ffdd87e9149a08dd5dd8e7f2ec5897b06b73f8c0ec",
+          "reward": 0.16319474109941226,
+          "x": 0.4894187900557639,
+          "y": 0.2916372533858789,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 9,
+          "at": 92,
+          "traceHash": "3d3ed30962196e7e3bfd23055f97b5fc67bd0c4a21523212dca041d88573ab86",
+          "reward": 0.1849094334110555,
+          "x": 0.4993542144163985,
+          "y": 0.27690350194751545,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 9,
+          "at": 114,
+          "traceHash": "7b2c06742536079168827c0edb4910eeb51f7d0554e82344de205e01d21d30a3",
+          "reward": 0.2075359511775463,
+          "x": 0.4869666158723265,
+          "y": 0.2449017386447385,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 9,
+          "at": 82,
+          "traceHash": "1cbc9c7b7ca176aab2da707f78bd0256c033a2360674a69bddfbae7afe7b90b4",
+          "reward": 0.10819433401062212,
+          "x": 0.457165070985003,
+          "y": 0.31479430127356134,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "weights": [
+        1.1961406844002318,
+        1.2172889345700852,
+        0.08402814982889519
+      ],
+      "reward": 0.16151619440991263,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 11,
+          "at": 100,
+          "traceHash": "81c6ca3319d39d5b961a884aaed1ec50e5458650db92196016fb8f59b4c4a523",
+          "reward": 0.6052146915740881,
+          "x": 0.6506982827067331,
+          "y": 0.01575919727601522,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 11,
+          "at": 78,
+          "traceHash": "e8de8be9badd01b8d566e3a76a906f71197dbd9a5f63da0794da82a55e4c9d8d",
+          "reward": 0.5741471256378562,
+          "x": 0.6338322412890741,
+          "y": -0.026524580127404863,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 11,
+          "at": 92,
+          "traceHash": "ba03b22b8ff92bb86378adea2ac3d952f05ac6d534afe67d156831ce8399f9e7",
+          "reward": 0.5611481448212374,
+          "x": 0.6312869880925773,
+          "y": -0.036451517872069863,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 11,
+          "at": 114,
+          "traceHash": "31980f4fb39f70f39880c042b2672e7a97b27526249944d371d1d4381aad0148",
+          "reward": 0.5581618164056255,
+          "x": 0.6269051423139946,
+          "y": 0.03630070214043381,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 11,
+          "at": 82,
+          "traceHash": "8989aaccb530cd8493b814a39d14b8d94d78bb36cbaccc9e816f5e22fe8d3253",
+          "reward": 0.42214287932473615,
+          "x": 0.5804099227002757,
+          "y": -0.12130201783043718,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 11,
+          "at": 78,
+          "traceHash": "285d1588a43ec52fcd339a148e1d2ab5b76c2fefb7592300aa2cfc978b22d63f",
+          "reward": -0.40644684567349254,
+          "x": 0.15097559877419803,
+          "y": -0.44902657848780064,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 11,
+          "at": 92,
+          "traceHash": "d755754fee2fa79ac29b113b193a30ce20e5a6097808d597491c9392d4e4c245",
+          "reward": -0.34907289179555895,
+          "x": 0.1864249479724394,
+          "y": -0.4315524694770669,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 11,
+          "at": 114,
+          "traceHash": "810961e8c04f9abd7f0a9ff735a2a5fce384c3e89e9591386d2bf927ff1c92f6",
+          "reward": -0.2077475044756282,
+          "x": 0.25226797207871604,
+          "y": -0.36699473190488024,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 11,
+          "at": 82,
+          "traceHash": "f287aaea5ea6cd1737ee67a842949d3146451cf380e5c92893e043d10bff7207",
+          "reward": -0.43185956025740097,
+          "x": 0.13379543893167975,
+          "y": -0.4570409237693874,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 11,
+          "at": 78,
+          "traceHash": "3747ea28ab7e9f11c263048988a5c07f1b86dde619c403ac0387be5360680cf2",
+          "reward": 0.21534575011843782,
+          "x": 0.5097114336855197,
+          "y": 0.2595978061485926,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 11,
+          "at": 92,
+          "traceHash": "406d89ee2f99d38b80eb8cf51cfe7bc014b47194a8f2a1deb86b1ad5a0e5066e",
+          "reward": 0.29568613665171545,
+          "x": 0.5411824942459452,
+          "y": 0.2081432002351184,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 11,
+          "at": 114,
+          "traceHash": "934f288a7a35101b55013adb04cf1c105d5c6259ea0750e01d20e3b3f61dd4b0",
+          "reward": 0.1373431200427533,
+          "x": 0.430164367851419,
+          "y": 0.25430548443790457,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 11,
+          "at": 82,
+          "traceHash": "2ee424d635a7dde4d9c2e132a0254bc7ac12a7d5124920e98ae9339c2ea60f9f",
+          "reward": 0.1256476649544949,
+          "x": 0.4445677099915793,
+          "y": 0.28146240983826765,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "weights": [
+        1.3404765502898954,
+        2.999943755567074,
+        0.069720215247944
+      ],
+      "reward": 0.15804522623230238,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 3,
+          "at": 100,
+          "traceHash": "b5b57599ad706c5fdd536e3002b3f99f061b8540c36df57a5099cdfcab7f503c",
+          "reward": 0.6052146915740881,
+          "x": 0.6506982827067331,
+          "y": 0.01575919727601522,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 3,
+          "at": 78,
+          "traceHash": "74ee215b577b4c4131c094f126c561360d8254ebb92414e01b485b0d53074cc9",
+          "reward": 0.5401828116600021,
+          "x": 0.6267976660287055,
+          "y": -0.05224157750620669,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 3,
+          "at": 92,
+          "traceHash": "d72860f277f8ef4d1ce7c103cab21c855631a502accdd9da0cdaf0dac898de3c",
+          "reward": 0.5512450689599117,
+          "x": 0.6238655434594427,
+          "y": -0.03865917878005192,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 3,
+          "at": 114,
+          "traceHash": "12d8c5e68abeb55da7f96ac8526238ffef0b198be72370d3252e3e4c99438b00",
+          "reward": 0.5354512410797027,
+          "x": 0.624226934057255,
+          "y": 0.05697601034350915,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 3,
+          "at": 82,
+          "traceHash": "b278481efeba02174c0ae4ab4b9b3823003a5793309257007dfb914f5bf7fd3c",
+          "reward": 0.455824160943481,
+          "x": 0.5849305948107503,
+          "y": -0.08913054205101441,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 3,
+          "at": 78,
+          "traceHash": "a630921c603204b73919a47eef7f2ab245af545b44189e1166b25a4bea3db0a4",
+          "reward": -0.40043920624616125,
+          "x": 0.16409745888977978,
+          "y": -0.4660295084135929,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 3,
+          "at": 92,
+          "traceHash": "7d7f22b8ebaf4e4ddd655865997f4e7a1ca4c2958d1d49fe9b040297147588fc",
+          "reward": -0.2565614097706308,
+          "x": 0.22465347996365115,
+          "y": -0.39180011846562235,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 3,
+          "at": 114,
+          "traceHash": "0227bf324f3c8dd792b932d5972dd442f5dc72fdff91612859e5eae43aba636b",
+          "reward": -0.12075228040913147,
+          "x": 0.29076245439679044,
+          "y": -0.3293800146505333,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 3,
+          "at": 82,
+          "traceHash": "fe97e996ae893bd9c1da9eb5524e1b93f3baa92964cf56beb47cbcaff6bf67d1",
+          "reward": -0.3548769730510762,
+          "x": 0.16490173994242138,
+          "y": -0.42433918281733335,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 3,
+          "at": 78,
+          "traceHash": "c56a7c3017906a080ab82e283aefadcdc8975dd1cece621a8eb833339a236152",
+          "reward": 0.13758539184745966,
+          "x": 0.47478302039816345,
+          "y": 0.30240216862527086,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 3,
+          "at": 92,
+          "traceHash": "8f2d6b35ebc2fcbe1261d596ac360b1bdccd6a6269f0523572b4eddbd7606175",
+          "reward": 0.08659181446821719,
+          "x": 0.42438847844809247,
+          "y": 0.3002008554346617,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 3,
+          "at": 114,
+          "traceHash": "b2e8a7629ea104e0064d2c8170deba595b39a7f553c9a1e5a6130a948f2b2633",
+          "reward": 0.18881324273264893,
+          "x": 0.47176108797813127,
+          "y": 0.24762294107504818,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 3,
+          "at": 82,
+          "traceHash": "2c37fb1afdf5ca7ecceda166a77f2393c164a5e5879f38f015323e732cd90ff3",
+          "reward": 0.08630938723141908,
+          "x": 0.4037169744575567,
+          "y": 0.28192805579594604,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "weights": [
+        1.220066736201757,
+        2.3267493992916197,
+        0.0650849073956245
+      ],
+      "reward": 0.14575106297344667,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 10,
+          "at": 100,
+          "traceHash": "4f5cb06202c2d83a13855bd39420cb12e89087e4cb6a011601c6b5a785d08326",
+          "reward": 0.6052146915740881,
+          "x": 0.6506982827067331,
+          "y": 0.01575919727601522,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 10,
+          "at": 78,
+          "traceHash": "7cbeea66e8d267c4430b44eca65dbc2d78b143d3200c134be3ce4e73d1bdeabe",
+          "reward": 0.46766179974015276,
+          "x": 0.6182682374868048,
+          "y": -0.11653362817990469,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 10,
+          "at": 92,
+          "traceHash": "93b3dc70fc77e6776024def9f7a56761a3635385bf41bbd8adf15656f1445516",
+          "reward": 0.5350703644464934,
+          "x": 0.624317866572328,
+          "y": -0.0549888405528049,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 10,
+          "at": 114,
+          "traceHash": "8b05ac06fd7f13c6030e517a34fa1b4e1e94804909603f8d8ec5995a3b1d2ea7",
+          "reward": 0.5786190695668855,
+          "x": 0.6482661603768372,
+          "y": 0.03766311466052347,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 10,
+          "at": 82,
+          "traceHash": "c7ba8d77e301de40ce1d5e8fe1a2e69b03c955eae8ee9eb5ba5cbf416063c54f",
+          "reward": 0.4077088965566096,
+          "x": 0.5722534587754791,
+          "y": -0.12474348656427436,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 10,
+          "at": 78,
+          "traceHash": "8b265e23eda3603848e885932b5c1c030da6f1e8db0298c449712d04064753c3",
+          "reward": -0.39269462081040407,
+          "x": 0.1520807925190124,
+          "y": -0.4326178491419718,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 10,
+          "at": 92,
+          "traceHash": "cca7c209bf6e31c803a6c80e3455a21f6cba8a383a2429d027464e5a2c92ba6c",
+          "reward": -0.39026657482700344,
+          "x": 0.16295945004057213,
+          "y": -0.44496853810784226,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 10,
+          "at": 114,
+          "traceHash": "ebd2d7895ced92d810c9c93cb4753e110dd850657f1e0d858035724056082a32",
+          "reward": -0.19366643747441892,
+          "x": 0.2507118110430106,
+          "y": -0.34832285149014486,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 10,
+          "at": 82,
+          "traceHash": "16244ca2b9e85b7b807f3ebbfff1d6aafd59d3cb9b47c5d58543e94e6c059e10",
+          "reward": -0.37294915549228813,
+          "x": 0.15855523527090978,
+          "y": -0.4207211825404716,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 10,
+          "at": 78,
+          "traceHash": "79cdd2977557f500456a8641c66cd7ca078f2cc87500242f66a6b173e1962f56",
+          "reward": 0.18649490565991167,
+          "x": 0.48975622077526526,
+          "y": 0.2660788577412646,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 10,
+          "at": 92,
+          "traceHash": "95ee1f72610e7bf9ac3b97b8bda1422fb18be2d3b09ca65d1737db5f97d74065",
+          "reward": 0.2112218671723317,
+          "x": 0.5106412596213743,
+          "y": 0.26293100875739484,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 10,
+          "at": 114,
+          "traceHash": "bf9bf0dac9cddcf0813c3b12d372fa2c686c226e399f82b97c7398d0bb8969f0",
+          "reward": 0.18295360962408624,
+          "x": 0.4700246927275368,
+          "y": 0.24891904275754312,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 10,
+          "at": 82,
+          "traceHash": "b100d039e9d24e1776d883c4fff8a6362a93c36b705c73150fc51af62982d67b",
+          "reward": 0.06939540291836163,
+          "x": 0.40871056967162456,
+          "y": 0.3039307389757406,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "weights": [
+        1.1790316476952285,
+        1.5543278930708766,
+        0.07741457076743245
+      ],
+      "reward": 0.13714716727378196,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 2,
+          "at": 100,
+          "traceHash": "b421578bc772d56145b1a7f9f2443de2d875187f470879f2d6d0c07ad309ee8d",
+          "reward": 0.6052146915740881,
+          "x": 0.6506982827067331,
+          "y": 0.01575919727601522,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 2,
+          "at": 78,
+          "traceHash": "348ad5aa20b87236d8cb943b24ab9cf9f56912229739b799bd68262caa09098c",
+          "reward": 0.5466488289908087,
+          "x": 0.6209353296870301,
+          "y": -0.040141763410464125,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 2,
+          "at": 92,
+          "traceHash": "22949b4ca3f0abe808542ec467ce44ab43b27c083bc4db74e97ee42d156f2f7b",
+          "reward": 0.5273416244206364,
+          "x": 0.6166135101525162,
+          "y": -0.056186718194636394,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 2,
+          "at": 114,
+          "traceHash": "1ac4e882e1ce11cbbaa67423039fbd5f8670dbb58b59b4bb77a83df4b384575f",
+          "reward": 0.5383761907697595,
+          "x": 0.6352750213794863,
+          "y": 0.06487932055361345,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 2,
+          "at": 82,
+          "traceHash": "151ee78d8cf376f0a570c79f2262f54e65c2f08be13fea01ccf7ca54d508488a",
+          "reward": 0.4298349446113837,
+          "x": 0.5849396043753653,
+          "y": -0.11592183709982617,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 2,
+          "at": 78,
+          "traceHash": "b92346b8f9e0212c02157691e8c2443285a632b9ff2edb95e15272032b2b88f0",
+          "reward": -0.40012028851611314,
+          "x": 0.13686046382972575,
+          "y": -0.4227061126975615,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 2,
+          "at": 92,
+          "traceHash": "04eed83b8ace19b817d73a3f950c275ce323c02a08cc4ea2a9dcf9c33b182901",
+          "reward": -0.4380399190805665,
+          "x": 0.1761410686685445,
+          "y": -0.5000701421813017,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 2,
+          "at": 114,
+          "traceHash": "c4af9bd8083eb0770230c08f8e67d26c9fdab27c42976bdd24d3eaebf3856dd9",
+          "reward": -0.22420872150156052,
+          "x": 0.23805492612140533,
+          "y": -0.3616480100872778,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 2,
+          "at": 82,
+          "traceHash": "071396128eb94abbb409682f5f6c451a1c6b0c7d35f9cc108b94186ce9caf5ae",
+          "reward": -0.5136197876956017,
+          "x": 0.09138124918468245,
+          "y": -0.48673017236195415,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 2,
+          "at": 78,
+          "traceHash": "a7e0460b5283ddf77d453b3c29a231c31ca269c21cae9787afdcf4e0d0da0cc3",
+          "reward": 0.14279353169624065,
+          "x": 0.47995087547925896,
+          "y": 0.30282098010734587,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 2,
+          "at": 92,
+          "traceHash": "5f52f1b842a689518405e99bea99afcd7236f614630cfcd6b313400b6a8856d2",
+          "reward": 0.2419660536377897,
+          "x": 0.4988983234686544,
+          "y": 0.21816007206285581,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 2,
+          "at": 114,
+          "traceHash": "672a4d706dea03bf7b07b33d6d6d9cf92653a069e0b8e5d9deee8c1000a9ac88",
+          "reward": 0.21739602472659694,
+          "x": 0.48490789214886815,
+          "y": 0.2324705647409109,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 2,
+          "at": 82,
+          "traceHash": "807203c5ead496107b411bf6f8d77590df98bdc8fb4b636b2450692dad52e1ed",
+          "reward": 0.1093300009257032,
+          "x": 0.4497531108448547,
+          "y": 0.3022690530761196,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "weights": [
+        1.3163433912792244,
+        2.4684896152466536,
+        0.10863270982168614
+      ],
+      "reward": 0.1356704072927993,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 5,
+          "at": 100,
+          "traceHash": "6ba58657ff44966830ad7fb4469efae69e1ec93a3cb1ee06bdca92c1a1253608",
+          "reward": 0.6052146915740881,
+          "x": 0.6506982827067331,
+          "y": 0.01575919727601522,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 5,
+          "at": 78,
+          "traceHash": "0117f15448bd5fcaa988b7287b9d468be9f7d29628f5f7ada6548b59758dd7aa",
+          "reward": 0.4712212773850424,
+          "x": 0.6189541722805583,
+          "y": -0.1147510873029173,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 5,
+          "at": 92,
+          "traceHash": "81e01b47f1426148ec95ce02a75f1d898673ec2ca05baf008577256b83bca3bc",
+          "reward": 0.5297300789972583,
+          "x": 0.6159116723236602,
+          "y": -0.05349100711002636,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 5,
+          "at": 114,
+          "traceHash": "651db986cf994557786deb33d9536d19aca122470637a86a85efc610ddad1803",
+          "reward": 0.5671701807841845,
+          "x": 0.6389725630976937,
+          "y": 0.040125073842565605,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 5,
+          "at": 82,
+          "traceHash": "be91ac56ab14d867f88186bfb4a9f69cb2110589f186aebfcb6818fad9a015c4",
+          "reward": 0.41676611604026614,
+          "x": 0.5882439820016947,
+          "y": -0.13262049561762063,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 5,
+          "at": 78,
+          "traceHash": "9eae585f07757aea9e9ba586ca20dc3f8097f48ae9674b8e6048828ee3f43e74",
+          "reward": -0.5283437562264506,
+          "x": 0.11571252983226224,
+          "y": -0.5156916893963208,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 5,
+          "at": 92,
+          "traceHash": "20e471cd1d36b2c1af756309032b0eb4f30480c4d40b68665bd9315f91900e38",
+          "reward": -0.4142888621835904,
+          "x": 0.1597728363896047,
+          "y": -0.45824983244944334,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 5,
+          "at": 114,
+          "traceHash": "07b398fc880025a64658c822e6cbffa96b55e25b402663a3c1d22547333cd08f",
+          "reward": -0.2368463230805707,
+          "x": 0.23927881260656378,
+          "y": -0.36912016936950914,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 5,
+          "at": 82,
+          "traceHash": "2378e6fe32302bfff16c1181d40bc2a57a5eaad029f807b4e32fcbf19f467976",
+          "reward": -0.4111756188842943,
+          "x": 0.15412249990453117,
+          "y": -0.44036623053467405,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 5,
+          "at": 78,
+          "traceHash": "de93ea517850462107feb1d5322d70b97a7444f943fa69d0faa3df4f5c026220",
+          "reward": 0.1634758791033141,
+          "x": 0.47239098145084374,
+          "y": 0.2740245111219857,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 5,
+          "at": 92,
+          "traceHash": "ce052e580c6987dd668a1c4ad5548eb3e1cd2c85c7814373fd8c8b73e0c21848",
+          "reward": 0.3238094440472935,
+          "x": 0.5625686160711129,
+          "y": 0.20003120670876287,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 5,
+          "at": 114,
+          "traceHash": "4d80155d996aab599a7acf1b85fccae14b78790e1f1334d7cf9f3105087f1b0c",
+          "reward": 0.19264019316340678,
+          "x": 0.469436261956744,
+          "y": 0.24045450927626488,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 5,
+          "at": 82,
+          "traceHash": "fa6668ddada43ba0f7a7769d556d842bbe02e3e2ba4fcd9ba42d892a9e446bb2",
+          "reward": 0.08434199408644306,
+          "x": 0.41495574241533045,
+          "y": 0.29087090319809744,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "weights": [
+        1.235734856712883,
+        3.5678452573594805,
+        0.0689115897907208
+      ],
+      "reward": 0.11177043429840408,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 13,
+          "at": 100,
+          "traceHash": "f059dc8aed230a2d600ab9b4223d4b4662195f94bb933c18eb8e341bc8d1ccfc",
+          "reward": 0.5930422856421598,
+          "x": 0.6479612184863891,
+          "y": 0.023571912224983105,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 13,
+          "at": 78,
+          "traceHash": "4eb75b4c3168842ac535c19f12b4309be8976ceea8d13f45708d90b403b14a97",
+          "reward": 0.4757082562345558,
+          "x": 0.6215471907627235,
+          "y": -0.11145853249182286,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 13,
+          "at": 92,
+          "traceHash": "b66dfe06e6bfa85e44cbf9762d61f9aabc7dc642fee4431833101c2bd39367b5",
+          "reward": 0.30513634738280276,
+          "x": 0.5504291298415762,
+          "y": -0.20934423244209038,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "push",
+          "policy": 13,
+          "at": 114,
+          "traceHash": "fa6826b7c7c452b282179d34e9be840b74661bda6f51a2fff7b59b17f74580e9",
+          "reward": 0.6065182446509064,
+          "x": 0.6429678685636832,
+          "y": -0.0038324351346146934,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 13,
+          "at": 82,
+          "traceHash": "f96a0ad9c064aa26db6f1285afa0361a2e96ae70f8f81eebe757750057f743d9",
+          "reward": 0.34774500482676196,
+          "x": 0.5390161078237045,
+          "y": -0.14457666171546296,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 13,
+          "at": 78,
+          "traceHash": "806771602d62d851be33f8441b328c5050d8eb21f87692da19a957e430dcd872",
+          "reward": -0.48752037987072744,
+          "x": 0.11803603710177196,
+          "y": -0.45700371611631924,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 13,
+          "at": 92,
+          "traceHash": "91746526d897c43b7c7ab3a2645193c4779de666f893572b58e458e3423e0ada",
+          "reward": -0.37358419335813103,
+          "x": 0.1594408159575678,
+          "y": -0.391724319647197,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 13,
+          "at": 114,
+          "traceHash": "2bff7d0204be04a904189c703148896b42d47338d819e769a8ad27ac5d4e792f",
+          "reward": -0.23182553876968462,
+          "x": 0.23432384814467982,
+          "y": -0.34714854773677095,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 13,
+          "at": 82,
+          "traceHash": "b9b46c928968d1d1c75c7aaa90f3596e8697baec6aec0e9cfea33bcfe394499a",
+          "reward": -0.4053477558908495,
+          "x": 0.14343679449979824,
+          "y": -0.4078716640430253,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 13,
+          "at": 78,
+          "traceHash": "5e924a11166033ceac77640098c7597abc79b4235dd28ff1fce5306111795f6e",
+          "reward": 0.11434612970427806,
+          "x": 0.46048415579844587,
+          "y": 0.3033194393442468,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 13,
+          "at": 92,
+          "traceHash": "667becdb33c6af68dc369d2b10b7400b539ad978fedc9f8f16ab79e08c3e04df",
+          "reward": 0.21107490700425155,
+          "x": 0.46716458322410065,
+          "y": 0.2105437514014142,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 13,
+          "at": 114,
+          "traceHash": "94d1ebaed842e37e20953e4e5af236725b2127a8ec57b3908b083e5e6409ff04",
+          "reward": 0.18574834006584487,
+          "x": 0.4870669630531396,
+          "y": 0.264953331976128,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 13,
+          "at": 82,
+          "traceHash": "6f988ae5bb96343913d8f6de1850188dec4e0f48ca9dd9ff18d75a666dc53c08",
+          "reward": 0.11197399825708468,
+          "x": 0.4554062774760555,
+          "y": 0.3051733637194215,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "weights": [
+        1.028128621727228,
+        3.7337634852156043,
+        0.10828501185402274
+      ],
+      "reward": 0.07992398407520968,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 6,
+          "at": 100,
+          "traceHash": "3a5272676a9408e08a3be0a2a4fa09c51be348f2df70f671aa0d0878042903c1",
+          "reward": 0.3995211150280456,
+          "x": 0.5887346428707748,
+          "y": 0.08716315015529491,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 6,
+          "at": 78,
+          "traceHash": "7587488b0b8d91c0e5d082b0cfdaf2118fc368a2918b48407653f1bf742113b4",
+          "reward": 0.31566118626124307,
+          "x": 0.5335752854386788,
+          "y": -0.10218237558106538,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 6,
+          "at": 92,
+          "traceHash": "05c784f2d0864a82fcaccc3a0386a430d7e8aef4aebed65f0a9bdde5e7558e38",
+          "reward": 0.4272424858451956,
+          "x": 0.5823196803931635,
+          "y": 0.0462427233294907,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 6,
+          "at": 114,
+          "traceHash": "9561660ac3f7e5c757e09cc17704bb582cc6baf508ef19c98de529c358c68554",
+          "reward": 0.4517239880516907,
+          "x": 0.5663806806627139,
+          "y": 0.005065391024189949,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 6,
+          "at": 82,
+          "traceHash": "5cde9c19fba3db46325f975270f84e0d5fe730f50fd1fb938e73b2872a6342a3",
+          "reward": -0.25113908294771353,
+          "x": 0.11892094454375265,
+          "y": -0.195620514031002,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 6,
+          "at": 78,
+          "traceHash": "3d6d0b78e37313f7a8dcf92cbe6948c7f41f9f6c09287a60d141b8614708c5db",
+          "reward": -0.671739334068229,
+          "x": -0.023726801248198866,
+          "y": -0.3937707562577465,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 6,
+          "at": 92,
+          "traceHash": "b08bcfe92b2fd76e2ad2943babd865133337adc09ffdace5e8c61841ed4f19f9",
+          "reward": 0.3063017241787114,
+          "x": 0.6586314001700129,
+          "y": -0.11210723562907896,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 6,
+          "at": 114,
+          "traceHash": "2ab16fbc774482080b259390af90008557757e0e0deba946a7e471f0aeefa229",
+          "reward": -0.44988429342969727,
+          "x": 0.10188087027703314,
+          "y": -0.31127521394683233,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 6,
+          "at": 82,
+          "traceHash": "d49aa958a588b43e8d21990df3a8bf2d490c9a804cf7f797c3fd2ac1d0988b40",
+          "reward": 0.251475433918871,
+          "x": 0.6486186564164855,
+          "y": -0.1544268702701708,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "delay",
+          "policy": 6,
+          "at": 78,
+          "traceHash": "a7dae1be907f315b94cae71b33d66bcb27207d4b46ee9c6d1a97b238fa0ae15c",
+          "reward": 0.07651032252059914,
+          "x": 0.4620864393433964,
+          "y": 0.2700562533126295,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 6,
+          "at": 92,
+          "traceHash": "77e0e0b315fe28bdb419bf1fb32b4cf3c6dfc39497af04df046032ea3f20d423",
+          "reward": 0.16300813341745862,
+          "x": 0.46951893378251974,
+          "y": 0.18714695275437193,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "delay",
+          "policy": 6,
+          "at": 114,
+          "traceHash": "7180e8d924d6c7065958c4fa60468a3cc54a5cd6aaf9d258a33f63d06fa9ac05",
+          "reward": 0.02210896720825152,
+          "x": 0.3964236060223729,
+          "y": 0.258806824437956,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 6,
+          "at": 82,
+          "traceHash": "5905f166a67a5531eadf92d2241935c23a786278cd288a6c46160c5ed7878b1e",
+          "reward": -0.0017788530067008035,
+          "x": 0.41425996219606614,
+          "y": 0.29802353050108316,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "weights": [
+        1.0515797156724147,
+        1.2440390475094318,
+        0.09119482585228979
+      ],
+      "reward": 0.05428081585487247,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 7,
+          "at": 100,
+          "traceHash": "92f85f4b29c929f48bfc0be77a830c6fedd0abcb3400b1fb34f3d727e858e5ee",
+          "reward": 0.5827818962094159,
+          "x": 0.6377165560515173,
+          "y": 0.005173874171784574,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 7,
+          "at": 78,
+          "traceHash": "f3fc28cb127e69c4cd12a69610593a1fcfcbfce69ff8738acff19dce6e18b506",
+          "reward": 0.36983023653347735,
+          "x": 0.5735218431955653,
+          "y": -0.14706144531294668,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 7,
+          "at": 92,
+          "traceHash": "86dfdc7dba0eb13be99018217b570492c70bc8c47ba22cb705b8a50028b63c2e",
+          "reward": 0.5467326779917905,
+          "x": 0.6191297834754375,
+          "y": -0.016561420143363523,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 7,
+          "at": 114,
+          "traceHash": "9b00aa4abc6a359497d5306f7c979d9c5cdd57fd7e914a7bb5ebb0009ece5bf7",
+          "reward": 0.515557744104089,
+          "x": 0.6204872505335097,
+          "y": -0.049196224307912755,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 7,
+          "at": 82,
+          "traceHash": "c2144452f874a2a047fdf048fceac04074b5d8db9a49437499e793db1bff5949",
+          "reward": -0.07874252547503241,
+          "x": 0.271844096407304,
+          "y": -0.2787260129065935,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 7,
+          "at": 78,
+          "traceHash": "e53acef8984c3d16571edfa8827d2ab8dcabd7733243e8df2df5caf262d65474",
+          "reward": -0.5472560411902626,
+          "x": 0.0963475706784953,
+          "y": -0.47100636745987773,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 7,
+          "at": 92,
+          "traceHash": "7f8e84ea90774e9024b4cf524acaed3e5e89380efdbff6cc6cd377b6ed214a56",
+          "reward": -0.42466240549161116,
+          "x": 0.1566983377366839,
+          "y": -0.421994457560889,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 7,
+          "at": 114,
+          "traceHash": "d4de41f94f999140b9d031e2bc10fb22dd52bc251f70084f5a5285038d5cd8b8",
+          "reward": -0.4279757888972244,
+          "x": 0.17311142881593292,
+          "y": -0.4487902667165822,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 7,
+          "at": 82,
+          "traceHash": "764e2e5370306f886f2a8c320fa51c3a4c43443c80db08474aa605850301045f",
+          "reward": -0.407612198837329,
+          "x": 0.14550274133468405,
+          "y": -0.39309916271584505,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 7,
+          "at": 78,
+          "traceHash": "cdfc85122726836e238e10c4ff2e47e069254de65782fc10e74191602fda832e",
+          "reward": 0.013243252620725739,
+          "x": 0.3897421546620794,
+          "y": 0.3112630818756477,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 7,
+          "at": 92,
+          "traceHash": "3407a64f75c4b0eb4f0b63ff3e60f1c9ad20c72cd68bb088bdd05563ff107055",
+          "reward": 0.2420043473165199,
+          "x": 0.5242519677246689,
+          "y": 0.22080385229124536,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 7,
+          "at": 114,
+          "traceHash": "2bbae1b1118587542c89c256c478b8aa5df5dfacddc7cddc9e8044793b6f476e",
+          "reward": 0.18350114312774357,
+          "x": 0.4761928723281167,
+          "y": 0.2303886098823187,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 7,
+          "at": 82,
+          "traceHash": "6aeed0eb46d0ad25ab7d178cb98f1b4942d4a3218db6aa866f881d190a1b8104",
+          "reward": 0.13824826810104004,
+          "x": 0.46052221479582267,
+          "y": 0.2535651970674409,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "weights": [
+        1.0863734104437754,
+        2.6702024647966027,
+        0.11105962369590998
+      ],
+      "reward": 0.0420850915939834,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 4,
+          "at": 100,
+          "traceHash": "3839211bbbf78650a9aa4a01a270eeaf34c178cf5365e077e6a46c1f9e66284a",
+          "reward": 0.49498896959780764,
+          "x": 0.6116411523314838,
+          "y": 0.05560272413113139,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 4,
+          "at": 78,
+          "traceHash": "66842e1f098007b0a381a87fe408c4bd9f4a574d60691e49b9e060f21c30715a",
+          "reward": 0.4837699098062207,
+          "x": 0.6045940503125873,
+          "y": -0.05411216204654863,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 4,
+          "at": 92,
+          "traceHash": "f8aa87553e97092ff6ff7dc52a51786ae8d4e9a7950dc80fdb20548049ba28b8",
+          "reward": 0.39699916945759745,
+          "x": 0.5829506031286523,
+          "y": -0.11729432862560324,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 4,
+          "at": 114,
+          "traceHash": "f7c62ea98e03dcb140917c65a82ad9c97b97714dca3a10a56ae0bf8387154681",
+          "reward": 0.5087075405197059,
+          "x": 0.6118882926387802,
+          "y": 0.036489485847927966,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 4,
+          "at": 82,
+          "traceHash": "bc7575f1f7500047bf79b30eaea72072cb360247e894a0d51aae21b56fea7325",
+          "reward": 0.2462179681149802,
+          "x": 0.5087426940830869,
+          "y": -0.180549132719492,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 4,
+          "at": 78,
+          "traceHash": "d6072634251a8f504d980849def43b185d481663728adb1d804f726412cdbb2b",
+          "reward": -0.677276895886662,
+          "x": 0.02608223058693209,
+          "y": -0.48839036643753625,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 4,
+          "at": 92,
+          "traceHash": "36746d1567d134acac231ee5e7b26c9af19254d695c79af7111be972bfca71a6",
+          "reward": -0.5887892371796385,
+          "x": 0.06492559202073993,
+          "y": -0.4472092448363876,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 4,
+          "at": 114,
+          "traceHash": "d39ca1813b16a180f032e8c53c9fb9f17e58f1cff5592a2ea89b79f16288186d",
+          "reward": -0.3805120263604971,
+          "x": 0.15730241773891207,
+          "y": -0.3517894710780484,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 4,
+          "at": 82,
+          "traceHash": "70739857175a5bff795a0b7c4c632228e531c3516715b86a53e29c473da2084b",
+          "reward": -0.6544794263160896,
+          "x": 0.039441821038033245,
+          "y": -0.47268571885426297,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 4,
+          "at": 78,
+          "traceHash": "85810bd9068bd760c61b6eb2d6123fc3b679b3bbc0f46882e5afd24772ef68f3",
+          "reward": 0.020753873594420123,
+          "x": 0.4204922830518501,
+          "y": 0.3194418036341,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 4,
+          "at": 92,
+          "traceHash": "ec2e4a1325047f6d246c5c9fcee9ba6e984cdb6a6fab783facd26093c9295df0",
+          "reward": 0.21376050303141142,
+          "x": 0.49398369076336063,
+          "y": 0.20159848549588208,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 4,
+          "at": 114,
+          "traceHash": "717f6ea2acd9e4ddae003054349d1588c5f1d59023c3e00fe70515f474134fa7",
+          "reward": 0.26638790489799713,
+          "x": 0.5337918169064902,
+          "y": 0.19133930066990706,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "delay",
+          "policy": 4,
+          "at": 82,
+          "traceHash": "f44959df98c06c540d816efa260b4a2fbeea59576a9794e67dd84618533f6c8a",
+          "reward": 0.21657793744453102,
+          "x": 0.5053042181297891,
+          "y": 0.2152000543929921,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "id": 0,
+      "weights": [
+        1.0424992215121165,
+        1.7064142422750592,
+        0.06332684352993966
+      ],
+      "reward": 0.1967672301291788,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 0,
+          "at": 100,
+          "traceHash": "111fc73065240debcc9fe7c3de0ef265580991c9a48e5b97ab7304624e2ace08",
+          "reward": 0.5389614560064083,
+          "x": 0.6168321609625459,
+          "y": 0.021607220085833618,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 0,
+          "at": 118,
+          "traceHash": "4070ba7b2a71c6acb5162c4227fe45a154b3eb54f2c6cfd6702fc57b4c3506ec",
+          "reward": 0.5237068721572712,
+          "x": 0.6141658815119866,
+          "y": 0.030732060692278077,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 0,
+          "at": 126,
+          "traceHash": "6182adbec14e2dd61782b17e2b1219f3f5d8edd657eafb3299e8eee515fe111b",
+          "reward": -0.030567760754508053,
+          "x": 0.1928381776905751,
+          "y": -0.14424991771791398,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "push",
+          "policy": 0,
+          "at": 88,
+          "traceHash": "83e94a2ada343e69ab109d4e9c2df18b58e03f98c00b76e4aa889560692424c6",
+          "reward": -0.2563207066214187,
+          "x": 0.13176261415646262,
+          "y": -0.3051244997609593,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "push",
+          "policy": 0,
+          "at": 72,
+          "traceHash": "28aa27e7944ccb36b410e178079e1127ac7f44ddf9e443462df29c63a60fbf14",
+          "reward": 0.5398734554187564,
+          "x": 0.6085777820183402,
+          "y": -0.010492726361575933,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 0,
+          "at": 77,
+          "traceHash": "4b5df347eba932996e5ddbd37cff8ff12ddfab48ee4ab758516c057aa5384804",
+          "reward": 0.5655987682050156,
+          "x": 0.6241720850746229,
+          "y": -0.0004340532936104002,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 0,
+          "at": 118,
+          "traceHash": "d6c83e68b4001ec8af37293edb89dea345fd1b277dc00db580bf0e78e103e456",
+          "reward": 0.34375766471553326,
+          "x": 0.46273969501493056,
+          "y": 0.004389804465847405,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 0,
+          "at": 126,
+          "traceHash": "9e37dcd2ff3ef69288c829eefc714d23f8c3e6ea14497e9e28406209d62a0000",
+          "reward": -0.16659657926478283,
+          "x": 0.25355419460310946,
+          "y": -0.2865385672015573,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 0,
+          "at": 88,
+          "traceHash": "5996cd99a34b075ec4fee0deebd23664c4571d03f839442bc73e32d10a25b18f",
+          "reward": 0.42239329652677504,
+          "x": 0.588743190447369,
+          "y": 0.015693723455432945,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 0,
+          "at": 72,
+          "traceHash": "112fd7fa5a150fbc542bde9bc0a9e0fa7975b6e30988124944cc9476d6153da7",
+          "reward": -0.47983948640382446,
+          "x": 0.13182476612403016,
+          "y": -0.44914094935909865,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 0,
+          "at": 77,
+          "traceHash": "763a6c2c6889addb6b399067258aab29ad3ff0672811b78d81b47b75b78ad283",
+          "reward": 0.4581692886227061,
+          "x": 0.6881747479248314,
+          "y": -0.06930595651028411,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "delay",
+          "policy": 0,
+          "at": 118,
+          "traceHash": "1dcf5ef40fa12da24133cca422fc1889e7c6a2aef5b9bb816011632b205d5361",
+          "reward": 0.1676542550251594,
+          "x": 0.4907888751693422,
+          "y": 0.25762031140477387,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 0,
+          "at": 126,
+          "traceHash": "ec8f2c1eb30b94d217ebc2d4a9edb79b88bdc4e98b0ffa08ffe954cc778e5627",
+          "reward": 0.23700851804159434,
+          "x": 0.5209534877234226,
+          "y": 0.22355953619027422,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 0,
+          "at": 88,
+          "traceHash": "46f464635d4acdb9a56a7cb749dab77f93323550cf39ce074b765acee1fc3f90",
+          "reward": 0.17126780016259513,
+          "x": 0.49546149306598697,
+          "y": 0.2554704050121011,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 0,
+          "at": 72,
+          "traceHash": "714b3cca29c924cc90faa040d177ae21e09dfbf21f7bc9bd4c4d003469ea7c53",
+          "reward": 0.07423845065402515,
+          "x": 0.44485910296190906,
+          "y": 0.2976949019014296,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 0,
+          "at": 77,
+          "traceHash": "0f4bccb3e8f1e75f986070e63d0129087311914e06674fa0a55411e29436d488",
+          "reward": 0.03897038957555474,
+          "x": 0.43270376407792954,
+          "y": 0.32452669189102845,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "weights": [
+        1.1652932970467178,
+        2.7535649684957764,
+        0.08257120406724505
+      ],
+      "reward": 0.19285820681453317,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 12,
+          "at": 100,
+          "traceHash": "330dd2daeb199506e41e8af982052306258a808a99e91c2e1b3f02eebb8fb9e2",
+          "reward": 0.6068170667962545,
+          "x": 0.6531689620298589,
+          "y": 0.014682755804988248,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 12,
+          "at": 118,
+          "traceHash": "0562d7e03baa02f82f83f882601e11ca7fded0039eeb732ee94b4f8dfa9220b6",
+          "reward": 0.5741942755401076,
+          "x": 0.6442079146639464,
+          "y": -0.03452383263890857,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 12,
+          "at": 126,
+          "traceHash": "2990fd81f6e38ff1dded080ea06c77dd179b2fa2729e683ee1f2238350576160",
+          "reward": 0.04558367371911014,
+          "x": 0.2545749162989441,
+          "y": -0.1386559886822791,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "push",
+          "policy": 12,
+          "at": 88,
+          "traceHash": "6e340a9bb6691ad60b090509e6012815977f599c624bd4f8fa74e8e5c9fcf32f",
+          "reward": -0.27905170214316477,
+          "x": -0.007000798419262177,
+          "y": -0.17526194513870602,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "push",
+          "policy": 12,
+          "at": 72,
+          "traceHash": "18b13d9980482a0c66f01645e42857502d0382eb9c9c9f03e0eebb8dc2dd43cb",
+          "reward": 0.45684299177870935,
+          "x": 0.6067181978007026,
+          "y": -0.1096360617703065,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 12,
+          "at": 77,
+          "traceHash": "edb6933e8632749c6618f634a991268dcc47862b153971e4d55556a05be6e740",
+          "reward": 0.5836351515364303,
+          "x": 0.6357174637698692,
+          "y": -0.01823547246172736,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 12,
+          "at": 118,
+          "traceHash": "1212d5be3ad09af5e5a5ca3f14d0408eb516e56c0697b519f75ccf3c56e2e3dd",
+          "reward": -0.22921372812171845,
+          "x": 0.2443784693885978,
+          "y": -0.34171784813663947,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 12,
+          "at": 126,
+          "traceHash": "68c37f879cef082d46c62d1bd9162b91046930db61fb0952ab23e2de84557383",
+          "reward": -0.1629270357025466,
+          "x": 0.26778541246225107,
+          "y": -0.30571621203359023,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 12,
+          "at": 88,
+          "traceHash": "ac48499af40fd8eee8441f15b39936a76e3e29da5483ea4c8ef36b00665d3a6b",
+          "reward": 0.5033796360133446,
+          "x": 0.6996665373667933,
+          "y": -0.0574465459524723,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 12,
+          "at": 72,
+          "traceHash": "40f94776e9f7e2fa0a129065ce232b18e1cd6950bddde4e38fc3b125e4b172dc",
+          "reward": 0.3116893267550442,
+          "x": 0.49901489796236553,
+          "y": 0.05318935682054764,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 12,
+          "at": 77,
+          "traceHash": "2afa832dc8a0b13f71c6e30a83575840bd28a6bd2ec6d7b0dfac815e96772791",
+          "reward": -0.3606119193058255,
+          "x": 0.17287504220327435,
+          "y": -0.38052613416906045,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 12,
+          "at": 118,
+          "traceHash": "299baddc815d7473888105e332e6e8a4f08331e8d338d7ff90406e3480bcbc56",
+          "reward": 0.167808878051216,
+          "x": 0.4732151716989402,
+          "y": 0.2595114696562555,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 12,
+          "at": 126,
+          "traceHash": "b8da2be32e864ab5226c7fbedb35381d3076ca02ec6fead1924840d488c39c9c",
+          "reward": 0.23967092811122442,
+          "x": 0.5219081653191068,
+          "y": 0.2380456889569248,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 12,
+          "at": 88,
+          "traceHash": "a46d7188ba0d2221770e0c691dbf117c28aa48767a5c6395df11de42631e0a86",
+          "reward": 0.38450612819701735,
+          "x": 0.5890089333059289,
+          "y": 0.16252163695512253,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "delay",
+          "policy": 12,
+          "at": 72,
+          "traceHash": "1e9b01bfbc82540958a3254b3adc92e2f4799134395dce743238744a9f911f7f",
+          "reward": 0.21235688892674284,
+          "x": 0.5015250834254591,
+          "y": 0.24363549664850065,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 12,
+          "at": 77,
+          "traceHash": "f251599f786eb49e24623e3a6de707e1941d3ec4f6f78e9779d6dc5e8343abf1",
+          "reward": 0.031050748880583637,
+          "x": 0.4268340863055244,
+          "y": 0.3497291895361837,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "weights": [
+        1.1824515861575493,
+        3.5322592575103045,
+        0.08354637692682444
+      ],
+      "reward": 0.06288718017392353,
+      "episodes": [
+        {
+          "scenario": "clean",
+          "policy": 1,
+          "at": 100,
+          "traceHash": "1006b05a2aa334103630fd00a74cc63272aa1c73ab5fb20255a0a2a98a5ef8fd",
+          "reward": 0.5613583148149656,
+          "x": 0.6304477122693473,
+          "y": 0.03496984334916754,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 1,
+          "at": 118,
+          "traceHash": "f8be15e51adfe0c4c3cc4896d1f8c33c61ee2063516004c355f4fe7d9e27ce1c",
+          "reward": 0.5333229635604684,
+          "x": 0.6182903507063808,
+          "y": -0.04770328150323292,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 1,
+          "at": 126,
+          "traceHash": "a7fb312599cb385e5a338b2292b626b1c38af8008782bceaad883595a41e367b",
+          "reward": -0.16743375525371001,
+          "x": 0.10762842905198415,
+          "y": -0.1710130710457276,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "push",
+          "policy": 1,
+          "at": 88,
+          "traceHash": "65b80f2e7925bfba5de59b7f563175f6fcba50643be5796254176f20e98075db",
+          "reward": -0.3304244312967643,
+          "x": 0.08039524230926177,
+          "y": -0.3247681470244279,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "push",
+          "policy": 1,
+          "at": 72,
+          "traceHash": "74b1814ed43a4ba3cc2308c8cee888b89c060fdc00e22a0ecf559488468cf082",
+          "reward": 0.49832378451003057,
+          "x": 0.6004627425902677,
+          "y": -0.06145074300365669,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "push",
+          "policy": 1,
+          "at": 77,
+          "traceHash": "37a767715ccd63a706e809fe7f15c4ec322fcb70aef4f22f9c9431ee994b59b5",
+          "reward": 0.5731670426411665,
+          "x": 0.6309885931056751,
+          "y": -0.01942119146956764,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "scenario": "slip",
+          "policy": 1,
+          "at": 118,
+          "traceHash": "4d974a1e00dc18ed06a8c16e599c5ec892dc373d401eefaaba825a5a8a28c62f",
+          "reward": -0.16683228230264177,
+          "x": 0.23787427202887426,
+          "y": -0.2666634612567195,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 1,
+          "at": 126,
+          "traceHash": "11accf3eb54b765cd7ed6249b7b8f759deb7c53cf9822e48c25315db1ee93f0b",
+          "reward": -0.0931810767266695,
+          "x": 0.2923967370687872,
+          "y": -0.2506228285820739,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 1,
+          "at": 88,
+          "traceHash": "70e28e6f2b0ab3f284d60b0ef93035bc27ede1f9c78defb9bfad67cf6fed830b",
+          "reward": -0.45469130690988124,
+          "x": 0.12871447306445846,
+          "y": -0.4106274357021844,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 1,
+          "at": 72,
+          "traceHash": "a4fe1c91ffeec4c6085f146551563af98eacac576761383270e83992a6e79be8",
+          "reward": -0.5814036219671684,
+          "x": 0.07345727657449926,
+          "y": -0.4722458133730297,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "slip",
+          "policy": 1,
+          "at": 77,
+          "traceHash": "b60e035d472ee4782c3e832e5a879d5c2b4786fa2294f47e13f9364154aa36d3",
+          "reward": -0.5474015647886536,
+          "x": 0.05879429795362056,
+          "y": -0.4280964074120925,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 1,
+          "at": 118,
+          "traceHash": "34948508999a837e3687636ce88dc445f6ade3f6aa0992c7337d134d1d066a74",
+          "reward": 0.15449552612448902,
+          "x": 0.4620604680072573,
+          "y": 0.25516813726960225,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 1,
+          "at": 126,
+          "traceHash": "83496433a82eece5859ed044c9e9abdbdd3fcc455c2d3ade2721a6013c509afc",
+          "reward": 0.28409158501165044,
+          "x": 0.5382308082301677,
+          "y": 0.210052583628116,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 1,
+          "at": 88,
+          "traceHash": "1b2f1ca8473c361a5c08603ed7888ccf0d4ca9e7b943ad37e0f6a039ffb16e06",
+          "reward": 0.27551767404281424,
+          "x": 0.536137460250297,
+          "y": 0.21432767284878368,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 1,
+          "at": 72,
+          "traceHash": "69cee20fe728e5c10d410491376a5c3c1bf8c78437d9737861d76e63f6f0c589",
+          "reward": 0.240827409455621,
+          "x": 0.5144457175770504,
+          "y": 0.22612807319937872,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "scenario": "delay",
+          "policy": 1,
+          "at": 77,
+          "traceHash": "2ebe9250e1f385a7feee6a39565bd019d97a07d3b8ad545983feb4d9431b91ce",
+          "reward": 0.22645862186706,
+          "x": 0.48416383845748423,
+          "y": 0.1879755693500628,
+          "fallAt": null,
+          "success": true
+        }
+      ]
+    }
+  ],
+  "id": 0,
+  "weights": [
+    1.0424992215121165,
+    1.7064142422750592,
+    0.06332684352993966
+  ]
+}

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178mm" height="238mm" viewBox="0 0 850 1137" role="img" aria-labelledby="title description" font-family="DejaVu Sans,sans-serif">
+  <title id="title">Keep the current controller · Moderate simulation · Aftermath</title>
+  <desc id="description">Release decision and all flagged missions. Current finished 41 of 80. Update finished 47 of 80. 7 walks were lost.</desc>
+  <rect width="850" height="1137" fill="#fff"/>
+  <rect width="850" height="65" fill="#172022"/>
+  <g transform="translate(36 16) scale(.8)" fill="#fff"><g fill="#ffce45">
+    <path d="M0 35 17 5h9L9 35Z"/>
+    <path d="M14 35 31 5h9L23 35Z"/>
+    <path fill="#78dbcb" d="m32 25 5-9 11 19H38Z"/>
+  </g><g transform="translate(58 9)" fill-rule="evenodd">
+    <path d="M0 22 8 0h7l8 22h-6l-1.4-4.4H7.3L6 22ZM8.7 13h5.5L11.5 5Z"/>
+    <path d="M25 22V0h17v5H31v4h9v5h-9v8Z"/>
+    <path d="M44 0h19v5h-6.5v17h-6V5H44Z"/>
+    <path d="M66 0h17v5H72v3.5h9v4.6h-9V17h11v5H66Z"/>
+    <path d="M86 0h15l4 4v8l-4 3 5 7h-7l-4.4-6.5H92V22h-6ZM92 5v6h6l1-1V6l-1-1Z"/>
+    <path d="M109 22V0h7l5 10 5-10h7v22h-5.5V9L122 19h-2l-5.5-10v13Z"/>
+    <path d="M135 22l8-22h7l8 22h-6l-1.4-4.4h-8.3L141 22ZM143.7 13h5.5l-2.7-8Z"/>
+    <path d="M155 0h19v5h-6.5v17h-6V5H155Z"/>
+    <path d="M177 0h6v8h7V0h6v22h-6v-9h-7v9h-6Z"/>
+  </g></g>
+  <text x="814" y="39" text-anchor="end" font-size="15" fill="#fff" font-weight="bold">RELEASE DECISION    /    MODERATE    /    SIMULATION</text>
+  <text x="36" y="111" text-anchor="start" font-size="34" fill="#172022" font-weight="bold">Keep the current controller</text>
+  <text x="814" y="108" text-anchor="end" font-size="22" fill="#923217" font-weight="bold">HOLD</text>
+  <text x="36" y="140" text-anchor="start" font-size="17" fill="#172022">Update gained 13 walks but lost 7 that Current finished. One loss blocks release.</text>
+  <text x="36" y="183" text-anchor="start" font-size="15" fill="#48585c" font-weight="bold">Current finishes</text><text x="36" y="218" text-anchor="start" font-size="29" fill="#00685e" font-weight="bold">41 of 80</text>
+  <text x="260" y="183" text-anchor="start" font-size="15" fill="#48585c" font-weight="bold">Update finishes</text><text x="260" y="218" text-anchor="start" font-size="29" fill="#96540b" font-weight="bold">47 of 80</text>
+  <text x="483" y="183" text-anchor="start" font-size="15" fill="#48585c" font-weight="bold">Net change</text><text x="483" y="218" text-anchor="start" font-size="29" fill="#172022" font-weight="bold">+6</text>
+  <text x="655" y="183" text-anchor="start" font-size="15" fill="#48585c" font-weight="bold">New falls</text><text x="655" y="218" text-anchor="start" font-size="29" fill="#172022" font-weight="bold">0</text>
+  <text x="36" y="247" text-anchor="start" font-size="15" fill="#48585c">13 gains · 7 losses · Completion change +7.5 points (paired 95% interval -2.5 to +16.25)</text>
+  <path d="M36 264H814" stroke="#acbbbc"/>
+  <text x="36" y="292" text-anchor="start" font-size="17" fill="#172022" font-weight="bold">FULL STUDY    /    80 MATCHED MISSIONS</text>
+  <text x="36" y="318" text-anchor="start" font-size="16" fill="#172022">Current requests 20 cm/s. Update adds a learned speed rule. Both use VelStand.</text>
+  <text x="36" y="342" text-anchor="start" font-size="16" fill="#172022">Finish at 6 s with at least 45 cm forward, under 20 cm off center and no fall.</text>
+  <g><text x="36" y="377" text-anchor="start" font-size="15" fill="#48585c" font-weight="bold">Side push</text><text x="36" y="403" text-anchor="start" font-size="18" fill="#172022" font-weight="bold">14 → 12 of 20</text><text x="234" y="377" text-anchor="start" font-size="15" fill="#48585c" font-weight="bold">Sensor lag</text><text x="234" y="403" text-anchor="start" font-size="18" fill="#172022" font-weight="bold">7 → 5 of 20</text><text x="432" y="377" text-anchor="start" font-size="15" fill="#48585c" font-weight="bold">Slick floor</text><text x="432" y="403" text-anchor="start" font-size="18" fill="#172022" font-weight="bold">1 → 11 of 20</text><text x="630" y="377" text-anchor="start" font-size="15" fill="#48585c" font-weight="bold">Combined</text><text x="630" y="403" text-anchor="start" font-size="18" fill="#172022" font-weight="bold">19 → 19 of 20</text><text x="36" y="430" text-anchor="start" font-size="15" fill="#48585c">Finishes by condition · Current → Update · Clean reference excluded.</text></g>
+  <text x="36" y="472" text-anchor="start" font-size="17" fill="#172022" font-weight="bold">7 FLAGGED MISSIONS</text>
+  <text x="814" y="472" text-anchor="end" font-size="15" fill="#923217" font-weight="bold">* Lost finish</text>
+  <text x="36" y="500" text-anchor="start" font-size="15" fill="#48585c">Current and Update show cm off center. Forward shows Update travel in cm.</text>
+  <text x="40" y="530" text-anchor="start" font-size="13" fill="#48585c" font-weight="bold">ID</text><text x="86" y="530" text-anchor="start" font-size="13" fill="#48585c" font-weight="bold">Condition</text><text x="268" y="530" text-anchor="end" font-size="13" fill="#48585c" font-weight="bold">Start</text><text x="383" y="530" text-anchor="end" font-size="13" fill="#48585c" font-weight="bold">Current</text><text x="493" y="530" text-anchor="end" font-size="13" fill="#48585c" font-weight="bold">Update</text><text x="604" y="530" text-anchor="end" font-size="13" fill="#48585c" font-weight="bold">Forward</text><text x="626" y="530" text-anchor="start" font-size="13" fill="#48585c" font-weight="bold">Update outcome</text>
+  <path d="M36 540H814" stroke="#acbbbc"/>
+  <g data-mission="08" data-current="a9ad38af91b41674d7098bf77795d0e5c8c3952e1815d78ebc7db88e5f22cf95" data-update="1d08e3fd74be851bf389a0b78a40d029ea94b8728f7e2acea17eb4248acf8248">
+      <rect x="36" y="541" width="778" height="51" fill="#edf2f0"/><text x="40" y="571.6" text-anchor="start" font-size="16" fill="#172022" font-weight="bold">08</text><text x="86" y="571.6" text-anchor="start" font-size="16" fill="#172022">Combined</text><text x="268" y="571.6" text-anchor="end" font-size="16" fill="#48585c">1.38 s</text><text x="383" y="571.6" text-anchor="end" font-size="16" fill="#00685e">19.4</text><text x="493" y="571.6" text-anchor="end" font-size="16" fill="#96540b">22.4</text><text x="604" y="571.6" text-anchor="end" font-size="16" fill="#96540b">59.0</text><text x="626" y="571.6" text-anchor="start" font-size="16" fill="#923217" font-weight="bold">Off course *</text>
+    </g><g data-mission="22" data-current="a6daf4270845c8ddd3a4c9f599839a2f25c61e45c07ee3e6e7b1c1d8516f7fb4" data-update="744381776e472262c0a9cde14d6c52b6166f98716097ae2603f0a48b22de81f8">
+      <text x="40" y="623.6" text-anchor="start" font-size="16" fill="#172022" font-weight="bold">22</text><text x="86" y="623.6" text-anchor="start" font-size="16" fill="#172022">Sensor lag</text><text x="268" y="623.6" text-anchor="end" font-size="16" fill="#48585c">1.78 s</text><text x="383" y="623.6" text-anchor="end" font-size="16" fill="#00685e">19.7</text><text x="493" y="623.6" text-anchor="end" font-size="16" fill="#96540b">23.4</text><text x="604" y="623.6" text-anchor="end" font-size="16" fill="#96540b">48.1</text><text x="626" y="623.6" text-anchor="start" font-size="16" fill="#923217" font-weight="bold">Off course *</text>
+    </g><g data-mission="42" data-current="bfd468fa56eca17ff20ecd09e3588ebcfefc0468120c6c0aed51d8da8e645ffd" data-update="6d4a12dbf8a6d26ea5de77ee3be98ede90089f6d4fd6d82c36412b5c24b7ddc9">
+      <rect x="36" y="645" width="778" height="51" fill="#edf2f0"/><text x="40" y="675.6" text-anchor="start" font-size="16" fill="#172022" font-weight="bold">42</text><text x="86" y="675.6" text-anchor="start" font-size="16" fill="#172022">Sensor lag</text><text x="268" y="675.6" text-anchor="end" font-size="16" fill="#48585c">2.32 s</text><text x="383" y="675.6" text-anchor="end" font-size="16" fill="#00685e">11.8</text><text x="493" y="675.6" text-anchor="end" font-size="16" fill="#96540b">24.4</text><text x="604" y="675.6" text-anchor="end" font-size="16" fill="#96540b">42.8</text><text x="626" y="675.6" text-anchor="start" font-size="16" fill="#923217" font-weight="bold">Short and wide *</text>
+    </g><g data-mission="54" data-current="5679fd744a6e0a54a1d78d1da49a900efcbdeaf755126b1770fba8cc6cb2d7b4" data-update="d7723f4bf9056b7db4bed7854e8f1b43027a3c7e4aff96e29a7f4a0b4e11b5e8">
+      <text x="40" y="727.6" text-anchor="start" font-size="16" fill="#172022" font-weight="bold">54</text><text x="86" y="727.6" text-anchor="start" font-size="16" fill="#172022">Sensor lag</text><text x="268" y="727.6" text-anchor="end" font-size="16" fill="#48585c">2.48 s</text><text x="383" y="727.6" text-anchor="end" font-size="16" fill="#00685e">19.3</text><text x="493" y="727.6" text-anchor="end" font-size="16" fill="#96540b">22.2</text><text x="604" y="727.6" text-anchor="end" font-size="16" fill="#96540b">51.1</text><text x="626" y="727.6" text-anchor="start" font-size="16" fill="#923217" font-weight="bold">Off course *</text>
+    </g><g data-mission="57" data-current="0f9c8790a9ca7540995f1bbb7c51b9a05003a1d3e7a867fab3e15f99cf736eac" data-update="9f315d4c539a6c526e884988a8381b76399223f0bb932e872437875043286703">
+      <rect x="36" y="749" width="778" height="51" fill="#edf2f0"/><text x="40" y="779.6" text-anchor="start" font-size="16" fill="#172022" font-weight="bold">57</text><text x="86" y="779.6" text-anchor="start" font-size="16" fill="#172022">Side push</text><text x="268" y="779.6" text-anchor="end" font-size="16" fill="#48585c">2.58 s</text><text x="383" y="779.6" text-anchor="end" font-size="16" fill="#00685e">10.4</text><text x="493" y="779.6" text-anchor="end" font-size="16" fill="#96540b">21.6</text><text x="604" y="779.6" text-anchor="end" font-size="16" fill="#96540b">32.2</text><text x="626" y="779.6" text-anchor="start" font-size="16" fill="#923217" font-weight="bold">Short and wide *</text>
+    </g><g data-mission="58" data-current="ec782a2778b4ee9708da048c455bef70b39d8820355de2f433180c2c9ba6cb0e" data-update="8c3da84bfa809a7ef0dc7633c54f3bf9fd1c4abf82e85d7843409cad7fa5ce4f">
+      <text x="40" y="831.6" text-anchor="start" font-size="16" fill="#172022" font-weight="bold">58</text><text x="86" y="831.6" text-anchor="start" font-size="16" fill="#172022">Sensor lag</text><text x="268" y="831.6" text-anchor="end" font-size="16" fill="#48585c">2.58 s</text><text x="383" y="831.6" text-anchor="end" font-size="16" fill="#00685e">16.1</text><text x="493" y="831.6" text-anchor="end" font-size="16" fill="#96540b">20.0</text><text x="604" y="831.6" text-anchor="end" font-size="16" fill="#96540b">53.1</text><text x="626" y="831.6" text-anchor="start" font-size="16" fill="#923217" font-weight="bold">0.14 mm outside *</text>
+    </g><g data-mission="61" data-current="ac59b30cd1c73d6008245d22c4a3d6c6ac808fa9ec40e1db805cfc6d1a798c7d" data-update="0e88342ab075fd283aadd53014679c4e2516e39c4875bd331328267d6b0f93ea">
+      <rect x="36" y="853" width="778" height="51" fill="#edf2f0"/><text x="40" y="883.6" text-anchor="start" font-size="16" fill="#172022" font-weight="bold">61</text><text x="86" y="883.6" text-anchor="start" font-size="16" fill="#172022">Side push</text><text x="268" y="883.6" text-anchor="end" font-size="16" fill="#48585c">2.60 s</text><text x="383" y="883.6" text-anchor="end" font-size="16" fill="#00685e">2.6</text><text x="493" y="883.6" text-anchor="end" font-size="16" fill="#96540b">21.6</text><text x="604" y="883.6" text-anchor="end" font-size="16" fill="#96540b">39.1</text><text x="626" y="883.6" text-anchor="start" font-size="16" fill="#923217" font-weight="bold">Short and wide *</text>
+    </g>
+  <text x="36" y="925" text-anchor="start" font-size="14" fill="#48585c">Start is the condition onset. Positions include motion after a fall. Scores use unrounded values.</text>
+  <path d="M36 942H814" stroke="#acbbbc"/>
+  <text x="36" y="972" text-anchor="start" font-size="16" fill="#172022" font-weight="bold">YOUR REHEARSAL    /    EARLIEST FIRST</text>
+  <text x="36" y="1000" text-anchor="start" font-size="17" fill="#172022">Full saved study. No staged test started.</text>
+  <text x="36" y="1039" text-anchor="start" font-size="17" fill="#172022" font-weight="bold">Rollback rule</text>
+  <text x="36" y="1064" text-anchor="start" font-size="16" fill="#172022">Stop on any lost finish or new fall. Return every mission to Current.</text>
+  <text x="36" y="1087" text-anchor="start" font-size="16" fill="#172022">Replay flagged missions before testing another update on fresh timings.</text>
+  <path d="M36 1102H814" stroke="#acbbbc"/>
+  <text x="36" y="1124" text-anchor="start" font-size="13" fill="#48585c" font-weight="bold">AFTERMATH    /    MICRODUCK    /    SIMULATED WALKS ONLY</text>
+  <text x="814" y="1124" text-anchor="end" font-size="13" fill="#48585c" font-weight="bold">01 / 01</text>
+</svg>

@@ -1,0 +1,278 @@
+{
+  "version": "3.7.0",
+  "node": "v22.22.0",
+  "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
+  "probeHashes": {
+    "inventory.mjs": "27e96647d9ae363a2fce535334f3f358fe2b9882ff245714afa83c8e39c4e072",
+    "probes/targets.mjs": "d8630a22c0690f3dabb5178bafa9f1d0a2636908f039def0247b30218bec00ba",
+    "probes/helpers.mjs": "f0abeab2231508672955362cd1b481932728244ed41105f494780f8a51d101d4"
+  },
+  "sha256": "c67cf7b29bdd486a058a35774b94c6774498bb41bc227b1f9340039bdca71e0c",
+  "scope": "DOM emulation of recorded slick floor. Inventory reads and comparisons plus accessibleName. No browser visibility checks.",
+  "states": [
+    {
+      "outcome": "Steady walk",
+      "tick": 0,
+      "test": 0,
+      "divergence": 0,
+      "gap": 0
+    },
+    {
+      "outcome": "Microduck fell",
+      "tick": 215,
+      "test": 1,
+      "divergence": 0,
+      "gap": 0
+    },
+    {
+      "outcome": "Fall avoided",
+      "tick": 535,
+      "test": 0,
+      "divergence": 2,
+      "gap": 1
+    },
+    {
+      "outcome": "Fall avoided",
+      "tick": 101,
+      "test": 0,
+      "divergence": 2,
+      "gap": 1
+    },
+    {
+      "outcome": "Fall avoided",
+      "tick": 535,
+      "test": 0,
+      "divergence": 2,
+      "gap": 1
+    },
+    {
+      "outcome": "Steady walk",
+      "tick": 0,
+      "test": 0,
+      "divergence": 0,
+      "gap": 0
+    }
+  ],
+  "unnamed": [],
+  "defects": {
+    "fail": 3,
+    "warn": 3,
+    "miss": 2
+  },
+  "controls": {
+    "fail": 0,
+    "warn": 0,
+    "silent": 4
+  },
+  "combinedMisses": [],
+  "nearestRankMs": {
+    "n": 60,
+    "p50": 37.45715500000006,
+    "p95": 43.548245999999835
+  },
+  "samplesMs": [
+    43.23284899999999,
+    42.881549999999834,
+    40.705360000000155,
+    39.317552000000205,
+    38.05266399999982,
+    38.423454999999876,
+    42.16637100000003,
+    36.59009600000013,
+    38.8277149999999,
+    41.06835100000012,
+    38.397649999999885,
+    36.734079000000065,
+    37.978495000000066,
+    37.45715500000006,
+    38.46894199999997,
+    39.257609,
+    36.59555300000011,
+    37.200301999999965,
+    35.521173999999974,
+    39.476674,
+    38.72998899999993,
+    42.01675100000011,
+    36.056151999999884,
+    35.585464999999886,
+    36.21128799999997,
+    34.911798999999746,
+    38.16803200000004,
+    36.509328000000096,
+    37.0512319999998,
+    36.480029999999715,
+    38.15974099999994,
+    37.866337999999814,
+    35.7992220000001,
+    42.80136700000003,
+    35.087915000000066,
+    42.94349200000033,
+    47.887557000000015,
+    37.13821599999983,
+    37.36850000000004,
+    36.43406099999993,
+    35.040907999999945,
+    37.57030299999997,
+    39.77537900000016,
+    35.51751000000013,
+    36.77373799999987,
+    34.334661000000324,
+    35.990303999999924,
+    38.58331099999987,
+    35.87382499999967,
+    36.680447999999615,
+    45.491969000000154,
+    36.52322099999992,
+    37.33082000000013,
+    35.89244800000006,
+    37.77117199999975,
+    36.64522699999998,
+    51.495440000000144,
+    43.0679640000003,
+    43.548245999999835,
+    37.41162200000008
+  ],
+  "results": [
+    {
+      "name": "removed first divergence button",
+      "defect": true,
+      "flag": "fail",
+      "fail": [
+        "figures missing since the earlier inventory"
+      ],
+      "warn": [
+        "labels missing since the earlier inventory: reworded on purpose is your call (list it as decided); a status word or a unit dropped is the owner's",
+        "controls whose names changed or went missing since the earlier inventory"
+      ],
+      "missingFigures": [
+        "2.32 mm",
+        "2.02 s"
+      ],
+      "contractErrors": [
+        "wrong split marker"
+      ]
+    },
+    {
+      "name": "wrong tilt measurement",
+      "defect": true,
+      "flag": "fail",
+      "fail": [
+        "figures missing since the earlier inventory"
+      ],
+      "warn": [
+        "controls whose names changed or went missing since the earlier inventory"
+      ],
+      "missingFigures": [
+        "153.9°"
+      ],
+      "contractErrors": []
+    },
+    {
+      "name": "wrong time unit",
+      "defect": true,
+      "flag": "warn",
+      "fail": [],
+      "warn": [
+        "figures whose unit changed or moved to its own line: check each still reads with its unit",
+        "controls whose names changed or went missing since the earlier inventory"
+      ],
+      "missingFigures": [],
+      "contractErrors": []
+    },
+    {
+      "name": "lost outcome",
+      "defect": true,
+      "flag": "warn",
+      "fail": [],
+      "warn": [
+        "labels missing since the earlier inventory: reworded on purpose is your call (list it as decided); a status word or a unit dropped is the owner's"
+      ],
+      "missingFigures": [],
+      "contractErrors": []
+    },
+    {
+      "name": "unnamed reset button",
+      "defect": true,
+      "flag": "fail",
+      "fail": [
+        "unnamed control"
+      ],
+      "warn": [
+        "controls whose names changed or went missing since the earlier inventory"
+      ],
+      "missingFigures": [],
+      "contractErrors": []
+    },
+    {
+      "name": "wrong split marker tick",
+      "defect": true,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": [
+        "wrong split marker"
+      ]
+    },
+    {
+      "name": "lost live region",
+      "defect": true,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": [
+        "missing live region"
+      ]
+    },
+    {
+      "name": "disabled replay",
+      "defect": true,
+      "flag": "warn",
+      "fail": [],
+      "warn": [
+        "controls usable before and disabled now: disabled on purpose (loading, nothing left to take) is your call; an action the journey needs is not"
+      ],
+      "missingFigures": [],
+      "contractErrors": [
+        "disabled gap"
+      ]
+    },
+    {
+      "name": "unchanged",
+      "defect": false,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": []
+    },
+    {
+      "name": "wrapper",
+      "defect": false,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": []
+    },
+    {
+      "name": "extra whitespace",
+      "defect": false,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": []
+    },
+    {
+      "name": "reordered evidence",
+      "defect": false,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": []
+    }
+  ]
+}

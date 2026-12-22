@@ -1,0 +1,455 @@
+{
+  "version": "path-training-2",
+  "route": [
+    [
+      0,
+      0
+    ],
+    [
+      0.29,
+      0.16
+    ],
+    [
+      0.59,
+      0.16
+    ],
+    [
+      0.88,
+      0
+    ]
+  ],
+  "initial": {
+    "speed": 0.25,
+    "gain": 4.047
+  },
+  "checks": [
+    {
+      "fault": "push",
+      "verified": true,
+      "history": [
+        {
+          "policy": {
+            "speed": 0.25,
+            "gain": 4.047
+          },
+          "reward": 85.44,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ]
+        },
+        {
+          "policy": {
+            "speed": 0.245,
+            "gain": 3.946
+          },
+          "reward": 83.96,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ]
+        },
+        {
+          "policy": {
+            "speed": 0.245,
+            "gain": 3.946
+          },
+          "reward": 86.32,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ]
+        }
+      ],
+      "policy": {
+        "speed": 0.245,
+        "gain": 3.946
+      },
+      "before": [
+        {
+          "outcome": "Off map",
+          "seed": 1601,
+          "tick": 205,
+          "hash": "dda6ce17c3544424edc26f92529a20cc9ea2860e6bc6f0af5dc67b7058768fcb",
+          "at": 87,
+          "effective": true,
+          "repeat": "dda6ce17c3544424edc26f92529a20cc9ea2860e6bc6f0af5dc67b7058768fcb"
+        },
+        {
+          "outcome": "Docked",
+          "seed": 1823,
+          "tick": 357,
+          "hash": "6bede29fa05b85a3586fa7370ba59cfbfbef389b8a62ed26ccfc2480cc92991c",
+          "at": 104,
+          "effective": true,
+          "repeat": "6bede29fa05b85a3586fa7370ba59cfbfbef389b8a62ed26ccfc2480cc92991c"
+        },
+        {
+          "outcome": "Docked",
+          "seed": 2017,
+          "tick": 350,
+          "hash": "479da2fa71f3a1eaacd8de80bc958ec4527b9b8bb4cb3d1fd5930fd46ee39684",
+          "at": 93,
+          "effective": true,
+          "repeat": "479da2fa71f3a1eaacd8de80bc958ec4527b9b8bb4cb3d1fd5930fd46ee39684"
+        }
+      ],
+      "after": [
+        {
+          "outcome": "Docked",
+          "seed": 1601,
+          "tick": 404,
+          "hash": "bbfd50b1aa03917eefeab1bc61e6556395831f41a9317d85334fbf9460edc07c",
+          "at": 87,
+          "effective": true,
+          "repeat": "bbfd50b1aa03917eefeab1bc61e6556395831f41a9317d85334fbf9460edc07c"
+        },
+        {
+          "outcome": "Docked",
+          "seed": 1823,
+          "tick": 370,
+          "hash": "d82026da2b50c055a2d2ee1373a8fdac69bebb90a687c1765f707883fdee7fa7",
+          "at": 104,
+          "effective": true,
+          "repeat": "d82026da2b50c055a2d2ee1373a8fdac69bebb90a687c1765f707883fdee7fa7"
+        },
+        {
+          "outcome": "Docked",
+          "seed": 2017,
+          "tick": 349,
+          "hash": "6bb794d6c5a09799c56c30dba5992cc303eedad06464d49620cdd7d186f2ceee",
+          "at": 93,
+          "effective": true,
+          "repeat": "6bb794d6c5a09799c56c30dba5992cc303eedad06464d49620cdd7d186f2ceee"
+        }
+      ]
+    },
+    {
+      "fault": "slip",
+      "verified": true,
+      "history": [
+        {
+          "policy": {
+            "speed": 0.25,
+            "gain": 4.047
+          },
+          "reward": 12.62508,
+          "outcomes": [
+            "Timeout",
+            "Off map",
+            "Timeout",
+            "Timeout"
+          ]
+        },
+        {
+          "policy": {
+            "speed": 0.25,
+            "gain": 4.047
+          },
+          "reward": 78.2,
+          "outcomes": [
+            "Docked",
+            "Timeout",
+            "Off map",
+            "Timeout"
+          ]
+        },
+        {
+          "policy": {
+            "speed": 0.254,
+            "gain": 3.977
+          },
+          "reward": 12.56164,
+          "outcomes": [
+            "Timeout",
+            "Keep out",
+            "Timeout",
+            "Keep out"
+          ]
+        }
+      ],
+      "policy": {
+        "speed": 0.254,
+        "gain": 3.977
+      },
+      "before": [
+        {
+          "outcome": "Timeout",
+          "seed": 1601,
+          "tick": 600,
+          "hash": "af0bc53f35484b1f9273de51294f953dd27dfb3f4a687146c8559070c3a48fe6",
+          "at": 87,
+          "effective": true,
+          "repeat": "af0bc53f35484b1f9273de51294f953dd27dfb3f4a687146c8559070c3a48fe6"
+        },
+        {
+          "outcome": "Docked",
+          "seed": 1823,
+          "tick": 595,
+          "hash": "b6052d128533da076dbd6eca9eaa49dd006ddb3fc1ab357ac785382463bfdd60",
+          "at": 104,
+          "effective": true,
+          "repeat": "b6052d128533da076dbd6eca9eaa49dd006ddb3fc1ab357ac785382463bfdd60"
+        },
+        {
+          "outcome": "Timeout",
+          "seed": 2017,
+          "tick": 600,
+          "hash": "e30b6f8c063c3f480a6e27d06f12d7ca964fa5228c1759b54224b8a9e005c90f",
+          "at": 93,
+          "effective": true,
+          "repeat": "e30b6f8c063c3f480a6e27d06f12d7ca964fa5228c1759b54224b8a9e005c90f"
+        }
+      ],
+      "after": [
+        {
+          "outcome": "Timeout",
+          "seed": 1601,
+          "tick": 600,
+          "hash": "bcf6e4dd4e0782681563f55c13e325a57b22fc952315e9947b24080aa6b77f1c",
+          "at": 87,
+          "effective": true,
+          "repeat": "bcf6e4dd4e0782681563f55c13e325a57b22fc952315e9947b24080aa6b77f1c"
+        },
+        {
+          "outcome": "Keep out",
+          "seed": 1823,
+          "tick": 493,
+          "hash": "f2289a6c6e85fb3274f58363f672fa9c31d3bd0c0a71d6e55f43851a873ece06",
+          "at": 104,
+          "effective": true,
+          "repeat": "f2289a6c6e85fb3274f58363f672fa9c31d3bd0c0a71d6e55f43851a873ece06"
+        },
+        {
+          "outcome": "Timeout",
+          "seed": 2017,
+          "tick": 600,
+          "hash": "3effe567f3d505baa3cbfe51b2d4dd5c28d079d96e8666a0ce68f36d32a2e378",
+          "at": 93,
+          "effective": true,
+          "repeat": "3effe567f3d505baa3cbfe51b2d4dd5c28d079d96e8666a0ce68f36d32a2e378"
+        }
+      ]
+    },
+    {
+      "fault": "sticky",
+      "verified": true,
+      "history": [
+        {
+          "policy": {
+            "speed": 0.25,
+            "gain": 4.047
+          },
+          "reward": 85.72,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ]
+        },
+        {
+          "policy": {
+            "speed": 0.258,
+            "gain": 4.083
+          },
+          "reward": 85.88,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ]
+        },
+        {
+          "policy": {
+            "speed": 0.259,
+            "gain": 4.233
+          },
+          "reward": 85.92,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Docked"
+          ]
+        }
+      ],
+      "policy": {
+        "speed": 0.259,
+        "gain": 4.233
+      },
+      "before": [
+        {
+          "outcome": "Docked",
+          "seed": 1601,
+          "tick": 357,
+          "hash": "1e0fd25f3114639da5ee42c6ff37d8e14a8fde8aa2c8a9c72d2abb5898b82bdf",
+          "at": 87,
+          "effective": true,
+          "repeat": "1e0fd25f3114639da5ee42c6ff37d8e14a8fde8aa2c8a9c72d2abb5898b82bdf"
+        },
+        {
+          "outcome": "Docked",
+          "seed": 1823,
+          "tick": 358,
+          "hash": "fa7c392ff1e23095acbc0f7cea7afa859d9695a70bdc84f1bc756aa46ba51700",
+          "at": 104,
+          "effective": true,
+          "repeat": "fa7c392ff1e23095acbc0f7cea7afa859d9695a70bdc84f1bc756aa46ba51700"
+        },
+        {
+          "outcome": "Docked",
+          "seed": 2017,
+          "tick": 356,
+          "hash": "4990a5e96240a055c3ec487e034b2a268b8fa7f9f805639adff58623c74eda59",
+          "at": 93,
+          "effective": true,
+          "repeat": "4990a5e96240a055c3ec487e034b2a268b8fa7f9f805639adff58623c74eda59"
+        }
+      ],
+      "after": [
+        {
+          "outcome": "Docked",
+          "seed": 1601,
+          "tick": 354,
+          "hash": "611b80bd55c17354a017f1aa9ec75663bd097c08f63b083bb2db04d1c295dc23",
+          "at": 87,
+          "effective": true,
+          "repeat": "611b80bd55c17354a017f1aa9ec75663bd097c08f63b083bb2db04d1c295dc23"
+        },
+        {
+          "outcome": "Docked",
+          "seed": 1823,
+          "tick": 352,
+          "hash": "4242adebc43129161a6daf7d92136b7c1e35c459d046e5c6d8d5e4469f25d079",
+          "at": 104,
+          "effective": true,
+          "repeat": "4242adebc43129161a6daf7d92136b7c1e35c459d046e5c6d8d5e4469f25d079"
+        },
+        {
+          "outcome": "Docked",
+          "seed": 2017,
+          "tick": 353,
+          "hash": "5ef8be037650c9d00a4bd34d392a917c206669604636b6f5792199c839988882",
+          "at": 93,
+          "effective": true,
+          "repeat": "5ef8be037650c9d00a4bd34d392a917c206669604636b6f5792199c839988882"
+        }
+      ]
+    },
+    {
+      "fault": "delay",
+      "verified": true,
+      "history": [
+        {
+          "policy": {
+            "speed": 0.224,
+            "gain": 2.297
+          },
+          "reward": 76.4,
+          "outcomes": [
+            "Docked",
+            "Docked",
+            "Docked",
+            "Timeout"
+          ]
+        },
+        {
+          "policy": {
+            "speed": 0.231,
+            "gain": 2.979
+          },
+          "reward": 79.64,
+          "outcomes": [
+            "Timeout",
+            "Docked",
+            "Docked",
+            "Docked"
+          ]
+        },
+        {
+          "policy": {
+            "speed": 0.231,
+            "gain": 2.979
+          },
+          "reward": 77.44,
+          "outcomes": [
+            "Docked",
+            "Timeout",
+            "Keep out",
+            "Off map"
+          ]
+        }
+      ],
+      "policy": {
+        "speed": 0.231,
+        "gain": 2.979
+      },
+      "before": [
+        {
+          "outcome": "Docked",
+          "seed": 1601,
+          "tick": 595,
+          "hash": "29a92cfc2b85b1c9a1fd5e47ada9ef74d920bae3d60ce035d9c3b91e020b2edc",
+          "at": 87,
+          "effective": true,
+          "repeat": "29a92cfc2b85b1c9a1fd5e47ada9ef74d920bae3d60ce035d9c3b91e020b2edc"
+        },
+        {
+          "outcome": "Docked",
+          "seed": 1823,
+          "tick": 509,
+          "hash": "6a2481cf26ba061b7440ea288a0b407771c94e515532e59350dcfaae4d6e66d2",
+          "at": 104,
+          "effective": true,
+          "repeat": "6a2481cf26ba061b7440ea288a0b407771c94e515532e59350dcfaae4d6e66d2"
+        },
+        {
+          "outcome": "Timeout",
+          "seed": 2017,
+          "tick": 600,
+          "hash": "a427c2c86842a789b141d9673d89f52250f2934fba8922b0862d77ffd4d04c8f",
+          "at": 93,
+          "effective": true,
+          "repeat": "a427c2c86842a789b141d9673d89f52250f2934fba8922b0862d77ffd4d04c8f"
+        }
+      ],
+      "after": [
+        {
+          "outcome": "Docked",
+          "seed": 1601,
+          "tick": 524,
+          "hash": "9b077e06c174b42359775f76b84d8782e634db7ff8df2f89acd796003f38312b",
+          "at": 87,
+          "effective": true,
+          "repeat": "9b077e06c174b42359775f76b84d8782e634db7ff8df2f89acd796003f38312b"
+        },
+        {
+          "outcome": "Docked",
+          "seed": 1823,
+          "tick": 493,
+          "hash": "a9b3faacef089d2a1faf6afa99c5830ff1a240c63954e7de2be5e056965295e5",
+          "at": 104,
+          "effective": true,
+          "repeat": "a9b3faacef089d2a1faf6afa99c5830ff1a240c63954e7de2be5e056965295e5"
+        },
+        {
+          "outcome": "Keep out",
+          "seed": 2017,
+          "tick": 489,
+          "hash": "e08ec828c2e63d0c149958f1e70bfa9d38d5190d11b943fd11b954189876d901",
+          "at": 93,
+          "effective": true,
+          "repeat": "e08ec828c2e63d0c149958f1e70bfa9d38d5190d11b943fd11b954189876d901"
+        }
+      ]
+    }
+  ]
+}

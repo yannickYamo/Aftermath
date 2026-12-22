@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "runtime": {
+    "robot": "1e79c29c97d8b38aee9eefde77a545860ba7658e",
+    "physics": "ca22a3c3338c13bcfdbf8d9d19ebe698ac9bcab51af7cbab3d9cf57636998ea1",
+    "policy": "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a",
+    "hz": 50
+  },
+  "recipe": {
+    "kind": "study",
+    "study": "moderate",
+    "policy": "candidate",
+    "scenario": "combined",
+    "at": 69,
+    "paired": true
+  },
+  "evidence": {
+    "base": {
+      "hash": "a9ad38af91b41674d7098bf77795d0e5c8c3952e1815d78ebc7db88e5f22cf95",
+      "fall": null,
+      "forwardM": 0.562267738517559,
+      "lateralM": -0.19449214859341107,
+      "completed": true
+    },
+    "candidate": {
+      "hash": "1d08e3fd74be851bf389a0b78a40d029ea94b8728f7e2acea17eb4248acf8248",
+      "fall": null,
+      "forwardM": 0.5899082286122503,
+      "lateralM": -0.22426338222429562,
+      "completed": false
+    }
+  }
+}

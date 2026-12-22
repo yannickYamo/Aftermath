@@ -1,0 +1,3571 @@
+{
+  "node": "v22.22.0",
+  "hashes": {
+    "reports/recovery-training.json": "3dda6663daa2167635963b8ad4883e6f1d7bca5a1a6f147fa584e5a7e1857d90",
+    "experiments/recovery/checkpoint.js": "dec72b44240939f18e93b41166886899d7c835b855f119893106c8fca1a81fac",
+    "experiments/recovery/analysis.js": "6ebd38402e3b2f46ab521b72b4035d6d0138e6bf3740282f1b97f4dcd6bcfb78",
+    "experiments/recovery/locked.js": "09f554f74a628514e0416d55e6a7bea0159543fd308738b42e083d80b0a55ea1"
+  },
+  "cells": [
+    {
+      "scenario": "clean",
+      "policy": "base",
+      "n": 1,
+      "success": 1,
+      "at": 100,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.6506982827067331,
+      "low": 0,
+      "high": 1
+    },
+    {
+      "scenario": "clean",
+      "policy": "rule",
+      "n": 1,
+      "success": 1,
+      "at": 100,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.6506982827067331,
+      "low": 0,
+      "high": 1
+    },
+    {
+      "scenario": "clean",
+      "policy": "prior",
+      "n": 1,
+      "success": 1,
+      "at": 100,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.6465612537756261,
+      "low": 0,
+      "high": 1
+    },
+    {
+      "scenario": "clean",
+      "policy": "candidate",
+      "n": 1,
+      "success": 1,
+      "at": 100,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.6168321609625459,
+      "low": 0,
+      "high": 1
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "n": 20,
+      "success": 14,
+      "at": 137,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.4865795102774787,
+      "low": 0.4810232237710205,
+      "high": 0.8545247260310062
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "n": 20,
+      "success": 14,
+      "at": 73,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.48123274294504864,
+      "low": 0.4810232237710205,
+      "high": 0.8545247260310062
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "n": 20,
+      "success": 13,
+      "at": 137,
+      "wins": 0,
+      "losses": 1,
+      "falls": 0,
+      "meanX": 0.4654811209741494,
+      "low": 0.43285051021946475,
+      "high": 0.8188104521320554
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "n": 20,
+      "success": 12,
+      "at": 120,
+      "wins": 0,
+      "losses": 2,
+      "falls": 0,
+      "meanX": 0.4543547351111221,
+      "low": 0.38657794231520604,
+      "high": 0.7811960325858073
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "n": 20,
+      "success": 1,
+      "at": 119,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.2863918194414266,
+      "low": 0.008881219432873143,
+      "high": 0.23613589351256678
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "n": 20,
+      "success": 1,
+      "at": 116,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.2538214575772083,
+      "low": 0.008881219432873143,
+      "high": 0.23613589351256678
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "n": 20,
+      "success": 0,
+      "at": 124,
+      "wins": 0,
+      "losses": 1,
+      "falls": 0,
+      "meanX": 0.22197248825499144,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "n": 20,
+      "success": 11,
+      "at": 119,
+      "wins": 10,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.4433859111353217,
+      "low": 0.34208200830759966,
+      "high": 0.741804979142907
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "n": 20,
+      "success": 7,
+      "at": 93,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.5317437749007234,
+      "low": 0.1811895478679446,
+      "high": 0.5671494897805353
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "n": 20,
+      "success": 5,
+      "at": 119,
+      "wins": 1,
+      "losses": 3,
+      "falls": 0,
+      "meanX": 0.4983272589166883,
+      "low": 0.11186005278940306,
+      "high": 0.4687050099580635
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "n": 20,
+      "success": 9,
+      "at": 119,
+      "wins": 6,
+      "losses": 4,
+      "falls": 0,
+      "meanX": 0.5108360056723581,
+      "low": 0.25819502085709295,
+      "high": 0.6579179916924003
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "n": 20,
+      "success": 5,
+      "at": 89,
+      "wins": 2,
+      "losses": 4,
+      "falls": 0,
+      "meanX": 0.4890667610425602,
+      "low": 0.11186005278940306,
+      "high": 0.4687050099580635
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "n": 20,
+      "success": 19,
+      "at": 95,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.624390520418119,
+      "low": 0.7638641064874331,
+      "high": 0.9911187805671267
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "n": 20,
+      "success": 19,
+      "at": 130,
+      "wins": 1,
+      "losses": 1,
+      "falls": 0,
+      "meanX": 0.6222777009337731,
+      "low": 0.7638641064874331,
+      "high": 0.9911187805671267
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "n": 20,
+      "success": 17,
+      "at": 137,
+      "wins": 0,
+      "losses": 2,
+      "falls": 0,
+      "meanX": 0.6215547065283343,
+      "low": 0.6395767041130426,
+      "high": 0.9476322080405041
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "n": 20,
+      "success": 19,
+      "at": 131,
+      "wins": 1,
+      "losses": 1,
+      "falls": 0,
+      "meanX": 0.6036639549609515,
+      "low": 0.7638641064874331,
+      "high": 0.9911187805671267
+    }
+  ],
+  "totals": [
+    {
+      "policy": "base",
+      "n": 81,
+      "success": 42,
+      "worst": 0.05
+    },
+    {
+      "policy": "rule",
+      "n": 81,
+      "success": 40,
+      "worst": 0.05
+    },
+    {
+      "policy": "prior",
+      "n": 81,
+      "success": 40,
+      "worst": 0
+    },
+    {
+      "policy": "candidate",
+      "n": 81,
+      "success": 48,
+      "worst": 0.25
+    }
+  ],
+  "comparisons": [
+    {
+      "policy": "base",
+      "wins": 13,
+      "losses": 7,
+      "delta": 0.075,
+      "low": -0.025,
+      "high": 0.1625
+    },
+    {
+      "policy": "rule",
+      "wins": 13,
+      "losses": 5,
+      "delta": 0.1,
+      "low": 0.0125,
+      "high": 0.175
+    },
+    {
+      "policy": "prior",
+      "wins": 15,
+      "losses": 7,
+      "delta": 0.1,
+      "low": 0,
+      "high": 0.2
+    }
+  ],
+  "recommendation": "Hold",
+  "weights": [
+    1.0424992215121165,
+    1.7064142422750592,
+    0.06332684352993966
+  ],
+  "trials": [
+    {
+      "scenario": "clean",
+      "policy": "base",
+      "at": 100,
+      "traceHash": "d81e2f6074d2c65c3c125516f15a572d32befe070b834ebd5333265cc26f0cd0",
+      "x": 0.6506982827067331,
+      "y": 0.01575919727601522,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 98,
+      "traceHash": "5c8325624c2c0704593212c426fb1c869515bfaf00242ff3c7dae37ca6e152fd",
+      "x": 0.6414687572838544,
+      "y": 0.04319406087312247,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 132,
+      "traceHash": "dbef1f2c8938fc04d9ea945f6a7d083add8a1308659630148032700689127070",
+      "x": 0.6399803427851112,
+      "y": 0.006858674594154867,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 73,
+      "traceHash": "bea2ff606344262d0b8153aed086855faf61f5f3edfcdec676baccc9e9d5be97",
+      "x": 0.6188826522943908,
+      "y": -0.1028617867397571,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 106,
+      "traceHash": "0e30e52e1e03a57bda0323cb80bfa7d478b63c57f959b69cdb3bcb31dd3115b4",
+      "x": 0.14781326024130395,
+      "y": -0.24295086928886253,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 74,
+      "traceHash": "84bf054eeba06480b0b1bb966ae2dc08a39d24126f9400787a2e76fac0781e5b",
+      "x": 0.625312966990296,
+      "y": 0.02633934368922229,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 67,
+      "traceHash": "ef040da8ab034e7f564fbd65c51ecee0765b54ac4a2fa213cd5628b370da106a",
+      "x": 0.029055077371682343,
+      "y": -0.3327319749923898,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 124,
+      "traceHash": "468965b51cac8307f2bf9efa2501cdc96b0e2d0e5c89f2a89048541e2a427de4",
+      "x": 0.1968948687422859,
+      "y": -0.13516242607079845,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 129,
+      "traceHash": "0f9c8790a9ca7540995f1bbb7c51b9a05003a1d3e7a867fab3e15f99cf736eac",
+      "x": 0.5853840212842495,
+      "y": -0.10370437628817182,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 93,
+      "traceHash": "818928a1007bd2efdb50bac284875baf01670ed365bb0df1c2bc44246b58ea5d",
+      "x": 0.6276167173105058,
+      "y": -0.023197448910443594,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 116,
+      "traceHash": "6ecd3d25d8e064a28af38aee863c566938d9c226e6a7f4ecb6dee0bf91c64cd3",
+      "x": 0.6415339438474349,
+      "y": 0.010159666459602944,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 69,
+      "traceHash": "a54553cdeac2a03bad382918b7f85599c2acd710479994d7babcb665ef225170",
+      "x": 0.1668478455823445,
+      "y": -0.39254160401747196,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 130,
+      "traceHash": "ac59b30cd1c73d6008245d22c4a3d6c6ac808fa9ec40e1db805cfc6d1a798c7d",
+      "x": 0.6275743370466856,
+      "y": -0.025566569105791994,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 137,
+      "traceHash": "9f176d6529f35899daa27ae437f2b8fed74592c5776fc1af3fbc9ff37b53073e",
+      "x": 0.6108577859908265,
+      "y": -0.07235932782019878,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 135,
+      "traceHash": "951e3077a5e2951a239ccda4fd8689d3e3ab31f2b025f2741c8e6f5757732c96",
+      "x": 0.624820680389004,
+      "y": -0.04451451995915686,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 95,
+      "traceHash": "db0e032dc6a926e7488b01ac93e54db4ff465b2b1f48e979e7217f1f58dd4da5",
+      "x": 0.6478046177578388,
+      "y": -0.02611832577159045,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 120,
+      "traceHash": "45567cc7bf7a19419639248977eff075ba790eb8df97ace15bacfcac3c77ccf2",
+      "x": 0.5749425733416158,
+      "y": -0.08476099581318372,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 85,
+      "traceHash": "b7ec978f909538f9a3deeca3bf215d3d0027bd54f32917ecd684b15195f593b2",
+      "x": 0.11783290251481925,
+      "y": -0.33396983084028353,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 89,
+      "traceHash": "3dc360d033dcc6a45e4a01a6c340aa88a62d212cb258abf052bd3cc1e0dcbb9e",
+      "x": 0.3835913106051141,
+      "y": -0.3082730519953367,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 119,
+      "traceHash": "de82367ba3699eba22f87c3ee57cdeef86e51db484c84fd5f103ffe3cd5369d2",
+      "x": 0.5963010437367713,
+      "y": -0.08761262995709301,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 131,
+      "traceHash": "1b18cb3e46c5fbb7b8b9014828d5b4c789832fb8175131769d5f06d1b937eb34",
+      "x": 0.6270745004334416,
+      "y": 0.003283385335248956,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 98,
+      "traceHash": "12490b05e3a8382a0a1eba0bb7e030ead623b762c59405e8cda6e3c239cbceb6",
+      "x": 0.6959321067173616,
+      "y": -0.014911290400844405,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 132,
+      "traceHash": "6230cbe4ff74fc3ee78527fb9d3c8801420532e46d3fa8f4857c86f54d9c1196",
+      "x": 0.32267492691595684,
+      "y": -0.2972132485485103,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 73,
+      "traceHash": "625f9a0b6dc00d4ad4d0479014f9fc5b053711d513406808acc86833f086b302",
+      "x": 0.1559115438744667,
+      "y": -0.482339398407006,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 106,
+      "traceHash": "7d94c72ff8b74f0a2a39a7c44992e499d70a3f8370739678814d69c1d756ef14",
+      "x": 0.2586667877511995,
+      "y": -0.3079583368578414,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 74,
+      "traceHash": "dc875b78a88ebe348cb7400b1da6ba034b1b1356f9b1467cd52645afab49beba",
+      "x": 0.18568361701928354,
+      "y": -0.5003975353784843,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 67,
+      "traceHash": "2ffd0d605ac921963e59151d5d6a2c69694edc30ecffb61ebce20b75da82cfee",
+      "x": 0.14127693486148898,
+      "y": -0.48438268548598096,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 124,
+      "traceHash": "108c083aa50fb096e95ba64835d8684c5dd5b56bd62635c880ff296c3e694965",
+      "x": 0.3221232088093658,
+      "y": -0.2680065263108902,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 129,
+      "traceHash": "f99604690ae2c3cf1fc7d1e560d4e6e5f494e5a2c78e77f9907f64cfd7d87b05",
+      "x": 0.32736004381356754,
+      "y": -0.32314386896923697,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 93,
+      "traceHash": "67320fd7570efce2ceefeeefbae216fd452fc7e40de4275021dff98cdb4c7e3a",
+      "x": 0.2281092595194786,
+      "y": -0.4565386515520837,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 116,
+      "traceHash": "a0e3834fd8aa1bfa504626979e6ce59d3d79ba2c9a41d08ec057ab1a5652a73a",
+      "x": 0.3078962275427208,
+      "y": -0.34266139437411025,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 69,
+      "traceHash": "c303d76bf869620f197edfe47c59cc256c75ef983e09260ee2ce925f8691bbd6",
+      "x": 0.19549366847232436,
+      "y": -0.4089228119744526,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 130,
+      "traceHash": "e3f07abf6f91551b8ba1e4a630bdb100c3ee74b1a01e7c81dabe98ec05f3a0e5",
+      "x": 0.35513921114775954,
+      "y": -0.26821362221704315,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 137,
+      "traceHash": "7b8f4bb87bda993a2d08b0f4ef429436acd4b561c6cb630bd67f241fa9123c9b",
+      "x": 0.3121288049550255,
+      "y": -0.30586770754931925,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 135,
+      "traceHash": "03dd678989b6ccb0d8c398c69ad2ae7ac6bc1e58d04935ff3480bc338feab899",
+      "x": 0.3017521716590623,
+      "y": -0.3183468970421693,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 95,
+      "traceHash": "6e4a6448d431d6fcaface96c69cba69e459b51a459589649bc2b53787fa43ec2",
+      "x": 0.260124631769272,
+      "y": -0.3781369258330693,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 120,
+      "traceHash": "cd41569b5bdb97f28a417eb2eb3e5f9c470f30eb252984f920212fd62bfcca18",
+      "x": 0.32171647549920057,
+      "y": -0.3193164118913371,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 85,
+      "traceHash": "a6190a6bcf09db6ac8fe2a11762299706979865d18d6f1ca94fef8729c48021e",
+      "x": 0.23450406776504817,
+      "y": -0.4076103466265023,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 89,
+      "traceHash": "f22fdafb9a584bc32b0573c4f314d8e62d50eb624980d2d7fb7ddb25d8886c52",
+      "x": 0.19298983395623368,
+      "y": -0.43867867383698217,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 119,
+      "traceHash": "a0eb8aa4f44f45ef56de947243c06efd8e691ef8906f05de7a475d96e629223e",
+      "x": 0.28433021440859013,
+      "y": -0.32994807631027806,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 131,
+      "traceHash": "4c18ac6aa6aeb181bbb8a1d86a6f8dd08d74f9dca2ad6a67d49cfbfb16ef8098",
+      "x": 0.32402265237112615,
+      "y": -0.28040114069837174,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 98,
+      "traceHash": "d94c0a3c1ff6b0e005436018f219d8bfc178fa34f03ec06fc1e3a5e233917558",
+      "x": 0.5316448251925592,
+      "y": 0.26727655186847665,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 132,
+      "traceHash": "4bb0712a9b85ef739f47df35413a4a9bdcfaffcb1c124e8cd56c84c0cf618cb0",
+      "x": 0.5581591143060319,
+      "y": 0.21449138190394382,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 73,
+      "traceHash": "c24d8760fde21d39497fe34aba5bbcab83c8e9b6f32d40ce6d4fb3488c2592eb",
+      "x": 0.47976407542675137,
+      "y": 0.29586547377066746,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 106,
+      "traceHash": "f7e8a1a8f5848457732205ab20875ff2e43814bcd8d148c8084adec45a11c6d3",
+      "x": 0.5634866666697084,
+      "y": 0.18707977589966227,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 74,
+      "traceHash": "7cad04e280559444c06cfd20fa3283aee3d566bc54e5011ea3d2a06d051538e0",
+      "x": 0.5054410823026345,
+      "y": 0.27377481000054427,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 67,
+      "traceHash": "74fa979eae443c53c0a523921b2b53c0bf48807c0fd97d970805afe643d338bb",
+      "x": 0.5012935544738505,
+      "y": 0.2317433043767263,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 124,
+      "traceHash": "5679fd744a6e0a54a1d78d1da49a900efcbdeaf755126b1770fba8cc6cb2d7b4",
+      "x": 0.5611770418680273,
+      "y": 0.19344090174334286,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 129,
+      "traceHash": "ec782a2778b4ee9708da048c455bef70b39d8820355de2f433180c2c9ba6cb0e",
+      "x": 0.6045492571322124,
+      "y": 0.16056761521098933,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 93,
+      "traceHash": "87844ca6a70c8ec057be3169e784e0c77540ef8b768d5623a857b2c3fb02e477",
+      "x": 0.5314829129420924,
+      "y": 0.25755823934754146,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 116,
+      "traceHash": "bfd468fa56eca17ff20ecd09e3588ebcfefc0468120c6c0aed51d8da8e645ffd",
+      "x": 0.5574823640314202,
+      "y": 0.11845011637209563,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 69,
+      "traceHash": "faeb3b19df4d2d7482a3baefe7c0266c8297cc0d92fc45110b98b8756e9dd5fc",
+      "x": 0.4847220790969916,
+      "y": 0.2475324499289146,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 130,
+      "traceHash": "f52f435fc7e80ec108e4790c48835fa4645ea16dee87715cdd733778a294080e",
+      "x": 0.609796677168003,
+      "y": 0.16660065589281395,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 137,
+      "traceHash": "2144893e197b0ef9885355a79c97677f25a316306d687e74e5b29dbfdb57962a",
+      "x": 0.5240424906375357,
+      "y": 0.2078120751018204,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 135,
+      "traceHash": "f88f62315c44d140598692daa81c8e9ddf7a2aad5937fdb515f9e57f42fd85f1",
+      "x": 0.4847448011328452,
+      "y": 0.2538441491163383,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 95,
+      "traceHash": "8452007745b2fd6ddae99d2e9b32378538efdbe3ac9e4666de55e02a0e28fe4b",
+      "x": 0.47160341626050767,
+      "y": 0.3002212111893695,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 120,
+      "traceHash": "b650f4e16eeb21ff5dfedf64f71e06fdefe23408e6b8a981bed50f26cab765c8",
+      "x": 0.5522701463063573,
+      "y": 0.2149369325657363,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 85,
+      "traceHash": "bc840ccb46703a229e612a25ec832441a1e1c491811d4874307138bd148eda9d",
+      "x": 0.478691343914488,
+      "y": 0.3077261808800424,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 89,
+      "traceHash": "a6daf4270845c8ddd3a4c9f599839a2f25c61e45c07ee3e6e7b1c1d8516f7fb4",
+      "x": 0.5926255788595552,
+      "y": 0.19687656944297866,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 119,
+      "traceHash": "62a6a95693ee9cbc7c4b139fa110937c4ff2d85de57e48e8b995a529ef194d5b",
+      "x": 0.5031211545630178,
+      "y": 0.2665379470500852,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 131,
+      "traceHash": "24aae063c38779ac5f2b6ac79e609cf94c09416ecd3cd3f0b0d3f5a579d0701a",
+      "x": 0.5387769157298774,
+      "y": 0.1664607513689433,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 98,
+      "traceHash": "237a8e5c5f8bd8e43ae77c56afc140d98d5832ace1aa7a805eb6ba251d18480b",
+      "x": 0.6575519233522822,
+      "y": 0.029787677624664662,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 132,
+      "traceHash": "1ea34c7f4400f31788b4ccef2becef2345a06e438226f96956c015eaa63d5e3a",
+      "x": 0.6497501426468525,
+      "y": 0.04139927241866929,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 73,
+      "traceHash": "fac6d6d291c90436810fb6898635b2efe6bcfd54a81e8b747cae5f500abf9cd8",
+      "x": 0.6583346049620679,
+      "y": 0.017847349462318154,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 106,
+      "traceHash": "b0449f3153d7b3349e9c512e25c00dbad90981cafd3e1debb5b8d06cb5c39f53",
+      "x": 0.576575053431409,
+      "y": -0.10884233592484022,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 74,
+      "traceHash": "bd2b2dfb2eb62e5bf41ec50679baaa3e6389ea7c7b5ce861be2cbc661d13bff0",
+      "x": 0.647050733003271,
+      "y": 0.0780575513960808,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 67,
+      "traceHash": "f50c0617dd60b787496901550d32436a9de7c33b2fa5fe0e787196e76067ba35",
+      "x": 0.5390268488116394,
+      "y": -0.1765128879199216,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 124,
+      "traceHash": "c353cd896ee5f7efb7683edc199ff1a512825960d2c3daf19896c6173cbabe98",
+      "x": 0.5685427793387199,
+      "y": -0.11021585334761193,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 129,
+      "traceHash": "5e1e352a90eb538dfa1231951005676f0ab9847fdb6f3056ddbbe1c66022759c",
+      "x": 0.6457313165953203,
+      "y": 0.021053087298738664,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 93,
+      "traceHash": "c7814721ba865755e56a4f8f820e51a23ff19f75419c89c7c196f8958ff821a2",
+      "x": 0.6500349666415511,
+      "y": 0.0632302308219956,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 116,
+      "traceHash": "dfca722ab7a3dda7ff5dd162bba4eac26d7787ae285881085de4f093469a3f4c",
+      "x": 0.6304964375897512,
+      "y": 0.06476433881573718,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 69,
+      "traceHash": "a9ad38af91b41674d7098bf77795d0e5c8c3952e1815d78ebc7db88e5f22cf95",
+      "x": 0.562267738517559,
+      "y": -0.19449214859341107,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 130,
+      "traceHash": "91b2f36abe9c5aadca12cb290e61eb2df0ac3d490e1b575ece5f4858daf66f3e",
+      "x": 0.6593005536104867,
+      "y": 0.010702256725253238,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 137,
+      "traceHash": "73af384f4d40ee0e4685d09a7112fbe57f2a76fbde8e4a514d8ab04084e97421",
+      "x": 0.6606181298452649,
+      "y": 0.01542093329202963,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 135,
+      "traceHash": "b9b94f31d352f9fe3bfb55335b5f0221f15a74fc6eab97f1204d4764b3b30a2a",
+      "x": 0.6525860102115671,
+      "y": 0.038333027510845094,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 95,
+      "traceHash": "df9aaf3eca2f0c18b82bac6b2fabefbc4b2d91f4754df4b1191753e942e6e622",
+      "x": 0.6466468823516603,
+      "y": 0.018105014533792797,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 120,
+      "traceHash": "3b03ef333431fdc339bc2dd47eba45a17d2c532d8b7be472be9ec746568f8537",
+      "x": 0.6380818376370475,
+      "y": 0.060723836862909115,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 85,
+      "traceHash": "222c564a258f8e3862c31764e580969c80c02234c660a10b988d2913c743f9e8",
+      "x": 0.575790956960082,
+      "y": -0.07497013203859232,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 89,
+      "traceHash": "a2efcc16cb95c181bfec1f7c9fb8fa51281d8368f571f379551cbf97b777b998",
+      "x": 0.5614439915227841,
+      "y": -0.24728969680059404,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 119,
+      "traceHash": "75697c96428e00f7ee89446e80501447646aeb8d9c4ea93b4f615758b78cb01b",
+      "x": 0.6470746899787433,
+      "y": 0.06134505996330157,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 131,
+      "traceHash": "0a42e708987edd2cdb58a4bd660ac8081aec752d95c291490ea3aa5ba0e98d75",
+      "x": 0.6609048113543186,
+      "y": 0.03366342139782927,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "clean",
+      "policy": "rule",
+      "at": 100,
+      "traceHash": "7ec83f41f00f3a676862bfa70f3f02c73694fabe32e787b700205dd5ebb113f6",
+      "x": 0.6506982827067331,
+      "y": 0.01575919727601522,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 98,
+      "traceHash": "e78e3c2dda124de682275a0f85f51cfa3e8c7caa33989d5a2c721d9a7ac14429",
+      "x": 0.6327270421682207,
+      "y": 0.022616463060637835,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 132,
+      "traceHash": "86bfcc3636bcb775c17172a18a083722ca15c679dfa8c9a1e933ee2a0dcba7ef",
+      "x": 0.6397335033614644,
+      "y": 0.015735136384292258,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 73,
+      "traceHash": "95caf8a31a8af5834e942a4e14cf509487696b449837b00538835c4065ae4298",
+      "x": 0.6070068762853462,
+      "y": -0.13747503733137637,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 106,
+      "traceHash": "338d1f050cd4d443541f4458b7dc66f22d58fec0667eb1abb5059ad519e70d00",
+      "x": 0.11076087310839985,
+      "y": -0.22536372323386983,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 74,
+      "traceHash": "c03956994a2b5f22693b1f03413eb24e1516b45af0ec839c14e5213832de1218",
+      "x": 0.6318425477576657,
+      "y": 0.01511324998265816,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 67,
+      "traceHash": "a4bb568ab10e3722b733beeb6b2c1e311f49fbc08fbe554bc4a2c1c0f5d53b9a",
+      "x": 0.025866335977122304,
+      "y": -0.32444883850256745,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 124,
+      "traceHash": "be1fcbda0f1a26bea6c174bb40925c0edbebb11eac07ff06e07e5665f7693f23",
+      "x": 0.23434599054534075,
+      "y": -0.1236206974900361,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 129,
+      "traceHash": "c3b0a90011806a086ce0b722a6f7b3fec76b541f3075504a34a8008f99ae90a2",
+      "x": 0.5709606006857284,
+      "y": -0.12059129674684244,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 93,
+      "traceHash": "84c276bf89475b42a39c37fa30815740a19fb6fcfbaa3a00d6f703eb360ee373",
+      "x": 0.6275405743699425,
+      "y": -0.007070242691714386,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 116,
+      "traceHash": "cdfde9ae058e0af7d924d420ebd7706dc3f05d4f3310148e35bd1074a4fc9422",
+      "x": 0.6423817609817511,
+      "y": 0.00743500923067559,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 69,
+      "traceHash": "c66daedd4a661aa482fbb0de61ed988f0d071fa7a8f3bc6cb3ad2ab91aecb44b",
+      "x": 0.10867212488494639,
+      "y": -0.38898644198632415,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 130,
+      "traceHash": "36230d84fdce340419eed6db71100df50940e1c939a1d8a7bdcec36d61fbb38a",
+      "x": 0.6235552903965478,
+      "y": -0.035188908055987525,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 137,
+      "traceHash": "ebd978a4964b9ab04a482440826a48b5775bf3800e2b7a801d07728e31c7adac",
+      "x": 0.6088251510024728,
+      "y": -0.06836657314068921,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 135,
+      "traceHash": "bf71edb6cd438e5247890bdfa083552e148d848d581650606e94b70a62cf3600",
+      "x": 0.6151827875071229,
+      "y": -0.044737430771733935,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 95,
+      "traceHash": "f953b7575f481146e62fe2729bd2fb136b4ecea79fe53e82fd9502d3ab5d3520",
+      "x": 0.6454599510929321,
+      "y": -0.03676891001029823,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 120,
+      "traceHash": "247e5e2b9714cf63926536fa6b9226cd5aa917a200c6e93d8e5d58f1934c08b4",
+      "x": 0.5758504626298625,
+      "y": -0.07791353396154758,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 85,
+      "traceHash": "4eee740ff6d8e843f9e61a9822e76a833ea04b4910e924f194fdbfef5af6169f",
+      "x": 0.13856178864379223,
+      "y": -0.3050718318774336,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 89,
+      "traceHash": "d723f9487d1b1c3ad6556fa8a644777c2f1aee84f39255cd3ac4e6d9709a489c",
+      "x": 0.367096409221866,
+      "y": -0.29415074802536156,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 119,
+      "traceHash": "641e82987428ad369ec75ef0bf0972a06dcce5892f349ca18886a82d8847682e",
+      "x": 0.5932183748737752,
+      "y": -0.027291662286953455,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 131,
+      "traceHash": "68444ae6457b1c3e105da34a643d92e6cc4bf2fc1ffdb62ec8b56b5c35e94718",
+      "x": 0.6250664134066752,
+      "y": 0.01580082105177957,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 98,
+      "traceHash": "c8279b69fa94f6d81c08ca48521657dfe5bac772b73da41959970a7bc8899072",
+      "x": 0.4974644028604217,
+      "y": 0.07268124755675176,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 132,
+      "traceHash": "0084f5e0798b33a255ae2933b357431ba0e0a1dd2f0690334b0ec1760d4356d4",
+      "x": 0.2673353398424421,
+      "y": -0.3269268082565171,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 73,
+      "traceHash": "0a52aff1a6e08957ef0d8b747a180b5b839af9241b2e34447baf9a96f39e9ea8",
+      "x": 0.1908470486148371,
+      "y": -0.3833141843102813,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 106,
+      "traceHash": "813e3d88bf94eb2ab075d7883e6de527e089e39e07b2ee11429830bd0700f27c",
+      "x": 0.21569583859565747,
+      "y": -0.3617373704063556,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 74,
+      "traceHash": "430d1d56fdad64a2e03757e8c40ae027d8ed0e3f5d75f0207f8ec68e292a78e4",
+      "x": 0.19867260296068334,
+      "y": -0.42763792102738485,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 67,
+      "traceHash": "48bafcdcf79d4da56f7e79bff4c79bbfc75475e9aebf23c4cb379e3bdcc006f2",
+      "x": 0.15974374853605927,
+      "y": -0.4259347147282215,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 124,
+      "traceHash": "ed9c76f8e002da863465e8c42d803fc5c7dd6a5d74391a38b4d50bd6a37168ba",
+      "x": 0.2753110528008512,
+      "y": -0.26876870450238455,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 129,
+      "traceHash": "d135611d4e653d49b4c7fe0c95d042ba35ebaa30c8cb1001ab90937f1b2e9197",
+      "x": 0.30703728105650974,
+      "y": -0.2916878153948341,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 93,
+      "traceHash": "f3970d52a3f6134f143996a7f7f295d7a4df4753989a7ba7dd1f6aa2008c22d0",
+      "x": 0.24590326854658806,
+      "y": -0.3749309181073815,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 116,
+      "traceHash": "3f67352f92829ee373b413f82818e26094c2569939160ad293a3321dc4f842d0",
+      "x": 0.24880993263579868,
+      "y": -0.37466506972490277,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 69,
+      "traceHash": "83269b7978fe94db820281d436ebf0b46a29f977bb6051362f0e4e6b5067d56f",
+      "x": 0.14218904930492673,
+      "y": -0.4751720899339861,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 130,
+      "traceHash": "67a593e24f2b079ac37d0a1583a43af0826dc36658296d8f3fb700c2d5b2ee42",
+      "x": 0.2765468178717296,
+      "y": -0.32282982966675605,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 137,
+      "traceHash": "cf46c95fe78da61623a3fb0fead38ad749cc4ba97776c451e4119c6d842d02d0",
+      "x": 0.32845593875666673,
+      "y": -0.27508277192085123,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 135,
+      "traceHash": "413d5a8544bd9a4a28527251a6c85332df95b62d5d8ed7769c1422c26291d19f",
+      "x": 0.2957065119738657,
+      "y": -0.32755934809585446,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 95,
+      "traceHash": "f9133b5baead6c35ba51cc3b8e7dee51df2c03a92dfb0ec511793ecb656f4b8e",
+      "x": 0.22282715035241424,
+      "y": -0.3904316889359549,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 120,
+      "traceHash": "5977d625ff3be0b7b8c0bbd8bfa8768a950fe937fa924c33e59a2c775fdc7c92",
+      "x": 0.2839917703488698,
+      "y": -0.31599508678718463,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 85,
+      "traceHash": "2ca9144fc1eaf529a502674fb75e9af248786ac712e90279ed1ff617810341b5",
+      "x": 0.18633894192662206,
+      "y": -0.43543900885150894,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 89,
+      "traceHash": "0983f3fea572e9c96aebe00e2748cccc9b64fb766c0e53eb77d7265dd0f514d2",
+      "x": 0.15373131167867146,
+      "y": -0.44544429195358937,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 119,
+      "traceHash": "d65164e8da0ad04dc6d86da75b4cf53ac33657d92a187fe3d14b6f8172841ef1",
+      "x": 0.28151964884075836,
+      "y": -0.3171187145278513,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 131,
+      "traceHash": "80aad4afe6538d5e3fbac415bdbbc76d24e41e569adc033d514f462372acb819",
+      "x": 0.29830149403979245,
+      "y": -0.3233722725997419,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 98,
+      "traceHash": "9f47fe939d135953c3843299277c221559565d1e41377e778e6c6baeb237b60d",
+      "x": 0.48941966387064734,
+      "y": 0.27952818471123625,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 132,
+      "traceHash": "ad7c443dd6d1f8d95f3ff0ac889ee0dd6fbaaac98fd66524c08c9c92ceb4d160",
+      "x": 0.5456623337642327,
+      "y": 0.2090785914221222,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 73,
+      "traceHash": "e2996e85ed2840e713153cea7c896420841471e36e8c7bc00ae32cb3d37ad10b",
+      "x": 0.5151395886616404,
+      "y": 0.21677497339257226,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 106,
+      "traceHash": "b8b34b11e05245ff46c214c555c2d4492ae35829a02f12785ed576779e530762",
+      "x": 0.5782258250981466,
+      "y": 0.16350291009581477,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 74,
+      "traceHash": "48ae153990f2140e0d95ae4aa6c025512ed2a0d6ec6646adc724e4a9b513c0c4",
+      "x": 0.39318639091218777,
+      "y": 0.3179001953435527,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 67,
+      "traceHash": "0ab8cd9b1080e8d19e8625af7a3395a89c4dc2086816f14d6516a95f535a9a0f",
+      "x": 0.5032047886742622,
+      "y": 0.19376832624114668,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 124,
+      "traceHash": "666bb5394f28711c68bd224f4c7097c48b8ade9b625d6128ed84b805ba84bff8",
+      "x": 0.5331952869934193,
+      "y": 0.16734258215770131,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 129,
+      "traceHash": "12ee97dadd60bfd6307de4ea738a914651f9d1a49bccc6ebf366c3a341a60de9",
+      "x": 0.5216024286955697,
+      "y": 0.20651350856914902,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 93,
+      "traceHash": "121a84d8d317f267c844f0b2f18c4af435973f3bf2feb54ef150880cc67ec3d1",
+      "x": 0.4280449810989352,
+      "y": 0.29146766507530547,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 116,
+      "traceHash": "b2f86c00ec0588ce449e1b7b656389fafa79895af95e65b6f05bbfa5262f28e0",
+      "x": 0.45981838477429926,
+      "y": 0.2001795115747477,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 69,
+      "traceHash": "8521f68861ecd5ad897194bdaf72493e5066add468ab19d21c441ddd9218e112",
+      "x": 0.478450160545361,
+      "y": 0.2690417625654118,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 130,
+      "traceHash": "a10540471e64567604d5c9a7112028943bfca309f54ccaa42a442b125c0bfae8",
+      "x": 0.5693908245707826,
+      "y": 0.1778747797913032,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 137,
+      "traceHash": "6cbdd9bda50701e08996683b52f5211619966c3ad9722d37a12958af068f8e06",
+      "x": 0.5584249175324194,
+      "y": 0.22197719237061228,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 135,
+      "traceHash": "3d52164849d4e1944e217566961168638fadda99fbbc66bd4e6cc9eaf2359ee3",
+      "x": 0.4714634231641907,
+      "y": 0.2592859404289972,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 95,
+      "traceHash": "5d5deacc28953bf881616f18ff4b266341e2b46d1395844467cefdd23baa5838",
+      "x": 0.3745122787771664,
+      "y": 0.28583918992232715,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 120,
+      "traceHash": "16808f0c6a9b528b9188280d123895729f9f462de051cabe711f796334c94b50",
+      "x": 0.4660609895761186,
+      "y": 0.25721602230998974,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 85,
+      "traceHash": "4df2b1416440c77a7751a8916ee46cd3f13fa3b36d13a481e897023c47889b6e",
+      "x": 0.4660404883986807,
+      "y": 0.32007327935079205,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 89,
+      "traceHash": "be6698084d6bec86d29dd18dc94fb85b8a6c19074309725253b11d0fbef8129c",
+      "x": 0.5156816310022044,
+      "y": 0.21640377902441596,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 119,
+      "traceHash": "abda229c492fb8f42f3881e0ef62000474bfa9f699c8f3e637d10b4f742509fa",
+      "x": 0.49745968619595043,
+      "y": 0.25170611292351336,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 131,
+      "traceHash": "81b783c4390340b76bb766c45e346f19c3a51c32ef0f824809e08a04341c6a59",
+      "x": 0.6015611060275532,
+      "y": 0.1656194648022824,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 98,
+      "traceHash": "e357250c8e21cd1b3a050b20dbf2abcb8252d10eb97026a2650777624105a90f",
+      "x": 0.6713197290328656,
+      "y": 0.01028687301630832,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 132,
+      "traceHash": "c9d8244601d4793cd6224afed6c96d3c94443c5c30e551d2f2fb48dc58a59e29",
+      "x": 0.6451538410316079,
+      "y": 0.02306844316072564,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 73,
+      "traceHash": "c38b334b757066f8f45510ca99a9300d5387b6865f423c6505c620ab6f52430c",
+      "x": 0.6624744553765399,
+      "y": -0.006523679581209427,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 106,
+      "traceHash": "91ce4edf88320e0a64ebfce8c3453ee1aa223fb2ceb0b65d22c868d297c0e22c",
+      "x": 0.5660004975323137,
+      "y": -0.18771218185905514,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 74,
+      "traceHash": "2bd54fe4288b1530745f35f5a5bae83bc21fabb6d6d1daa51c364cbd859eb262",
+      "x": 0.6243663754483781,
+      "y": 0.09461663907823104,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 67,
+      "traceHash": "1918830d55956d0a7f94da754005292c6267b80d15a4640f39640992a6ae7ecf",
+      "x": 0.5224778899406247,
+      "y": -0.2293956757712153,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 124,
+      "traceHash": "86acd10168ff15fbf387853bdaf4990d96797639784a6617770bbda9b232290d",
+      "x": 0.5648041428597527,
+      "y": -0.09600170195200637,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 129,
+      "traceHash": "f89940667e099660e99ea38c2afac91e3e464d5fab663e02ebc04040e899662e",
+      "x": 0.6429660518514392,
+      "y": -0.015301477591495125,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 93,
+      "traceHash": "dc9d0d6dc88f9f77ab3ab984d0c9998ac0ea605650726b0f103043a66ffebd2f",
+      "x": 0.6564931456586858,
+      "y": 0.06007117837555647,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 116,
+      "traceHash": "d98ffa1a436725bbbcf0aa582377136a176dff76d0a1b238e19af447399db4fa",
+      "x": 0.6278102881683191,
+      "y": 0.07015020131385638,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 69,
+      "traceHash": "1c7aee50a2c9c00522623f207da0148bcd7becc02b4a45077fe87dad329da707",
+      "x": 0.5969990318212963,
+      "y": -0.0738716528916039,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 130,
+      "traceHash": "17e7d8bdc9db581ae33e10db37237ba2665714d4bbf091e85c8718372e6fad6a",
+      "x": 0.6327410120128838,
+      "y": 0.04159602326381401,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 137,
+      "traceHash": "8e5f2bd58c778a5ae1795d30726a2bc15fe18c7012ab8c6854724b9d95512bb8",
+      "x": 0.6408547614345083,
+      "y": 0.006850490930869307,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 135,
+      "traceHash": "2cfd20cdd50a2b2f5a72a45cee1635f4a627cbb435662d5050f2f273d503c540",
+      "x": 0.6326366012007609,
+      "y": 0.05790628701919456,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 95,
+      "traceHash": "84a0bf8a1f758c562177d1a7f214dd6dae13ac5ea1186ad7039b772e850dd2e9",
+      "x": 0.639880804560327,
+      "y": 0.047948232422243414,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 120,
+      "traceHash": "9260559726d8864b292105fb250e6b3aee2dfcf21e4655fb2c08ed7a6fcc40a3",
+      "x": 0.6443914711321885,
+      "y": 0.09136734957110372,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 85,
+      "traceHash": "20ea81e00e05c7fa6d4b676c2d242e4c68d46ee9ef3c717333e6ae8872e021dd",
+      "x": 0.5819442731277814,
+      "y": -0.10817014538560253,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 89,
+      "traceHash": "c0ae6ca7e681e6200df5b3742e4ff8f11ce67880496b6ee01c04c69f67ca11b0",
+      "x": 0.6010236836600923,
+      "y": -0.1897349195930382,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 119,
+      "traceHash": "4b462f817520edf830ba15f8a390f612ad0526d302014ed900640e61ff9245ae",
+      "x": 0.6435165110588456,
+      "y": 0.05182446134691378,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 131,
+      "traceHash": "23d46c38b7ff7c048608a72f8023dd1e3091ec9dfb3e8a3358ddd994f8f287e8",
+      "x": 0.6476994517662532,
+      "y": 0.05797032428290128,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "clean",
+      "policy": "prior",
+      "at": 100,
+      "traceHash": "6ea19a8ebd88401cf458cd4fc8b998ad91cda42c3af0125b736d2f79be60d570",
+      "x": 0.6465612537756261,
+      "y": 0.0301253971943938,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 98,
+      "traceHash": "2a8a10aacfc2eb77207f873953dd0ac916b73eda704fa1d715ca0b8b430c59af",
+      "x": 0.6235877245379755,
+      "y": -0.08403805221472946,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 132,
+      "traceHash": "60ceea2cfc61608f08c9b303c7a5d14c967012c7b58f6595b5ac08b7aaccdec9",
+      "x": 0.6332940046797755,
+      "y": 0.012824159597495959,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 73,
+      "traceHash": "095e981ccec7ad11341528af82bb79d6d35843b502813ba71a5e9246c520090d",
+      "x": 0.6291517837683037,
+      "y": -0.08602885743861023,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 106,
+      "traceHash": "ffaf3193112a5d1a7a7b55aae9b4e72be8c7f3592a636c2f8428340ca30ae764",
+      "x": 0.11305821755731278,
+      "y": -0.20749013073965922,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 74,
+      "traceHash": "e12639e82e6b3a3550bc6683724ceb13366c574408f3f511d1c5957380e39254",
+      "x": 0.6347973624314225,
+      "y": -0.0036641889815313233,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 67,
+      "traceHash": "b99b86a05e2db95929179e475ae80aa9c670fdc522bffc85ab08243b01abe99b",
+      "x": 0.005116527134600181,
+      "y": -0.30629956154557564,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 124,
+      "traceHash": "5a5b4649021cf7dbeca90aa68ec85a1aeb42ae0d3dccaf5f73d1e60f63bacd2c",
+      "x": 0.2630336719842685,
+      "y": -0.17910511088816264,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 129,
+      "traceHash": "2c9910ddf7f78b7fe7dcc632381c6b03f33e61e928eddb6eb952bb75b3bd3e6e",
+      "x": 0.3903865400673305,
+      "y": -0.2336765489611598,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 93,
+      "traceHash": "d54000f51548537066b7170a28d9fc3737e2a3380c460edb5ebc6d14c876ea1f",
+      "x": 0.6121831479019842,
+      "y": -0.03555323943802743,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 116,
+      "traceHash": "f22a00a6736fac2bd82de695c0c2713166fff54556221051b32ec750ffb3db01",
+      "x": 0.6411770438263741,
+      "y": -0.01936473937900109,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 69,
+      "traceHash": "8ca21ba103a9eaaf305722dda853bec4ba84b7f5ff2b39d5135095fd128b1ffe",
+      "x": 0.1227153253884106,
+      "y": -0.41135562065673337,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 130,
+      "traceHash": "6b997d522876062523b57b6a1e72566961fa10c922f58d9b0d74d17542bef3c4",
+      "x": 0.5763289165333603,
+      "y": -0.1198605546317705,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 137,
+      "traceHash": "264c8afe88c150762c2af2bb2b9c3809ae1ce1bf543a3f13dc9257376e390cfa",
+      "x": 0.6121315934318063,
+      "y": -0.07166190178638035,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 135,
+      "traceHash": "a1c2e23be8248d92f3a70d5d61e643508113eb99ce5fa96d2bb8a78cf3e6cb22",
+      "x": 0.6372004705982152,
+      "y": -0.00033558711920725966,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 95,
+      "traceHash": "b9774da9c5c52260889ceac948272b73cb661a2cebea9cd6d4eee73395459047",
+      "x": 0.6453220104013047,
+      "y": 0.028281151885109695,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 120,
+      "traceHash": "b0f1125c683003c90f0953f4da99d9bfce3e5a00a8c1f1beaa5bbd396e12aa78",
+      "x": 0.6167395921763049,
+      "y": -0.06435306958787977,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 85,
+      "traceHash": "a86ec10d69a96535cf8595ec890142933207e5663c1a810e2b870fb8d9e2e34d",
+      "x": 0.13561445422439314,
+      "y": -0.2362212856866592,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 89,
+      "traceHash": "c67f3b28c919241f7b5a45d890b5edd44ec5f3be788d27082b7ea0971726d3af",
+      "x": 0.1889104993947916,
+      "y": -0.35429235163542283,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 119,
+      "traceHash": "99acfbc3bbeb8b6678001737712e036881bbbefc54ee4de24089f591bccd56df",
+      "x": 0.6189636592126657,
+      "y": -0.036221376971993735,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "prior",
+      "at": 131,
+      "traceHash": "17871ceeac801e26531f938750e1f5d5dd87b31254867818d56aabee54380767",
+      "x": 0.6099098742323855,
+      "y": -0.09586891398844856,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 98,
+      "traceHash": "8af19ffbe3f779d2892254aba742f78767d079dd80da59fe922645b0b2ff9363",
+      "x": 0.15204603690537316,
+      "y": -0.46061631839615114,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 132,
+      "traceHash": "85dc5576fa424433ed2e862937c0cf88df2b6f0478c5f20678a1d443ca7526b3",
+      "x": 0.3388092537706101,
+      "y": -0.28507700150790266,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 73,
+      "traceHash": "577b9515f8ed6f866fb9281bf5a5baa0f1931d19d037e3f07c06ab4f1c80c808",
+      "x": 0.12485967304912451,
+      "y": -0.47941720737252547,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 106,
+      "traceHash": "35867a1def1643d4dd17df16ddcd3cb4ee1ee4eaed1587747d092d8f39ec00e9",
+      "x": 0.25698519923643964,
+      "y": -0.3110335451331617,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 74,
+      "traceHash": "4a55a72646a70f0a8edee4960f0eb414d68e0cfcf502575e2e32a87f1de5d3de",
+      "x": 0.10874122660589976,
+      "y": -0.5157463623750344,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 67,
+      "traceHash": "1a3746d5230318443d3b23c14560f58caa4f3f4ae0dd08d3c8ff12dd6cc70ca8",
+      "x": 0.11764570238886181,
+      "y": -0.45992449957932674,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 124,
+      "traceHash": "17624e0d6aba1928a6b7c9a37a5fb18da7c036413b5363e13a0c345af19d62bc",
+      "x": 0.24669967281940303,
+      "y": -0.3293610715664954,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 129,
+      "traceHash": "b75c870c73bce547f07d7fdc56f04f393c994711327ac506e264bd84f1a8e883",
+      "x": 0.2994706404836819,
+      "y": -0.28347324223752446,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 93,
+      "traceHash": "d2f5b04acb96d4b58a6d1df1a6ac3165b4925121e3ee814716fbe849c522aa1e",
+      "x": 0.1840801367920925,
+      "y": -0.4550392034731998,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 116,
+      "traceHash": "1fd8052683bc0c124f67b8fb2b72a9c215989424766f9f52d3f6c9d39e93a732",
+      "x": 0.2607573447775537,
+      "y": -0.35101544611709434,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 69,
+      "traceHash": "62651bdeb6b110869844cf32345f488d7fb5ab2fabac2cfbc9ff19683c82577c",
+      "x": 0.10127683763937231,
+      "y": -0.48317500474643144,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 130,
+      "traceHash": "eb5eb09ac3f1564d58f4a91b2c6249768c5df958641ba5aa0f48ea8307025ecf",
+      "x": 0.2814174056314934,
+      "y": -0.30555163667495744,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 137,
+      "traceHash": "60715455cfbc3790b1af0ad62c61bbeadf2d93454d9b9702e7fbcd817b5d4238",
+      "x": 0.29922919466035747,
+      "y": -0.2994633511113304,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 135,
+      "traceHash": "4808c47a306589b5b96e1816edf342252ea0afd6d554272b00ace5e456606c0a",
+      "x": 0.3104424002529669,
+      "y": -0.27522241525407426,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 95,
+      "traceHash": "c80d87d147d529254e15841a73f0770538ef5c6d4cef7cc0a252e95591b77467",
+      "x": 0.1670694734493516,
+      "y": -0.45444695754177045,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 120,
+      "traceHash": "59887bd0284c7eb6ce3c3f9a7fd6f2a45af02d3c8224c8b25ae1c7155839f0db",
+      "x": 0.2864555926988396,
+      "y": -0.30720801796918323,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 85,
+      "traceHash": "89bb1811867314d67a6d2236a0b25a402f74f331aaa6655f5d6fffc257ea1a80",
+      "x": 0.17751712113439225,
+      "y": -0.4006593482574266,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 89,
+      "traceHash": "5e9622cd3e3e3ab5911b2e219a0d6bf1662489d1bbe3634645718643b97871fb",
+      "x": 0.17483223033221676,
+      "y": -0.3933643499710874,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 119,
+      "traceHash": "7d808a1c0c3b1c9baa13dab9a49de972c015fa83335b05b8d221827e88282216",
+      "x": 0.2725627389179721,
+      "y": -0.2943313149630612,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "prior",
+      "at": 131,
+      "traceHash": "f229671e06d644d4a064804492d4a19f56a4678600e7330adb7f22784d7e9bcd",
+      "x": 0.2785518835538256,
+      "y": -0.33540663974850804,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 98,
+      "traceHash": "476925c3ad41b62ac61e698622f6fae8ed678e95dc6bc028ed0cb3c20f6b7188",
+      "x": 0.5027777285034349,
+      "y": 0.28058039380367966,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 132,
+      "traceHash": "49107e0ba1d924887144d799de5fb1f6ba76d63ae0d5059bfbfe2c10e5050fb0",
+      "x": 0.5446566162988201,
+      "y": 0.17735749044402982,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 73,
+      "traceHash": "778f38744580f8052f8d552ff2ab0cbccb1f0387befdc5f4e31fa0ef5cbfdab6",
+      "x": 0.4894223130515591,
+      "y": 0.2752777669173111,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 106,
+      "traceHash": "64e15dccbda0f354bacf7dddcfa63fba961eb67a2411cb87d4a68cf1b6eb2a82",
+      "x": 0.4389619616626037,
+      "y": 0.16032267815256337,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 74,
+      "traceHash": "1307c0cdde4aff68a4b433810c2dab83fdceaeedc2bad4d327d8c4fbc6b98a05",
+      "x": 0.36641678061454974,
+      "y": 0.3307457883609312,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 67,
+      "traceHash": "cc48abaac5f054b73d3de1a000aa77026e62837a0e2014ffdd9f9d879b39da1d",
+      "x": 0.5864214554114292,
+      "y": 0.18609806710236346,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 124,
+      "traceHash": "41b735da82fc4d57f473ce9cf39385397a3bb24eb3c1c58a55d1d32354909a29",
+      "x": 0.46840105477257654,
+      "y": 0.24848018255519924,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 129,
+      "traceHash": "fc4e7e830d4078766a229534ff1c1f3043b48946c3f55ece6b65cdd18ffde114",
+      "x": 0.5602646742914783,
+      "y": 0.1693914889333121,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 93,
+      "traceHash": "dab19afe4c1e53e350b350cacbe350b66a3331e4d9044601e4493ffe055058d7",
+      "x": 0.5312439770206014,
+      "y": 0.1955660136476986,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 116,
+      "traceHash": "1180395b2efc3c10417265165f29503532c7c48a6ba16a08464fda7dcf50dfae",
+      "x": 0.5079127773709884,
+      "y": 0.24750926534434123,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 69,
+      "traceHash": "ace8ebbab6d6ff6b10b643fe2dfcc789a92ab918a4a42978033fa083d5ced349",
+      "x": 0.5323774513710304,
+      "y": 0.19242965167047343,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 130,
+      "traceHash": "fa7fca09aca8104677d90dca6723a6b8e0b7e5bddfe982058e6894a12e33b4e4",
+      "x": 0.5822413697293873,
+      "y": 0.1813222861401171,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 137,
+      "traceHash": "ac535a533771e9428e98232bbd2b00ecde9ed58ea53b36169c7aaf168aaddee8",
+      "x": 0.5287118373537647,
+      "y": 0.20570678747872514,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 135,
+      "traceHash": "a59c3b68b6d0b9d50c5befb8ff157d30d457ffd3594c75cf0b6d07320c0a8255",
+      "x": 0.5420764980320223,
+      "y": 0.1966120573878208,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 95,
+      "traceHash": "661d41839fdcb7362b33e3fe7003a55a7be1257d6bb631e2d4dd1225b23fafca",
+      "x": 0.45684872363736584,
+      "y": 0.19962167922043023,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 120,
+      "traceHash": "0777ae7d18ecf2369f2e02a391ffa3c367a38f40a0e9b83cf480066a2b5e4bd9",
+      "x": 0.5023480522560971,
+      "y": 0.21559057671648832,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 85,
+      "traceHash": "d18c5317154e73fb632808dee1ef67f153abc0146f82576d4049f77e13fc0fa9",
+      "x": 0.4673705155924686,
+      "y": 0.28577720472584955,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 89,
+      "traceHash": "59ce4b4eab0904a2702a49ad50901429429bf3659d90f1636f8754851fae7b6f",
+      "x": 0.5499699749118911,
+      "y": 0.20676493237221505,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 119,
+      "traceHash": "a5709c81ac3e53a3f2d2282e5b1151d9acc3c1bd1080c6cfeffdb0e5a2bb1315",
+      "x": 0.5240926317927482,
+      "y": 0.24669869398295358,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "prior",
+      "at": 131,
+      "traceHash": "e4cfd0d9baf840ac8ba5c769003a1b67f9704e35346b226fd37fbb0e8563bda9",
+      "x": 0.5342037197723446,
+      "y": 0.19755221711189955,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 98,
+      "traceHash": "741cf7275817408058ce0d0ec897d8383c4428c099d90e00cf20f22b247334d2",
+      "x": 0.632392778328387,
+      "y": -0.01993101875230256,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 132,
+      "traceHash": "84573e6e9167240ef3b6442339799916ab7e03707183682e947163a9d3ad6698",
+      "x": 0.6447729711689865,
+      "y": -0.003409359047331465,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 73,
+      "traceHash": "6c690de89c43ca1e040680f7589c35f410c6aa3e054eef4d14753b8d72d0be55",
+      "x": 0.6646177975020289,
+      "y": 0.03469665684905794,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 106,
+      "traceHash": "b5079ae2c1348a40bd3770dc9cf09375863aedf2e8db5194a817797a5efd974a",
+      "x": 0.5718695178519969,
+      "y": -0.12630457777170098,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 74,
+      "traceHash": "fac29f39232bd45fc45806e5ee980ac96fd7c0c473a9754c77d25db867cc8327",
+      "x": 0.6496546214940098,
+      "y": -0.04947165256858468,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 67,
+      "traceHash": "a0e5e18229bf218553f7edbe5468b0e192a9ad75eab953e2acff008046a79a2e",
+      "x": 0.5705450773093608,
+      "y": -0.2035941607420348,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 124,
+      "traceHash": "f813bd5f040375e0615cb13c44abe4b8556fc5be13470cb9b8f9386a86fe9016",
+      "x": 0.5372482034675711,
+      "y": -0.16623753897719729,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 129,
+      "traceHash": "5ccc6ec611a43a9c928eb926ca9b29947d3ef9e25514653a1a12ed07265d2ebd",
+      "x": 0.6270363464874155,
+      "y": -0.09841293571007925,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 93,
+      "traceHash": "cee2c06d306a8bb1e83ded13ebe0e88ab3fbd62a02a1d80653950b8ee2af6fcf",
+      "x": 0.6490303941619154,
+      "y": 0.0015054048328146084,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 116,
+      "traceHash": "a8b1d3bcdb99d8c7abef172d6ae333d07c5abbadb8da186a684c920283f4c97e",
+      "x": 0.6528824227539818,
+      "y": 0.06527420344329182,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 69,
+      "traceHash": "f6a761bcffe7f7db67114a9df75b275824e8bac7440f7e88b0a00aa1f2087084",
+      "x": 0.6085233810339427,
+      "y": -0.06356206599709002,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 130,
+      "traceHash": "a95be027ebf1b2251057cc1cf6915d9d1b53c086f5a9cef407522018f9c4b194",
+      "x": 0.6454252667098052,
+      "y": -0.033780477003371036,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 137,
+      "traceHash": "e14e340b91c7cf95defa8752eb54482bf7e39c6921ef59de11acd70a90c7e119",
+      "x": 0.6404767708998067,
+      "y": 0.013378476500439425,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 135,
+      "traceHash": "110157e5b28a62afd0380fdb38b65d275128e590784da428795ed7a18601e13a",
+      "x": 0.6515037174673279,
+      "y": 0.034959088662335325,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 95,
+      "traceHash": "012deed25ff6a76bb790bf543097d22c4ab999b8140a3cc7b2d9a20658b92d2d",
+      "x": 0.632346595082044,
+      "y": 0.0339938842421391,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 120,
+      "traceHash": "47f19ca1ab05a683b0ef5dcb503bda0a69224ebc42a403819de967901c50a69c",
+      "x": 0.6466853959313421,
+      "y": -0.004062701608335542,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 85,
+      "traceHash": "01f18d1ed8129a56b2bd3afb678313be724ef824c06787b31bb81bb3a391602d",
+      "x": 0.5339257666883112,
+      "y": -0.25027377089263714,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 89,
+      "traceHash": "7026298b3c5c036c4387dab959969b4e802f5e3334ad5529beb06e290dfa784e",
+      "x": 0.5730579544899698,
+      "y": -0.20179027582968934,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 119,
+      "traceHash": "cadfeb1f7ca42ac3bcfd0a497069d7263a8a33af97dda187fa909771d9de2fbf",
+      "x": 0.6565949276103092,
+      "y": 0.03762131630320434,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "prior",
+      "at": 131,
+      "traceHash": "b9bf06a89cd1792909901899aa1baa35491805d59961c7d665efae9d636e3123",
+      "x": 0.6425042241281744,
+      "y": -0.024307780320623987,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "clean",
+      "policy": "candidate",
+      "at": 100,
+      "traceHash": "111fc73065240debcc9fe7c3de0ef265580991c9a48e5b97ab7304624e2ace08",
+      "x": 0.6168321609625459,
+      "y": 0.021607220085833618,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 98,
+      "traceHash": "2c1bae21cdad4e7dc46bf564304277728b6a99dff160d75310c8e0e9abf7876e",
+      "x": 0.6075188956146358,
+      "y": 0.006527054051969409,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 132,
+      "traceHash": "aab34f9951bb23bb85191a25b25b1175a41ca57e081cd0697ec4a80a530ddf56",
+      "x": 0.5954998067053558,
+      "y": -0.01385708246400318,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 73,
+      "traceHash": "bb5419b2d8b43464b4dfa8d24cfed8aff1303ed127dc9c94f4359bfd92477893",
+      "x": 0.613842828713629,
+      "y": 0.022535550647297054,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 106,
+      "traceHash": "fe0365089729a1a241bccbe3707da0b0e0daa515c16f58749d50dc4c945438b2",
+      "x": 0.175286582144899,
+      "y": -0.14697913211123553,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 74,
+      "traceHash": "822d1893f09b56516d5af34774b02b41cef66a5b9a44b69eb20d44f318d6c7b1",
+      "x": 0.6270387239869784,
+      "y": 0.04231052967092503,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 67,
+      "traceHash": "d7fa5356fa7faa8bd5a1973b438d8dcd79397ec3050e0b3cf157180e91fd1d4e",
+      "x": -0.0027558667706044735,
+      "y": -0.37102769167809596,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 124,
+      "traceHash": "7b30961016317ce3105373b9e3f80a4251599d969061fd2e77333d9a416c8794",
+      "x": 0.20829700844432833,
+      "y": -0.13148509018081025,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 129,
+      "traceHash": "9f315d4c539a6c526e884988a8381b76399223f0bb932e872437875043286703",
+      "x": 0.3223518808489189,
+      "y": -0.2160218151250901,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 93,
+      "traceHash": "3b85636a21e121beefd5dc4ce9adc69f531915c465fd8662da802a1b5cfad9c6",
+      "x": 0.6098789574321991,
+      "y": 0.023787529359224284,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 116,
+      "traceHash": "8beb9c202003a54c26cd8b43f2ec73fe989cc7da2f64139e6be25cb82aed25bb",
+      "x": 0.6126291966039052,
+      "y": 0.03283301731614557,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 69,
+      "traceHash": "f168e8c8380ab200aaae4c5940f87f71fa196205d6ee5e66fdaf189cf0e211d3",
+      "x": 0.2578849343258359,
+      "y": -0.35904208941357924,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 130,
+      "traceHash": "0e88342ab075fd283aadd53014679c4e2516e39c4875bd331328267d6b0f93ea",
+      "x": 0.3908288413246442,
+      "y": -0.21629005471644555,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 137,
+      "traceHash": "c3d2443209dfadc498957447bec59fd0fcf58c4f3bf4e39a16e90cc35aed9110",
+      "x": 0.600727111146073,
+      "y": -0.010099749247206379,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 135,
+      "traceHash": "5d7f254535f3de03d4d83deae95fbe20420d739d2c232838f330f12925e1abb4",
+      "x": 0.6139711269222142,
+      "y": 0.04253561336755962,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 95,
+      "traceHash": "e90df9cea68df7676e145ba7720739cba2c371649dc805a7f06d6f30dbca9883",
+      "x": 0.6282193973246583,
+      "y": 0.06611443693875317,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 120,
+      "traceHash": "66df365150e3ccfaa85cffa790257c5faba33ec4e92e8a91d28dafdefcfde532",
+      "x": 0.5915659264222247,
+      "y": -0.04803955813949343,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 85,
+      "traceHash": "ed59362acac7da7ccd446411d29759422be2c71b82eaf3c7cf5abca30f6a95be",
+      "x": 0.17799522906610396,
+      "y": -0.18230519931164985,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 89,
+      "traceHash": "90302041ed5eb906ed3596490771a9008f8486a7a4d1394d640ccc8516e51726",
+      "x": 0.3107942675625268,
+      "y": -0.3013412044640175,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 119,
+      "traceHash": "00fd30a95ca66757ff8d8c47aac8c29a6febc5b779a57b166d81624f145f33c6",
+      "x": 0.6027465407342164,
+      "y": -0.011571027970875027,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "policy": "candidate",
+      "at": 131,
+      "traceHash": "dd0495250be607602ce7dde28a6fb4779c277f2695e8ecb221eab43f68671736",
+      "x": 0.5427733136696999,
+      "y": -0.07722249947594446,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 98,
+      "traceHash": "dafa08229f9f53076816af6cf2e05196d1d70206fe31b31ab801504f3af0298d",
+      "x": 0.6372932978001598,
+      "y": -0.02446662202841711,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 132,
+      "traceHash": "a43be5cc82723ff3a728f1ab6691cf7ba78cc76b0084d4e0ebf73eca1caa1ce0",
+      "x": 0.22260859383918413,
+      "y": -0.3049233241985913,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 73,
+      "traceHash": "6ccf1b444376058b79eeab67d27db796c9d4c9919110d00dbdcf545424a45c7e",
+      "x": 0.6695789658306321,
+      "y": -0.06294185205305608,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 106,
+      "traceHash": "6f311abcab2bcdbbcd9d3a64519b0ff812b20815b7ecbc55ca35165b5194995e",
+      "x": 0.6406213571299312,
+      "y": -0.023963446935577455,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 74,
+      "traceHash": "c218e743fa73e44a14bc3d7531fc76fcf9cf7811466ec8bda99e5fe7f6e99a56",
+      "x": 0.6557789915869005,
+      "y": -0.05919212856870727,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 67,
+      "traceHash": "3e45c4c585c7cbef6abb6edbab8b809a54b211f06f2a27d0c7e3d65eef57dc6d",
+      "x": 0.6379590888667049,
+      "y": -0.051085370109916275,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 124,
+      "traceHash": "f0872f0de479fe74bea9aa3419f8dd6b237707b2462934632b0b1fe97953855b",
+      "x": 0.2522874884720668,
+      "y": -0.267659183364304,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 129,
+      "traceHash": "470f4b1d64c0e21ec68f141f422cd18538d40de9b7095a1a49281ee79f0befa6",
+      "x": 0.24413874481758688,
+      "y": -0.27202769065064364,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 93,
+      "traceHash": "fbe3cb0b4834b640425da2e00d1de6cce647be3f6834cd272538568e1f975d49",
+      "x": 0.6227052762053917,
+      "y": -0.020275162099304505,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 116,
+      "traceHash": "eb6f8d92fa6ef40c83bbae9e34e70d4f6fde4977f06d9b3898faa9d09a6bb00c",
+      "x": 0.6370356224246604,
+      "y": -0.013323936646484034,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 69,
+      "traceHash": "296c3496ea880177ef0ae5aa9d1e364b58435db0a6aab12188be8cceb0fa83db",
+      "x": 0.10424159982713702,
+      "y": -0.42532931739995483,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 130,
+      "traceHash": "cff4e165ae730d35f4fe5d3dbefbd09b92aa1437db1899a607f472fe348b7169",
+      "x": 0.27013305156282474,
+      "y": -0.2703477405796105,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 137,
+      "traceHash": "97c14f9a9b201fe85e3d974e36718ce396e448f41dd1482bd81d87b1ba784d60",
+      "x": 0.3107183065389261,
+      "y": -0.25373820834743943,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 135,
+      "traceHash": "ea5fd33f37fed8c535bf766e1e1dcce22dad9b29f91fc8bb10c81a402945cf82",
+      "x": 0.2934070736852892,
+      "y": -0.20574237390161473,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 95,
+      "traceHash": "047c0991b0145339a846e169c5bfeced1ab5b8bbedef66a250c1b1297a2250c5",
+      "x": 0.5826900200020764,
+      "y": -0.016764957890273907,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 120,
+      "traceHash": "4f20e5b32a4011366470fe801aa7b9f370dc67d2bcc10e092b8d4ed1198a1f22",
+      "x": 0.5685381345327601,
+      "y": 0.003571276725377398,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 85,
+      "traceHash": "63e6566ef4efa499253bf1495b88c7642220e42d40b19a638a65d90fc80ce718",
+      "x": 0.6534467728148581,
+      "y": -0.058241063677973146,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 89,
+      "traceHash": "bf9807fec9c2ebca0baa3fe64660141010622baf0658ae54184dd1962c6603ed",
+      "x": 0.132388480126155,
+      "y": -0.4091554414609025,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 119,
+      "traceHash": "b036cd17f8afc6e29ef48420cd1d6d3059202160d849ecf1f2581d029f818249",
+      "x": 0.5025895200148538,
+      "y": 0.06114381512217603,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "policy": "candidate",
+      "at": 131,
+      "traceHash": "5b9e3acd8f016bf8dd6bc3a757913d5eb9d6fe3219f07921bd9beee93d33d4d6",
+      "x": 0.22955783662833568,
+      "y": -0.29945331089318855,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 98,
+      "traceHash": "b80efe384e1f295ce3652dfd0ae620f02312d7b9081413746424696ab2bae24d",
+      "x": 0.5326981201163072,
+      "y": 0.2530891848821635,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 132,
+      "traceHash": "b78843c5c9094a43cdd34c7c6035203ed3fdd9b7b53ec616f32fb8778d3ecffe",
+      "x": 0.555118530556465,
+      "y": 0.17782221446755975,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 73,
+      "traceHash": "ee0bcbcb29294f976a24b1238850cce18043a148b76254cae71e78ad12c70be4",
+      "x": 0.45349032793772426,
+      "y": 0.27350474045387446,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 106,
+      "traceHash": "4002224e3c285670a7afbb28877ffbb8ed8dd7072350cfd14b2445111949ef0a",
+      "x": 0.5765012206514475,
+      "y": 0.18462192370062094,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 74,
+      "traceHash": "b03df00b60605cd18d79b139eeec385fb865a6653d4d1d75d9c260b6f4c52403",
+      "x": 0.4487035223445404,
+      "y": 0.34535317424071604,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 67,
+      "traceHash": "60fe02f56d0cabe54d5dcfe79baee771000519f2685200cfcf07afd0ded9bd7d",
+      "x": 0.48392826301116815,
+      "y": 0.27344867801042794,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 124,
+      "traceHash": "d7723f4bf9056b7db4bed7854e8f1b43027a3c7e4aff96e29a7f4a0b4e11b5e8",
+      "x": 0.5114284150978663,
+      "y": 0.22169749302189748,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 129,
+      "traceHash": "8c3da84bfa809a7ef0dc7633c54f3bf9fd1c4abf82e85d7843409cad7fa5ce4f",
+      "x": 0.5305263675368473,
+      "y": 0.2001352661129723,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 93,
+      "traceHash": "c8c3b8019eb8f950c154219a22c1993722d08706d47444797d45603c924a96c1",
+      "x": 0.47067976122378885,
+      "y": 0.2967652290630298,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 116,
+      "traceHash": "6d4a12dbf8a6d26ea5de77ee3be98ede90089f6d4fd6d82c36412b5c24b7ddc9",
+      "x": 0.42808415449212806,
+      "y": 0.2442459700691013,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 69,
+      "traceHash": "17d5d297d77a4231cb7f9ee0b1857c50766b831e016e1dec58d414c5297b2a33",
+      "x": 0.49684497327815724,
+      "y": 0.17337986874054398,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 130,
+      "traceHash": "dcaeb5c7d530f1ff75c0cdaf86f9e372e75ac39adbfca7ee3cbb7b060dbb3e1e",
+      "x": 0.573792850434821,
+      "y": 0.15441964462505198,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 137,
+      "traceHash": "5acfc7183eb0f9d425d3c845f7a81595c0b6ff76b320d5fc17100444bf037507",
+      "x": 0.43333646685983357,
+      "y": 0.23442248924388948,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 135,
+      "traceHash": "fd473c290a3502623c5179ec37ed8c12622f7c89afc1392b0acc74f09b6e727e",
+      "x": 0.4312634170163941,
+      "y": 0.24643865301441198,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 95,
+      "traceHash": "cc858d47d36efb6d8613e51f340ef097960eb8ce747107bdb7dce062d54fefe7",
+      "x": 0.42322088074876796,
+      "y": 0.2834837362783279,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 120,
+      "traceHash": "1c8c314b0df0bdb842b1fba91f1c66e66b966fda8c240702ab54e3986f07b7bb",
+      "x": 0.48093389219361377,
+      "y": 0.22947199600906032,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 85,
+      "traceHash": "9fe034a2247e3cc96f27633ec2fd258e5b3326dcb82861188d4cb7ec18968373",
+      "x": 0.4035252803648804,
+      "y": 0.29010729531562557,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 89,
+      "traceHash": "744381776e472262c0a9cde14d6c52b6166f98716097ae2603f0a48b22de81f8",
+      "x": 0.4806640539759704,
+      "y": 0.23428331240616734,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 119,
+      "traceHash": "d8b8000c1ccbdea84c8154231ae95ff2172ae618cc5eea13ac18a87bd5cd7a01",
+      "x": 0.47585722437196404,
+      "y": 0.282733184863515,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "policy": "candidate",
+      "at": 131,
+      "traceHash": "4ab36fce9b25fca70d98983d844a3ffe960fce1a4777fa20143ee89bb88eb5b7",
+      "x": 0.5907374986385193,
+      "y": 0.13223546450600146,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 98,
+      "traceHash": "7f5e9d3efd2bed285ab33176f590208c16448921d19f635c64c93aaac52ccdc2",
+      "x": 0.6249222747294391,
+      "y": 0.08222794943711932,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 132,
+      "traceHash": "2aab330501ea6acd56b9b7860ab6e7c47b246e0554f59f944cc796ebbae3eb00",
+      "x": 0.6333415148838762,
+      "y": 0.029383659492719552,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 73,
+      "traceHash": "70a66e46981e6f8fa47d5d2e316d84e43a4ede6b2384b4bb527c304d43a87d64",
+      "x": 0.6380349312170419,
+      "y": 0.08707552394758127,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 106,
+      "traceHash": "452a752b264cf10ae0077bb8d8a5660605a830cfa9743c04c5226521ea57e319",
+      "x": 0.5053563597248725,
+      "y": -0.12804230939112865,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 74,
+      "traceHash": "8389ba53348386fa849c4f8eabab4e9c2a0db7855c0107fd416924eaa8c5c3e5",
+      "x": 0.6075646194091664,
+      "y": 0.07846665480636451,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 67,
+      "traceHash": "ae6721dc54415062b16de50b79c68aa4b46b05e1225e304f98d0a09b57635cf8",
+      "x": 0.5923242234316739,
+      "y": -0.011570849562759486,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 124,
+      "traceHash": "6def7989b8392a2ee909f70a4ed2a6da4228ed070b6f7a7021fe28234afa6d9e",
+      "x": 0.5118408813362402,
+      "y": -0.1867339385574938,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 129,
+      "traceHash": "4b433936c47981fdfb510569917809d1eb1d48bc3f5c81e7e128ca06a2fbd852",
+      "x": 0.5968525134170023,
+      "y": -0.020737867746703647,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 93,
+      "traceHash": "b6a3a518d1d8f6003bc50f505ed2c8a36b66857f4f0dc262250a10c937bdee8b",
+      "x": 0.6348169585553471,
+      "y": 0.0654112731301552,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 116,
+      "traceHash": "8fca26bf04136aeefaee0235dcac90e81facd6aaaa640c0cafdd7edb3561b12c",
+      "x": 0.6294100213861067,
+      "y": 0.050158662000102695,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 69,
+      "traceHash": "1d08e3fd74be851bf389a0b78a40d029ea94b8728f7e2acea17eb4248acf8248",
+      "x": 0.5899082286122503,
+      "y": -0.22426338222429562,
+      "fallAt": null,
+      "success": false
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 130,
+      "traceHash": "c3735b56210c8fcbacfe7d5eb9477fa1c89ad83136fb906df311da044f754b47",
+      "x": 0.6029343787246365,
+      "y": -0.050388985745206526,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 137,
+      "traceHash": "1b374020540e4ef2b4566f6547e62e8f1246016bbf81807d18e3120704d9ff86",
+      "x": 0.6129776672865733,
+      "y": 0.09656516582641997,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 135,
+      "traceHash": "68f64d9f2146cc6f28de9b8ce99eb2c86402a8bef6d94ed7ab3406e87fc5e371",
+      "x": 0.60418135276106,
+      "y": 0.14900109812290965,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 95,
+      "traceHash": "2c563dbf7d07dbe6200074451914f64cb7f0948836c4721139e87d7aba2b6770",
+      "x": 0.6353381425398926,
+      "y": 0.13071437146215778,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 120,
+      "traceHash": "f37121cf4a74e8bbf2912e69ddc81ddac82a8d7b4b97b47b6d5ce72d1e1985c1",
+      "x": 0.623410908335477,
+      "y": 0.1342685473270973,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 85,
+      "traceHash": "09ca163e613d55fcc24b7c246eefb84bf8f98c04cd8a2f56070857cbc35089ec",
+      "x": 0.5730321683504118,
+      "y": -0.1903221717763404,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 89,
+      "traceHash": "18dd5f42d079ebff6dd603e6b7f90aad6d54418fe142ffd55220d78703b91656",
+      "x": 0.6232920482913354,
+      "y": -0.10944218704874357,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 119,
+      "traceHash": "23cfe494f244db6f42602684f0554d9ee7054297a785351f2aa0c56aade3f032",
+      "x": 0.6238506251323518,
+      "y": 0.1271876125551251,
+      "fallAt": null,
+      "success": true
+    },
+    {
+      "scenario": "combined",
+      "policy": "candidate",
+      "at": 131,
+      "traceHash": "caa4b73b9ed787764a8fbc6fa7628a39c15bd9392ce5633cfafe1b853d9a25a9",
+      "x": 0.6098892810942736,
+      "y": 0.04224123570221328,
+      "fallAt": null,
+      "success": true
+    }
+  ]
+}

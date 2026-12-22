@@ -1,0 +1,138 @@
+{
+  "reference": "reports/warehouse.json",
+  "searchSeed": 31729,
+  "budgets": [
+    {
+      "epochCount": 1,
+      "integrations": 16,
+      "trainingSeeds": [
+        143
+      ],
+      "policy": {
+        "speed": 0.245,
+        "gain": 4.12
+      },
+      "decision": {
+        "headline": "One more delivery finished",
+        "promote": false,
+        "practice": true,
+        "totals": "Docked · 2 of 3 → 3 of 3",
+        "reason": "Test 01 · Timeout → docked in 7.36 s.",
+        "verdict": "Promising on 3 pairs. Test more starts before switching",
+        "focus": 0,
+        "regression": false,
+        "timing": "2.53 s faster on average across 2 shared finishes"
+      },
+      "deliveries": [
+        {
+          "seed": 1601,
+          "outcome": "Docked",
+          "tick": 368,
+          "hash": "f441fcd86f1d27ae3551244985fa250991c60d21f9e878d4d97e53514f76ac49"
+        },
+        {
+          "seed": 1823,
+          "outcome": "Docked",
+          "tick": 367,
+          "hash": "0500ae789c5cd50aa86ab2d3dbbcc7d0c96cf9c51b74f730e2eb775895414e39"
+        },
+        {
+          "seed": 2017,
+          "outcome": "Docked",
+          "tick": 362,
+          "hash": "50b39b6a4ef29c0a1aa6c2476f1fb8600c6cf76f03fc7212bdbc4d994069c2f7"
+        }
+      ]
+    },
+    {
+      "epochCount": 3,
+      "integrations": 24,
+      "trainingSeeds": [
+        143,
+        271,
+        419
+      ],
+      "policy": {
+        "speed": 0.25,
+        "gain": 4.047
+      },
+      "decision": {
+        "headline": "One more delivery finished",
+        "promote": false,
+        "practice": true,
+        "totals": "Docked · 2 of 3 → 3 of 3",
+        "reason": "Test 01 · Timeout → docked in 7.26 s.",
+        "verdict": "Promising on 3 pairs. Test more starts before switching",
+        "focus": 0,
+        "regression": false,
+        "timing": "2.58 s faster on average across 2 shared finishes"
+      },
+      "deliveries": [
+        {
+          "seed": 1601,
+          "outcome": "Docked",
+          "tick": 363,
+          "hash": "ea39ed1e9862be97870a8860f218915e410aa616fe4f54ce9e73125407d49eca"
+        },
+        {
+          "seed": 1823,
+          "outcome": "Docked",
+          "tick": 361,
+          "hash": "310fefbdf5cfcac2b0bacf57c382f3222f8d0eccc0547b23eb0f5dd37bb17ba4"
+        },
+        {
+          "seed": 2017,
+          "outcome": "Docked",
+          "tick": 363,
+          "hash": "3aae019246ab06e9e2d6bb0b8c004f8ea6ec9214ba732cb1e9fd42327b654de9"
+        }
+      ]
+    },
+    {
+      "epochCount": 5,
+      "integrations": 32,
+      "trainingSeeds": [
+        143,
+        271,
+        419,
+        587,
+        743
+      ],
+      "policy": {
+        "speed": 0.267,
+        "gain": 4.422
+      },
+      "decision": {
+        "headline": "One more delivery finished",
+        "promote": false,
+        "practice": true,
+        "totals": "Docked · 2 of 3 → 3 of 3",
+        "reason": "Test 01 · Timeout → docked in 7.08 s.",
+        "verdict": "Promising on 3 pairs. Test more starts before switching",
+        "focus": 0,
+        "regression": false,
+        "timing": "2.77 s faster on average across 2 shared finishes"
+      },
+      "deliveries": [
+        {
+          "seed": 1601,
+          "outcome": "Docked",
+          "tick": 354,
+          "hash": "aa049f3ea5213718e23dfaaaf37f5c4477456c2b314fc321e837f92c8c2ee090"
+        },
+        {
+          "seed": 1823,
+          "outcome": "Docked",
+          "tick": 353,
+          "hash": "c0c9e0c01b904bf0ac6516716370b70f2e9dc1952c40d8fd66824b785139d791"
+        },
+        {
+          "seed": 2017,
+          "outcome": "Docked",
+          "tick": 352,
+          "hash": "63856ef6c5c6feec6b144871a23d48ac349f1611f01ed414e42403ceef9bea6c"
+        }
+      ]
+    }
+  ]
+}

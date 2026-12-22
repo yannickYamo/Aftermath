@@ -1,0 +1,128 @@
+dialog:has(#exploreGuide) {
+  --section: 'Explore';
+  width: min(96%, 660px);
+}
+#exploreGuide p {
+  font-size: 14px;
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+#exploreGuide > p {
+  color: var(--ink);
+  font-size: 16px;
+}
+#exploreGuide .exploreReadout {
+  padding: 14px clamp(10px, 2vw, 18px);
+  background: var(--instrument);
+  border-block: 1px solid var(--line);
+}
+#exploreGuide h3 {
+  color: var(--ink);
+  font: 600 15px/1.4 var(--mono);
+  margin: 0 0 6px;
+}
+#exploreGuide ul {
+  margin: 0;
+  padding: 0;
+}
+#exploreGuide li {
+  --strand: var(--gold);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  column-gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+#exploreGuide li:first-child:not(:last-child) {
+  --strand: var(--teal);
+}
+#exploreGuide li span {
+  color: var(--strand);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 500 12px/1.7 var(--mono);
+}
+#exploreGuide li span::before {
+  content: '';
+  width: 32px;
+  border-top: 2px solid;
+}
+#exploreGuide li:first-child:not(:last-child) span::before {
+  border-top-style: dashed;
+}
+#exploreGuide li strong {
+  color: var(--strand);
+  font: 600 clamp(15px, 3vw, 21px)/1.4 var(--mono);
+}
+#exploreGuide li p {
+  grid-column: 1 / -1;
+  margin: 4px 0 0;
+  color: var(--ink);
+}
+#exploreGuide .exploreReadout > :last-child {
+  margin-bottom: 0;
+}
+#exploreGuide li:last-child {
+  padding-bottom: 0;
+}
+#exploreGuide ul + p {
+  margin-top: 10px;
+  font-size: 13px;
+}
+#exploreGuide .exploreJump button {
+  margin: 12px 0;
+  padding: 10px;
+  min-height: 44px;
+  width: 100%;
+  background: var(--gold);
+  color: var(--field);
+  font-weight: 650;
+}
+#exploreGuide .exploreJump button:hover {
+  background: #ffdc78;
+}
+#exploreGuide .exploreJump button:focus-visible {
+  outline-color: var(--field);
+}
+#exploreGuide details {
+  border-top: 1px solid var(--line);
+  margin: 0;
+  padding: 0;
+}
+#exploreGuide summary {
+  min-height: 44px;
+  padding-block: 12px;
+  cursor: pointer;
+}
+#exploreGuide code,
+#exploreGuide .exploreMotor p,
+#exploreGuide .exploreWeights {
+  display: block;
+  background: var(--instrument);
+  border-left: 2px solid var(--teal);
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+#exploreGuide .exploreJump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 6px;
+}
+#exploreGuide .exploreJump button {
+  flex: 1 1 200px;
+}
+#exploreGuide #exploreOutcome + button {
+  background: var(--wash);
+  color: var(--teal);
+}
+#exploreGuide #exploreOutcome + button:hover {
+  text-decoration: underline;
+}
+#exploreGuide #exploreOutcome + button:focus-visible {
+  outline-color: var(--teal);
+}

@@ -1,0 +1,130 @@
+dialog:has(#scope) {
+  --scope-ground: #1b1a16;
+  --scope-ink: #efebe0;
+  --scope-muted: #c2bcac;
+  --scope-stroke: #55524a;
+  background: var(--scope-ground);
+  color: var(--scope-ink);
+  width: min(96%, 1660px);
+  max-width: 96vw;
+  max-height: 96dvh;
+  border: 1px solid var(--scope-stroke);
+  border-radius: 10px;
+  padding: clamp(10px, 2vw, 26px);
+}
+dialog:has(#scope)::backdrop { background: #100f0dda; }
+dialog:has(#scope) form button { background: #2b2922; }
+dialog:has(#scope) :focus-visible { outline-color: #83cbff; }
+#scope { min-width: 0; }
+#scope h2 {
+  font: 680 clamp(18px, 1.65vw, 26px)/1.15 var(--sans);
+  margin: 0 48px 6px 0;
+  letter-spacing: -.02em;
+}
+#scope small { color: var(--scope-muted); }
+#scope .scopeBar,
+#scope .scopeRead {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-block: 10px;
+}
+#scope button {
+  border: 1px solid #807c70;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 14px;
+  min-width: 44px;
+}
+#scope button:enabled:hover, #scope button:active { background: #37352d; }
+#scope #scopeIn, #scope #scopeOut { font-size: 18px; }
+#scope #scopeSave { margin-left: auto; }
+#scope #scopeAt { border-color: #ff9276; }
+#scope #scopeFirst { border-color: #5fd4c4; }
+#scope .scopeRead {
+  color: var(--scope-muted);
+  gap: 6px clamp(12px, 2vw, 30px);
+  padding: 10px 0 0;
+  border-top: 1px solid var(--scope-stroke);
+  font-size: 14px;
+}
+#scope .channel0, #scope .channel1 { --channel: #ffcb30; }
+#scope.scopeDual .channel0 { --channel: #5fd4c4; }
+#scope .scopeRead span { display: flex; align-items: center; gap: 8px; }
+#scope .scopeRead [class]::before {
+  content: '';
+  width: 19px;
+  border-top: 2px solid var(--channel);
+}
+#scope.scopeDual .scopeRead .channel0::before { border-top-style: dashed; }
+#scope #scopeTime, #scope .scopeRead b {
+  font: 580 14px/1.4 var(--mono);
+  color: var(--scope-ink);
+  font-variant-numeric: tabular-nums;
+}
+#scope #scopeTime { min-width: 8ch; }
+#scopeTick {
+  height: clamp(240px, 100dvh - 352px, 880px);
+  touch-action: none;
+  cursor: crosshair;
+  user-select: none;
+  box-shadow: inset 0 0 0 1px #3b3932;
+  border-radius: 5px;
+}
+#scopeTick:active { cursor: grabbing; }
+#scopeTick svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  font: 450 12px var(--mono);
+  fill: var(--scope-muted);
+}
+#scope .scopeBand { fill: #efebe00c; }
+#scope .scopeGrid { stroke: #514e44; stroke-dasharray: 1.5 3; }
+#scope .scopeOnset { stroke: #ff9276; }
+#scope .scopeSplit { stroke: #5fd4c4; stroke-dasharray: 3 3; }
+#scope .scopeBoundary { stroke: #ff7f78; stroke-dasharray: 6 4; }
+#scope .scopeNote {
+  paint-order: stroke;
+  stroke: var(--scope-ground);
+  stroke-width: 4;
+  stroke-linejoin: round;
+}
+#scope .scopeNote.rule { fill: #ff9a94; }
+#scope .scopeLine {
+  stroke: var(--channel);
+  stroke-width: 2;
+  stroke-linejoin: round;
+  fill: none;
+}
+#scope.scopeDual .scopeLine.channel0 { stroke-dasharray: 6 4; }
+#scope .scopeMark {
+  fill: var(--scope-ground);
+  stroke: var(--channel);
+  stroke-width: 2;
+}
+#scope .scopeCursor path { stroke: var(--scope-ink); }
+#scope .scopeCursor circle { stroke: var(--scope-ground); fill: var(--channel); }
+#scopeHelp { color: var(--scope-muted); font: 400 12px/1.55 var(--mono); margin-bottom: 0; }
+@media (min-width: 900px) {
+  #scope .scopeBar:first-of-type {
+    position: absolute;
+    top: clamp(10px, 2vw, 26px);
+    right: 86px;
+    margin: 0;
+  }
+  #scope h2 { margin-right: 480px; }
+}
+@media (max-width: 620px) {
+  #scope button { padding: 5px 8px; font-size: 13px; }
+  #scope #scopeSave { margin-left: 0; }
+  #scope #scopeTime { width: 100%; }
+  #scope .scopeRead span { gap: 5px; }
+  #scope .scopeRead [class]::before { width: 11px; }
+  #scope .scopeRead b, #scope .scopeRead { font-size: 13px; }
+  #scopeTick { height: clamp(225px, 45dvh, 520px); }
+}
+#scope .scopeFlag rect { fill: var(--scope-ink); }
+#scope .scopeFlag text { fill: var(--scope-ground); font-weight: 650; }
+#scope .scopeRange { stroke: #c2bcac; stroke-dasharray: 2 4; }

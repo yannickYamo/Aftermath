@@ -1,0 +1,176 @@
+{
+  "hz": 50,
+  "trials": [
+    {
+      "events": [
+        {
+          "kind": "push",
+          "forceN": 8
+        },
+        {
+          "kind": "sticky",
+          "adhesionN": 4
+        },
+        {
+          "kind": "slip",
+          "friction": 0.05
+        },
+        {
+          "kind": "delay",
+          "lagTicks": 8
+        }
+      ],
+      "reference": {
+        "rows": "9f4f9bcb68de8f6d011b6cd92275bb6d7c648c4b2119b0bd2b6dcb644ba5b2a7",
+        "completed": false,
+        "fallTick": 129,
+        "forwardCm": 76.6,
+        "offCenterCm": 58.9
+      },
+      "comparisons": [
+        {
+          "remove": "push",
+          "unchangedMatched": true,
+          "firstSplitTick": 101,
+          "replay": {
+            "rows": "2172d09ccab5cac434d360e8df288770e25348789ca580991491c4a2bf1a2fd5",
+            "completed": false,
+            "fallTick": 145,
+            "forwardCm": 62.8,
+            "offCenterCm": 24
+          }
+        },
+        {
+          "remove": "sticky",
+          "unchangedMatched": true,
+          "firstSplitTick": 101,
+          "replay": {
+            "rows": "ceed2c1ed1ff5547a8c0edb91083567eb37bf9f6709c9d4e4aa06d3bc50cee32",
+            "completed": false,
+            "fallTick": 127,
+            "forwardCm": -27.5,
+            "offCenterCm": 17
+          }
+        },
+        {
+          "remove": "slip",
+          "unchangedMatched": true,
+          "firstSplitTick": 101,
+          "replay": {
+            "rows": "ebd9ceadb6c44dc82f7cbf2d44078f6d67a5dd5f11a8ae129aaba2d10d4af3b1",
+            "completed": false,
+            "fallTick": 123,
+            "forwardCm": 76.6,
+            "offCenterCm": 36.3
+          }
+        },
+        {
+          "remove": "delay",
+          "unchangedMatched": true,
+          "firstSplitTick": 102,
+          "replay": {
+            "rows": "4c4f14a9e85e862428abb02e6e163e0c579a86fc3336adebaa3ab7ce9a99e3b2",
+            "completed": false,
+            "fallTick": 118,
+            "forwardCm": 47.2,
+            "offCenterCm": 113.6
+          }
+        }
+      ]
+    },
+    {
+      "events": [
+        {
+          "kind": "push",
+          "forceN": 8
+        },
+        {
+          "kind": "sticky",
+          "adhesionN": 4
+        },
+        {
+          "kind": "slip",
+          "friction": 0.05
+        },
+        {
+          "kind": "delay",
+          "lagTicks": 8
+        },
+        {
+          "kind": "platform",
+          "yMm": 40,
+          "zMm": 15
+        }
+      ],
+      "reference": {
+        "rows": "d3e541c6fefb7a412df32bd6a6b525e79fec8939e82db8be56c6f69e93dfcecd",
+        "completed": false,
+        "fallTick": 129,
+        "forwardCm": -40.5,
+        "offCenterCm": 5.6
+      },
+      "comparisons": [
+        {
+          "remove": "push",
+          "unchangedMatched": true,
+          "firstSplitTick": 101,
+          "replay": {
+            "rows": "551d2d4bbf8678c65a222dd50201a60ca26298667abbd86c2011208d80f11e19",
+            "completed": false,
+            "fallTick": 148,
+            "forwardCm": 13.4,
+            "offCenterCm": 23.7
+          }
+        },
+        {
+          "remove": "sticky",
+          "unchangedMatched": true,
+          "firstSplitTick": 101,
+          "replay": {
+            "rows": "570a399e632eb28961dafd547c1613c94d0486d70ac1639d407f96b38577c2a2",
+            "completed": false,
+            "fallTick": 127,
+            "forwardCm": -50.9,
+            "offCenterCm": 2.6
+          }
+        },
+        {
+          "remove": "slip",
+          "unchangedMatched": true,
+          "firstSplitTick": 101,
+          "replay": {
+            "rows": "46b41e072e4f9704cfa38c50943d30f1b8059b1b11dae3ff8cc7717900b0c651",
+            "completed": false,
+            "fallTick": 129,
+            "forwardCm": 98.5,
+            "offCenterCm": 80.2
+          }
+        },
+        {
+          "remove": "delay",
+          "unchangedMatched": true,
+          "firstSplitTick": 102,
+          "replay": {
+            "rows": "5f6dbd21dd0a9243b3f3b6ee2a0cc1cde574a785153f6164b6f787573d19af1f",
+            "completed": false,
+            "fallTick": 117,
+            "forwardCm": -5.3,
+            "offCenterCm": 101.3
+          }
+        },
+        {
+          "remove": "platform",
+          "unchangedMatched": true,
+          "firstSplitTick": 101,
+          "replay": {
+            "rows": "9f4f9bcb68de8f6d011b6cd92275bb6d7c648c4b2119b0bd2b6dcb644ba5b2a7",
+            "completed": false,
+            "fallTick": 129,
+            "forwardCm": 76.6,
+            "offCenterCm": 58.9
+          }
+        }
+      ]
+    }
+  ]
+}

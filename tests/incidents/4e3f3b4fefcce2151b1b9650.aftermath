@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "runtime": {
+    "robot": "1e79c29c97d8b38aee9eefde77a545860ba7658e",
+    "physics": "ca22a3c3338c13bcfdbf8d9d19ebe698ac9bcab51af7cbab3d9cf57636998ea1",
+    "policy": "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a",
+    "hz": 50
+  },
+  "recipe": {
+    "kind": "compound",
+    "input": {
+      "events": [
+        {
+          "kind": "slip",
+          "friction": 0.05
+        },
+        {
+          "kind": "platform",
+          "yMm": 40,
+          "zMm": 15
+        }
+      ],
+      "remove": "platform"
+    },
+    "branch": true
+  },
+  "evidence": {
+    "original": {
+      "hash": "242f49239e4315635dd28ad1a9a16aea7075ec70c01b78d67dc585539f7e035a",
+      "fall": 203,
+      "forwardM": 0.598601404606168,
+      "lateralM": 0.6867003307875477,
+      "completed": false
+    },
+    "repeat": "242f49239e4315635dd28ad1a9a16aea7075ec70c01b78d67dc585539f7e035a",
+    "without": {
+      "hash": "f1674f13f98c9a1a01e4a9caf7f9f3b8f9fcedd53dc7ee9330e55aa25fd39510",
+      "fall": 215,
+      "forwardM": 0.1597817505219573,
+      "lateralM": -0.2068364860979178,
+      "completed": false
+    },
+    "first": 101
+  }
+}

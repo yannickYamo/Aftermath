@@ -1,0 +1,328 @@
+{
+  "version": "3.7.0",
+  "node": "v22.22.0",
+  "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
+  "probeHashes": {
+    "inventory.mjs": "27e96647d9ae363a2fce535334f3f358fe2b9882ff245714afa83c8e39c4e072",
+    "probes/targets.mjs": "d8630a22c0690f3dabb5178bafa9f1d0a2636908f039def0247b30218bec00ba",
+    "probes/helpers.mjs": "f0abeab2231508672955362cd1b481932728244ed41105f494780f8a51d101d4"
+  },
+  "sha256": "d4aae21f3f6d5f03d5dd9876021155c07b65f238eb4020c4da0658f2c11e98e4",
+  "scope": "DOM emulation of recorded slick floor with the first response. Inventory reads and comparisons plus accessibleName. No browser visibility checks.",
+  "states": [
+    {
+      "outcome": "Steady walk",
+      "tick": 0,
+      "test": 0,
+      "divergence": 0,
+      "gap": 0
+    },
+    {
+      "outcome": "Microduck fell",
+      "tick": 215,
+      "test": 1,
+      "divergence": 0,
+      "gap": 0
+    },
+    {
+      "outcome": "Fell on the slick floor",
+      "tick": 535,
+      "test": 0,
+      "divergence": 2,
+      "gap": 1
+    },
+    {
+      "outcome": "Fell on the slick floor",
+      "tick": 101,
+      "test": 0,
+      "divergence": 2,
+      "gap": 1
+    },
+    {
+      "outcome": "Fell on the slick floor",
+      "tick": 535,
+      "test": 0,
+      "divergence": 2,
+      "gap": 1
+    },
+    {
+      "outcome": "Steady walk",
+      "tick": 0,
+      "test": 0,
+      "divergence": 0,
+      "gap": 0
+    }
+  ],
+  "unnamed": [],
+  "defects": {
+    "fail": 3,
+    "warn": 4,
+    "miss": 4
+  },
+  "controls": {
+    "fail": 0,
+    "warn": 0,
+    "silent": 4
+  },
+  "combinedMisses": [],
+  "nearestRankMs": {
+    "n": 75,
+    "p50": 129.84456200000022,
+    "p95": 162.57295900000008
+  },
+  "samplesMs": [
+    133.70981400000005,
+    128.97984500000007,
+    123.19675899999993,
+    119.37652000000003,
+    123.3651789999999,
+    132.8758130000001,
+    126.38643600000023,
+    121.538591,
+    126.5848820000001,
+    150.95013199999994,
+    119.33490799999981,
+    113.17689100000007,
+    117.28393200000028,
+    142.66156900000033,
+    120.08358799999996,
+    120.94507599999997,
+    119.45931799999971,
+    113.35994900000014,
+    127.58520800000042,
+    132.89159100000006,
+    131.3768110000001,
+    151.9145199999998,
+    124.8371390000002,
+    124.44826399999965,
+    135.30257100000017,
+    128.59274000000005,
+    134.8841970000003,
+    132.80904699999974,
+    130.7481229999994,
+    124.78342500000053,
+    126.13114700000006,
+    126.79068199999983,
+    149.39183499999945,
+    121.25550099999964,
+    130.58140700000058,
+    137.28487600000062,
+    144.482618,
+    125.83110899999974,
+    124.35224500000004,
+    131.65875799999958,
+    127.57332899999983,
+    125.26017700000011,
+    123.65511400000014,
+    175.38492300000053,
+    211.53114300000016,
+    142.6663639999997,
+    126.38102900000013,
+    130.54990199999975,
+    128.86151600000085,
+    162.57295900000008,
+    129.79709000000003,
+    130.3060720000003,
+    129.2163759999985,
+    128.75469499999963,
+    134.24075599999924,
+    130.2195840000004,
+    134.3246199999994,
+    140.5316729999995,
+    131.5230849999989,
+    123.57035600000017,
+    135.31671599999936,
+    129.34217399999943,
+    129.84456200000022,
+    124.87777300000016,
+    151.57275200000004,
+    134.65055799999936,
+    140.0924619999987,
+    125.89415499999996,
+    136.33742699999857,
+    138.59472099999948,
+    135.72657900000013,
+    138.28432900000007,
+    129.50345899999957,
+    130.8840650000002,
+    501.9350319999994
+  ],
+  "results": [
+    {
+      "name": "reversed response labels",
+      "defect": true,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": [
+        "walk labels reversed"
+      ]
+    },
+    {
+      "name": "gyro rate presented as angle",
+      "defect": true,
+      "flag": "warn",
+      "fail": [],
+      "warn": [
+        "figures whose unit changed or moved to its own line: check each still reads with its unit"
+      ],
+      "missingFigures": [],
+      "contractErrors": [
+        "incorrect gyro rate"
+      ]
+    },
+    {
+      "name": "motor target opens request tick",
+      "defect": true,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": [
+        "wrong motor step"
+      ]
+    },
+    {
+      "name": "removed first divergence button",
+      "defect": true,
+      "flag": "fail",
+      "fail": [
+        "figures missing since the earlier inventory"
+      ],
+      "warn": [
+        "labels missing since the earlier inventory: reworded on purpose is your call (list it as decided); a status word or a unit dropped is the owner's",
+        "controls whose names changed or went missing since the earlier inventory"
+      ],
+      "missingFigures": [
+        "2.32 mm",
+        "2.02 s"
+      ],
+      "contractErrors": [
+        "wrong split marker"
+      ]
+    },
+    {
+      "name": "wrong tilt measurement",
+      "defect": true,
+      "flag": "fail",
+      "fail": [
+        "figures missing since the earlier inventory"
+      ],
+      "warn": [
+        "controls whose names changed or went missing since the earlier inventory"
+      ],
+      "missingFigures": [
+        "153.9°"
+      ],
+      "contractErrors": []
+    },
+    {
+      "name": "wrong time unit",
+      "defect": true,
+      "flag": "warn",
+      "fail": [],
+      "warn": [
+        "figures whose unit changed or moved to its own line: check each still reads with its unit",
+        "controls whose names changed or went missing since the earlier inventory"
+      ],
+      "missingFigures": [],
+      "contractErrors": []
+    },
+    {
+      "name": "lost outcome",
+      "defect": true,
+      "flag": "warn",
+      "fail": [],
+      "warn": [
+        "labels missing since the earlier inventory: reworded on purpose is your call (list it as decided); a status word or a unit dropped is the owner's"
+      ],
+      "missingFigures": [],
+      "contractErrors": []
+    },
+    {
+      "name": "unnamed reset button",
+      "defect": true,
+      "flag": "fail",
+      "fail": [
+        "unnamed control"
+      ],
+      "warn": [
+        "controls whose names changed or went missing since the earlier inventory"
+      ],
+      "missingFigures": [],
+      "contractErrors": []
+    },
+    {
+      "name": "wrong split marker tick",
+      "defect": true,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": [
+        "wrong split marker"
+      ]
+    },
+    {
+      "name": "lost live region",
+      "defect": true,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": [
+        "missing live region"
+      ]
+    },
+    {
+      "name": "disabled replay",
+      "defect": true,
+      "flag": "warn",
+      "fail": [],
+      "warn": [
+        "controls usable before and disabled now: disabled on purpose (loading, nothing left to take) is your call; an action the journey needs is not"
+      ],
+      "missingFigures": [],
+      "contractErrors": [
+        "disabled gap"
+      ]
+    },
+    {
+      "name": "unchanged",
+      "defect": false,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": []
+    },
+    {
+      "name": "wrapper",
+      "defect": false,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": []
+    },
+    {
+      "name": "extra whitespace",
+      "defect": false,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": []
+    },
+    {
+      "name": "reordered evidence",
+      "defect": false,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": []
+    }
+  ]
+}

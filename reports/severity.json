@@ -1,0 +1,716 @@
+{
+  "policy": "base",
+  "node": "v22.22.0",
+  "hashes": {
+    "experiments/severity.js": "3fc7a039be498f479b4a156b20f2050af0a6469daa76381cbc644a1a4e65ccfc",
+    "experiments/evaluate.js": "d1bd46b706618fcc4cc526f09af80139edc0cba299bc6da89d310ab92c2154d8",
+    "frontend/runtime.js": "7d6cfe0d282a1a16afdb121b0f9d51a7f198ee5638dad3c58a5ed1276f95b959",
+    "frontend/contract.js": "553dc5d775578e00e53451644914df1d325108ebde8decbfe3950a30d0a9b6e9",
+    "frontend/replay.js": "6870981fcbd8415331faba5a934971c750a3d1f8d2c0668af11744889d820413",
+    "experiments/local.js": "75450cfe9996a9629a9ab59c177ee7bcbd9b3d97f00e57e9d9d57ad0a65d22bb",
+    "frontend/velstand.js": "a6de2da1733b3de036a434b031189f55c0104cf5a27ab18fb6d10a927c5cd6b1",
+    "backend/runtime.lock.json": "7cafa91988d4342558bb08ae9fce4d5af45ba679b9ac0e915a654a03f5ffea48",
+    "backend/assets.lock.json": "0448fa178c58679c19669c195713615f7e2f60b3aa79b71cee12597907815623"
+  },
+  "onsets": [
+    65,
+    84,
+    103,
+    122,
+    139
+  ],
+  "target": {
+    "commandMetersPerSecond": 0.2,
+    "minimumForwardMeters": 0.45,
+    "maximumAbsoluteYExclusiveMeters": 0.2,
+    "fallTiltRadians": 1.2,
+    "fallDwellTicks": 5
+  },
+  "limits": "Exploratory sweep at five fixed onsets outside training, validation and locked disturbances. No tuning. Onsets are control ticks of 20 ms. Slip contactAt is the first observed altered foot contact. Counts describe only these runs.",
+  "groups": [
+    {
+      "scenario": "push",
+      "field": "forceN",
+      "value": 2,
+      "n": 5,
+      "success": 5,
+      "falls": 0,
+      "minX": 0.594787143560635,
+      "maxX": 0.6364559380858013,
+      "trials": [
+        {
+          "at": 65,
+          "measuredAt": 65,
+          "contactAt": null,
+          "x": 0.594787143560635,
+          "y": -0.12331224569689528,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "at": 84,
+          "measuredAt": 84,
+          "contactAt": null,
+          "x": 0.6272354106946776,
+          "y": -0.04656130020820937,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "at": 103,
+          "measuredAt": 103,
+          "contactAt": null,
+          "x": 0.6143824488676672,
+          "y": -0.029778454867954746,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "at": 122,
+          "measuredAt": 122,
+          "contactAt": null,
+          "x": 0.6077068825095556,
+          "y": -0.05423396784136375,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "at": 139,
+          "measuredAt": 139,
+          "contactAt": null,
+          "x": 0.6364559380858013,
+          "y": -0.002705740627486762,
+          "fallAt": null,
+          "success": true
+        }
+      ]
+    },
+    {
+      "scenario": "push",
+      "field": "forceN",
+      "value": 4,
+      "n": 5,
+      "success": 0,
+      "falls": 1,
+      "minX": 0.004450254057725575,
+      "maxX": 0.40172293084570093,
+      "trials": [
+        {
+          "at": 65,
+          "measuredAt": 65,
+          "contactAt": null,
+          "x": 0.004450254057725575,
+          "y": -0.20083767344814177,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 84,
+          "measuredAt": 84,
+          "contactAt": null,
+          "x": 0.35779930847513797,
+          "y": 0.29838599192463544,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 103,
+          "measuredAt": 103,
+          "contactAt": null,
+          "x": 0.2727393354473417,
+          "y": -0.07292942232352273,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 122,
+          "measuredAt": 122,
+          "contactAt": null,
+          "x": 0.40172293084570093,
+          "y": 0.31015983779987,
+          "fallAt": 159,
+          "success": false
+        },
+        {
+          "at": 139,
+          "measuredAt": 139,
+          "contactAt": null,
+          "x": 0.32651897275462616,
+          "y": -0.11706825154328455,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "scenario": "push",
+      "field": "forceN",
+      "value": 6,
+      "n": 5,
+      "success": 0,
+      "falls": 0,
+      "minX": -0.1542676675374748,
+      "maxX": 0.10704980853358588,
+      "trials": [
+        {
+          "at": 65,
+          "measuredAt": 65,
+          "contactAt": null,
+          "x": -0.1542676675374748,
+          "y": -0.13579086048464778,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 84,
+          "measuredAt": 84,
+          "contactAt": null,
+          "x": -0.0444587862712558,
+          "y": -0.09139949251965791,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 103,
+          "measuredAt": 103,
+          "contactAt": null,
+          "x": 0.0032915699839266605,
+          "y": -0.05636788210386107,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 122,
+          "measuredAt": 122,
+          "contactAt": null,
+          "x": 0.0506494835536947,
+          "y": 0.023460383422046968,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 139,
+          "measuredAt": 139,
+          "contactAt": null,
+          "x": 0.10704980853358588,
+          "y": 0.161219826550999,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "scenario": "push",
+      "field": "forceN",
+      "value": 8,
+      "n": 5,
+      "success": 0,
+      "falls": 1,
+      "minX": -0.14326717251289245,
+      "maxX": 0.2660658098314421,
+      "trials": [
+        {
+          "at": 65,
+          "measuredAt": 65,
+          "contactAt": null,
+          "x": 0.09544557305020014,
+          "y": 0.42841613936352047,
+          "fallAt": 101,
+          "success": false
+        },
+        {
+          "at": 84,
+          "measuredAt": 84,
+          "contactAt": null,
+          "x": -0.14184857059557007,
+          "y": 0.2624290867320761,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 103,
+          "measuredAt": 103,
+          "contactAt": null,
+          "x": -0.14326717251289245,
+          "y": 0.2901064404350533,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 122,
+          "measuredAt": 122,
+          "contactAt": null,
+          "x": -0.010793137490270985,
+          "y": 0.26174990473475346,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 139,
+          "measuredAt": 139,
+          "contactAt": null,
+          "x": 0.2660658098314421,
+          "y": 0.07218842220086984,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "scenario": "slip",
+      "field": "friction",
+      "value": 0.8,
+      "n": 5,
+      "success": 5,
+      "falls": 0,
+      "minX": 0.6403590124319848,
+      "maxX": 0.650814162723513,
+      "trials": [
+        {
+          "at": 65,
+          "measuredAt": 65,
+          "contactAt": 65,
+          "x": 0.6403590124319848,
+          "y": 0.0177370880950647,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "at": 84,
+          "measuredAt": 84,
+          "contactAt": 84,
+          "x": 0.647723857641021,
+          "y": 0.03483306343543355,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "at": 103,
+          "measuredAt": 103,
+          "contactAt": 103,
+          "x": 0.650814162723513,
+          "y": 0.04581031763710699,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "at": 122,
+          "measuredAt": 122,
+          "contactAt": 122,
+          "x": 0.6481700430481887,
+          "y": 0.00587500747547876,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "at": 139,
+          "measuredAt": 139,
+          "contactAt": 139,
+          "x": 0.643103794157155,
+          "y": 0.048436796576949215,
+          "fallAt": null,
+          "success": true
+        }
+      ]
+    },
+    {
+      "scenario": "slip",
+      "field": "friction",
+      "value": 0.4,
+      "n": 5,
+      "success": 5,
+      "falls": 0,
+      "minX": 0.6476315096581545,
+      "maxX": 0.6594356476385556,
+      "trials": [
+        {
+          "at": 65,
+          "measuredAt": 65,
+          "contactAt": 65,
+          "x": 0.6594356476385556,
+          "y": 0.09330868136589285,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "at": 84,
+          "measuredAt": 84,
+          "contactAt": 84,
+          "x": 0.6476315096581545,
+          "y": 0.1084484226078383,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "at": 103,
+          "measuredAt": 103,
+          "contactAt": 103,
+          "x": 0.6512211697046971,
+          "y": 0.10094738202222057,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "at": 122,
+          "measuredAt": 122,
+          "contactAt": 122,
+          "x": 0.6517660345245452,
+          "y": 0.06627535841069063,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "at": 139,
+          "measuredAt": 139,
+          "contactAt": 139,
+          "x": 0.6530896143959701,
+          "y": 0.08820655089315864,
+          "fallAt": null,
+          "success": true
+        }
+      ]
+    },
+    {
+      "scenario": "slip",
+      "field": "friction",
+      "value": 0.2,
+      "n": 5,
+      "success": 1,
+      "falls": 0,
+      "minX": 0.19268379482972592,
+      "maxX": 0.5403976726413987,
+      "trials": [
+        {
+          "at": 65,
+          "measuredAt": 65,
+          "contactAt": 65,
+          "x": 0.19268379482972592,
+          "y": -0.1889601029639235,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 84,
+          "measuredAt": 84,
+          "contactAt": 84,
+          "x": 0.27438366389033436,
+          "y": -0.25062256869890276,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 103,
+          "measuredAt": 103,
+          "contactAt": 103,
+          "x": 0.5403976726413987,
+          "y": 0.08381183665392515,
+          "fallAt": null,
+          "success": true
+        },
+        {
+          "at": 122,
+          "measuredAt": 122,
+          "contactAt": 122,
+          "x": 0.33775607943418495,
+          "y": -0.14999709187375088,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 139,
+          "measuredAt": 139,
+          "contactAt": 139,
+          "x": 0.3780262702832875,
+          "y": -0.19983826932792814,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "scenario": "slip",
+      "field": "friction",
+      "value": 0.05,
+      "n": 5,
+      "success": 0,
+      "falls": 3,
+      "minX": -0.5495719899672089,
+      "maxX": 0.04878165506564368,
+      "trials": [
+        {
+          "at": 65,
+          "measuredAt": 65,
+          "contactAt": 65,
+          "x": -0.22158114055878522,
+          "y": 0.5848743910359191,
+          "fallAt": 257,
+          "success": false
+        },
+        {
+          "at": 84,
+          "measuredAt": 84,
+          "contactAt": 84,
+          "x": -0.5495719899672089,
+          "y": -0.45717347166881533,
+          "fallAt": 141,
+          "success": false
+        },
+        {
+          "at": 103,
+          "measuredAt": 103,
+          "contactAt": 103,
+          "x": -0.05057666449796134,
+          "y": 0.22452332788236393,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 122,
+          "measuredAt": 122,
+          "contactAt": 122,
+          "x": -0.06136883163059424,
+          "y": -0.11460725875871726,
+          "fallAt": 169,
+          "success": false
+        },
+        {
+          "at": 139,
+          "measuredAt": 139,
+          "contactAt": 139,
+          "x": 0.04878165506564368,
+          "y": -0.4002474590194056,
+          "fallAt": null,
+          "success": false
+        }
+      ]
+    },
+    {
+      "scenario": "delay",
+      "field": "lagTicks",
+      "value": 2,
+      "n": 5,
+      "success": 1,
+      "falls": 0,
+      "minX": 0.40881139938569644,
+      "maxX": 0.5250535810660382,
+      "trials": [
+        {
+          "at": 65,
+          "measuredAt": 65,
+          "contactAt": null,
+          "x": 0.5019957201179794,
+          "y": 0.3284957055882346,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 84,
+          "measuredAt": 84,
+          "contactAt": null,
+          "x": 0.40881139938569644,
+          "y": 0.33195858928443844,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 103,
+          "measuredAt": 103,
+          "contactAt": null,
+          "x": 0.48018021473429656,
+          "y": 0.2731027172667789,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 122,
+          "measuredAt": 122,
+          "contactAt": null,
+          "x": 0.5250535810660382,
+          "y": 0.23191114119928444,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 139,
+          "measuredAt": 139,
+          "contactAt": null,
+          "x": 0.5104391784251021,
+          "y": 0.19476814678778884,
+          "fallAt": null,
+          "success": true
+        }
+      ]
+    },
+    {
+      "scenario": "delay",
+      "field": "lagTicks",
+      "value": 4,
+      "n": 5,
+      "success": 0,
+      "falls": 4,
+      "minX": -0.06402696894689867,
+      "maxX": 0.45734057451909144,
+      "trials": [
+        {
+          "at": 65,
+          "measuredAt": 65,
+          "contactAt": null,
+          "x": 0.2124437200027587,
+          "y": 0.008523045532423388,
+          "fallAt": 137,
+          "success": false
+        },
+        {
+          "at": 84,
+          "measuredAt": 84,
+          "contactAt": null,
+          "x": 0.45734057451909144,
+          "y": -0.08682524408397284,
+          "fallAt": 156,
+          "success": false
+        },
+        {
+          "at": 103,
+          "measuredAt": 103,
+          "contactAt": null,
+          "x": -0.06402696894689867,
+          "y": -0.052467181031060156,
+          "fallAt": 183,
+          "success": false
+        },
+        {
+          "at": 122,
+          "measuredAt": 122,
+          "contactAt": null,
+          "x": 0.11854990501116254,
+          "y": 0.03495560608475199,
+          "fallAt": null,
+          "success": false
+        },
+        {
+          "at": 139,
+          "measuredAt": 139,
+          "contactAt": null,
+          "x": 0.24222153904558133,
+          "y": 0.0959020829510688,
+          "fallAt": 198,
+          "success": false
+        }
+      ]
+    },
+    {
+      "scenario": "delay",
+      "field": "lagTicks",
+      "value": 6,
+      "n": 5,
+      "success": 0,
+      "falls": 5,
+      "minX": -0.29662922278930465,
+      "maxX": 0.6159091408287486,
+      "trials": [
+        {
+          "at": 65,
+          "measuredAt": 65,
+          "contactAt": null,
+          "x": -0.29662922278930465,
+          "y": 0.17143436978122384,
+          "fallAt": 100,
+          "success": false
+        },
+        {
+          "at": 84,
+          "measuredAt": 84,
+          "contactAt": null,
+          "x": -0.2741304486616078,
+          "y": -0.12843801709071598,
+          "fallAt": 119,
+          "success": false
+        },
+        {
+          "at": 103,
+          "measuredAt": 103,
+          "contactAt": null,
+          "x": -0.0891812694394942,
+          "y": 0.11887049687766157,
+          "fallAt": 138,
+          "success": false
+        },
+        {
+          "at": 122,
+          "measuredAt": 122,
+          "contactAt": null,
+          "x": 0.14066943689000885,
+          "y": -0.3415620959115849,
+          "fallAt": 158,
+          "success": false
+        },
+        {
+          "at": 139,
+          "measuredAt": 139,
+          "contactAt": null,
+          "x": 0.6159091408287486,
+          "y": -0.3535766102346147,
+          "fallAt": 171,
+          "success": false
+        }
+      ]
+    },
+    {
+      "scenario": "delay",
+      "field": "lagTicks",
+      "value": 8,
+      "n": 5,
+      "success": 0,
+      "falls": 5,
+      "minX": 0.11493663137620003,
+      "maxX": 0.7901343948773644,
+      "trials": [
+        {
+          "at": 65,
+          "measuredAt": 65,
+          "contactAt": null,
+          "x": 0.7901343948773644,
+          "y": -0.1076936978419024,
+          "fallAt": 138,
+          "success": false
+        },
+        {
+          "at": 84,
+          "measuredAt": 84,
+          "contactAt": null,
+          "x": 0.11493663137620003,
+          "y": -0.48952739298350145,
+          "fallAt": 125,
+          "success": false
+        },
+        {
+          "at": 103,
+          "measuredAt": 103,
+          "contactAt": null,
+          "x": 0.2185080474253878,
+          "y": -0.20165584156533117,
+          "fallAt": 145,
+          "success": false
+        },
+        {
+          "at": 122,
+          "measuredAt": 122,
+          "contactAt": null,
+          "x": 0.22409178025385737,
+          "y": 0.1210104240933943,
+          "fallAt": 152,
+          "success": false
+        },
+        {
+          "at": 139,
+          "measuredAt": 139,
+          "contactAt": null,
+          "x": 0.6025279305383224,
+          "y": -0.13847873416350778,
+          "fallAt": 170,
+          "success": false
+        }
+      ]
+    }
+  ]
+}

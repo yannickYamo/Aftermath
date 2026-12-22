@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "scenario": "delay",
+  "settings": { "forceN": 5, "friction": 0.3, "lagTicks": 3 },
+  "speedMps": 0.2,
+  "discovery": [
+    { "at": 158, "fork": 249 },
+    { "at": 168, "fork": 254 },
+    { "at": 174, "fork": 285 },
+    { "at": 176, "fork": 254 },
+    { "at": 180, "fork": 274 }
+  ],
+  "prospective": [181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200],
+  "lastEligibleTick": 298,
+  "bootstrapSeed": 451206,
+  "draws": 10000
+}

@@ -1,0 +1,142 @@
+#incidentLab h2 {
+  margin: 0 0 16px;
+  text-wrap: balance;
+}
+#incidentLab .ib-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+  align-items: start;
+  gap: clamp(16px, 3vw, 32px);
+}
+#incidentLab .ib-grid > * {
+  min-width: 0;
+}
+#incidentTicket {
+  padding: clamp(12px, 1.6vw, 22px);
+  background: var(--instrument);
+}
+#incidentLab h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  text-wrap: balance;
+}
+#incidentTicket #incidentVerdict {
+  margin-top: 8px;
+  font-size: 22px;
+}
+#incidentLab p {
+  margin: 8px 0 12px;
+}
+#incidentTicket > p:last-child {
+  margin-bottom: 0;
+}
+#incidentTicket svg {
+  width: 100%;
+  height: 112px;
+  display: block;
+  margin-bottom: 12px;
+}
+#incidentTicket .ib-dashed {
+  color: var(--teal);
+  stroke-dasharray: 5 4;
+}
+#incidentTicket .ib-solid {
+  color: var(--gold);
+}
+#incidentTicket .ib-result {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  padding-block: 5px;
+  font-size: 14px;
+}
+#incidentTicket b::before {
+  content: '';
+  display: inline-block;
+  width: 18px;
+  border-top: 2px solid;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+#incidentTicket b.ib-dashed::before {
+  border-top-style: dashed;
+}
+#incidentTicket .ib-note,
+#incidentLab details p,
+#incidentDrop span {
+  font-size: 14px;
+  color: var(--muted);
+}
+#incidentLab #incidentStamp {
+  font: 500 12px/1.5 var(--mono);
+}
+#incidentDrop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  margin-block: 8px;
+  padding: 6px;
+  border: 1px dashed var(--line);
+}
+#incidentDrop.ib-over {
+  border-color: var(--gold);
+  background: var(--wash);
+}
+#incidentLab button {
+  color: var(--teal);
+  padding: 8px;
+  min-height: 44px;
+  text-align: left;
+}
+#incidentLab button:hover:enabled {
+  background: var(--wash);
+}
+#incidentShelf > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 12px;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+#incidentLab #incidentCheck {
+  color: var(--field);
+  background: var(--gold);
+  padding-inline: 12px;
+}
+#incidentLab #incidentCheck:enabled:hover {
+  background: #ffe08a;
+}
+#incidentLab #incidentKeep {
+  border: 1px solid var(--line);
+}
+#incidentLab #incidentSave:focus-visible {
+  outline-color: var(--ink);
+}
+#incidentLab #incidentKeep:disabled {
+  color: var(--ink);
+  opacity: 1;
+}
+#incidentStatus {
+  color: var(--ink);
+}
+#incidentLab code {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 760px) {
+  #incidentTicket svg {
+    height: 78px;
+  }
+  #incidentLab p {
+    font-size: 14px;
+  }
+  #incidentLab h2 {
+    font-size: 25px;
+  }
+  #incidentTicket #incidentVerdict {
+    font-size: 18px;
+  }
+}

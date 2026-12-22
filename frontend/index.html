@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0e1315">
+<meta name="description" content="Test Microduck in a virtual robotics lab. Replay failures, train a controller and decide whether to ship it.">
+<link rel="icon" href="/*ICON*/">
+<title>Aftermath — Microduck balance lab</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<header>
+  <strong class="brand">/*AFTERMATH*/</strong>
+  <span class="wordmark">Robotics reliability lab</span>
+  <button id="walkContext" hidden>← Walk</button>
+  <button id="runToggle" aria-pressed="false" disabled>Run mode</button>
+  <button id="about" aria-label="Model notes" title="Model notes" aria-haspopup="dialog">
+    <span>Model notes</span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v.4M12 11v6"/></svg>
+  </button>
+  <button id="experiment" aria-label="New experiment" aria-haspopup="dialog" disabled>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+    <span>New experiment</span>
+  </button>
+  <button id="engineeringOpen" aria-label="Investigate walk" title="Engineering · Explore walk results, fleet tests, speed rules and design choices" aria-description="Explore walk results, fleet tests, speed rules and design choices" aria-haspopup="dialog" disabled>
+    <svg class="icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor"><path d="M2 8V2h6m8 0h6v6M2 16v6h6m8 0h6v-6M12 6v12M6 12h12"/><circle cx="12" cy="12" r="4"/></svg>
+    <span>Investigate<span class="contextNoun"> walk</span></span>
+  </button>
+  <button id="map" aria-label="Compare policies" aria-haspopup="dialog" disabled><span>Compare policies</span>
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12"/></svg>
+  </button>
+</header>
+<main>
+  <section id="labDesk" aria-label="Lab tools" hidden>
+    <button id="labBackWalk">← Back to walk</button>
+    <div><small id="labSource"></small><strong id="labIdentity"></strong></div>
+    <output id="labTime" aria-live="off" aria-label="Current simulation time"></output>
+    <div role="group" aria-label="Lab tools">
+      <button data-lab="adjust">Adjust</button>
+      <button data-lab="inspect">Inspect</button>
+      <button data-lab="export">Export</button>
+      <button id="labMotors" aria-haspopup="dialog">Motor graphs ↗</button>
+      <button id="labLoop" aria-haspopup="dialog">Control loop ↗</button>
+    </div>
+  </section>
+  <div id="stage" role="group" aria-label="Microduck simulation">
+    <div id="view"><div id="loading"><i></i>Preparing Microduck…</div></div>
+    <div id="overhead" hidden></div>
+    <section id="viewRail" aria-label="Camera and position">
+      <span id="cameraName"></span>
+      <span id="position" aria-live="off"></span>
+    </section>
+    <output id="cue" aria-live="off" hidden></output>
+    <section id="split" aria-label="Compared walks" hidden>
+      <span id="originalName">Original</span>
+      <button type="button" id="watch" aria-describedby="watchNote">Watch split</button>
+      <span id="alternativeName"></span>
+      <p hidden id="watchNote">Rewind both walks, slow down around the change, hold the first difference and stop at the largest tilt gap.</p>
+    </section>
+  </div>
+  <section id="intro">
+    <small>01 / MICRODUCK</small>
+    <h1>Test your robot.</h1>
+    <p>Try Slick floor in the virtual lab. Rewind Microduck’s walk and test a fix.</p>
+    <button id="factoryShortcut" type="button" disabled>Factory route ↗</button>
+    <div id="offsets" hidden></div>
+  </section>
+  <aside aria-labelledby="label">
+    <small id="label">MICRODUCK · CAD</small>
+    <div id="instruments" hidden>
+      <p id="labGuide"></p>
+      <p id="labDraft" role="status" hidden></p>
+      <button id="controlLoop" aria-haspopup="dialog" aria-label="Inspect the control loop" disabled>
+        <span class="stripTitle">Control loop ↗<span class="channelName">left knee</span></span>
+        <span title="Oldest reading sent to the walking policy">Max sensor age<output aria-live="off"></output></span>
+        <span>Target<output aria-live="off"></output></span>
+        <span>Joint angle<output aria-live="off"></output></span>
+      </button>
+      <figure id="gait" hidden></figure>
+      <div id="exports">
+        <label for="duration">Restart with</label>
+        <select id="duration" aria-label="Walk duration" title="Restart with a different duration" disabled>
+          <option value="600" selected>12 s</option>
+          <option value="300">6 s</option>
+        </select>
+        <button id="saveGraph" disabled>Save graph <span>SVG · Current signal, time window and cursor</span></button>
+        <button id="save" disabled>Export trace <span id="traceDescription"></span>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="evidence" aria-live="polite"></div>
+  </aside>
+  <section id="console" aria-label="Experiment controls">
+    <div id="labActions">
+    <div id="workState" role="status" aria-atomic="true"><i aria-hidden="true"></i><span>Preparing Microduck…</span></div>
+    <nav aria-label="Conditions">
+      <button data-case="push">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h15m-5-5 5 5-5 5M5 7h2m-2 10h2M21 4v16"/></svg>
+        Side push
+      </button>
+      <button data-case="slip">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2 16q3-3 6 0t6 0 7 0M2 20q3-3 6 0t6 0 7 0M4 11l13-8 3 5-8 4H5Z"/>
+        </svg>
+        Slick floor
+      </button>
+      <button data-case="delay">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M7 4a9 9 0 1 1-2 14M4 7l-.5 1M3 12v1M12 7v5l4 2"/>
+        </svg>
+        Sensor lag
+      </button>
+      <button data-case="sticky">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21h20M7 21v-7m5 7V9m5 12v-7M3 12l14-9 4 5-10 6H4Z"/></svg>
+        Sticky floor
+      </button>
+      <button data-case="platform">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 17h20v4H2zM4 8h16M8 4 4 8l4 4m8-8 4 4-4 4M12 2v12"/></svg>
+        Moving platform
+      </button>
+      <button id="reset" aria-label="Reset experiment" title="Reset experiment">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M4 9a8.5 8.5 0 1 1 .8 8"/></svg>
+      </button>
+    </nav>
+    <button id="tools" type="button" aria-expanded="false" aria-controls="labDesk instruments evidence" disabled>
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 7h5m4 0h9M3 17h9m4 0h5M8 4h4v6H8zM12 14h4v6h-4z"/></svg>
+      Lab tools
+    </button>
+    </div>
+    <section class="track" aria-label="Synchronized telemetry">
+      <div class="ruler">
+        <button id="play" aria-label="Pause" disabled>Ⅱ</button>
+        <output id="clock" aria-live="off" aria-label="Simulation time">0.00 s</output>
+        <button id="loop" aria-label="Loop full walk" aria-pressed="true" title="Loop full walk from reset" disabled>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11V9a4 4 0 0 1 4-4h13l-3-3m3 3-3 3M21 13v2a4 4 0 0 1-4 4H4l3-3m-3 3 3 3"/></svg>
+        </button>
+        <select id="signal" aria-label="Graph signal" disabled>
+          <option value="tilt">Trunk tilt (°)</option>
+          <option value="side">Off center (cm)</option>
+          <option value="travel">Forward (cm)</option>
+          <option value="speed" hidden disabled>Request (cm/s)</option>
+        </select>
+        <button id="zoom" hidden>Zoom in</button>
+        <button id="expand" title="Expand graph" aria-label="Expand graph" aria-haspopup="dialog" disabled>
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m6 0h5v-5M4 4l6 6m4 4 6 6"/></svg>
+          <span>Expand</span>
+        </button>
+        <div id="legend" class="values">
+          <span id="mainValue"><span></span><output id="lean" aria-live="off"></output></span>
+          <span id="otherValue" hidden><span></span><output id="second" aria-live="off"></output></span>
+        </div>
+      </div>
+      <div id="rail" class="chart">
+        <svg aria-hidden="true"></svg>
+        <input id="scrub" class="scrubber" type="range" min="0" max="600" value="0" aria-label="Simulation timeline" disabled>
+      </div>
+      <div id="plotNotes"><button id="explore" aria-haspopup="dialog" disabled>Explore ↗</button><button id="traceLoop" aria-haspopup="dialog" hidden disabled>Control loop ↗</button><button id="editTiming" aria-haspopup="dialog" hidden disabled>Edit event</button><span id="eventHint">Drag a label to move it</span><span id="slow" hidden>¼× playback</span><span id="limit" hidden></span></div>
+    </section>
+    <footer>
+      <span id="mode">Starting…</span>
+      <button id="changeView" disabled>Top view</button>
+      <span id="no3d" hidden>Top view · 3D unavailable</span>
+    </footer>
+  </section>
+</main>
+<dialog aria-label="Lab details">
+  <form method="dialog"><button aria-label="Close">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
+  </button></form>
+  <article></article>
+</dialog>
+<template id="notes">
+<h2>Microduck</h2>
+<p>MuJoCo 3.5.1 simulates Pollen Robotics’ backlash model. A frozen VelStand network reads 61 inputs and sets 14 motor targets at 50 Hz. Commands arrive four physics steps later. Hardware behavior remains unverified.</p>
+<details class="modelTopic" name="modelTopic"><summary>Did the motor target or the robot move first?</summary><p>Choose Sensor lag and compare the walks. Read First response from top to bottom. The gyro measures how fast the body turns. The controller requests an angle, the motor receives that target 20 ms later, and the joint moves over time. Choose Compare signal traces to follow both walks. Repeat with Side push. Which changed first?</p></details>
+<details class="modelTopic" name="modelTopic"><summary>What makes Run mode different?</summary><p>Choose the step while Microduck walks or select New lap at 2.00 s for a repeatable start. Push applies the selected force for 100 ms. Manual sensor lag lasts four seconds. Slick floor changes sliding friction to 0.05. Sticky floor applies an attractive force at each sole in contact. The adhesion force is an idealized model. Moving platform translates the supporting plane sideways (Y) and vertically (Z), out and back in 0.60 seconds.</p>
+<p>Each lap resets after 12 seconds of clean walking or four seconds after the last event starts. Choose Compare walks to rerun that lap unchanged, then remove the selected disturbance or sequence. The two walks must match through the starting state of the intervention. A fall means five consecutive samples tilted at least 1.2 radians. This short comparison does not score a controller for release.</p></details>
+<details class="modelTopic" name="modelTopic"><summary>Which direction? Which sensor?</summary><p>In live New experiment or Run mode, tap the overhead dial where a push should come from. The duck faces its initial heading. Use the slider for exact angles. A push from the rear (180°) acts forward. Sensor lag can affect just the gyro, gravity estimate, joint positions or joint velocities.</p>
+<p>Random programs keep the strength you set. Two pushes come from different directions six seconds apart. Three delays affect different groups for 0.6 s each, three seconds apart. Replay removes the full sequence. Select each event time to see what happened first.</p></details>
+<details class="modelTopic" name="modelTopic"><summary>Reading the test floor</summary><p>Squares are 10 cm across. The arrows point forward along X. The dashed mint boundary marks the position goal, 45 cm forward and within 20 cm of the centerline. Only the finish position counts toward this goal. The camera shows the trunk’s X and Y coordinates in centimeters. When comparing two walks, it shows the 3D distance between their trunk origins.</p></details>
+<details class="modelTopic" name="modelTopic"><summary>Try a different strength</summary><p>Choose a disturbance and open Lab tools to change its strength or duration. Playground settings start at 2.00 s by default. In live simulation, Change the timing moves the disturbance from 1.00 to 4.00 s in 20 ms steps. Changing strength keeps this time. Selecting a disturbance again restores the default. The separate balance pilot uses a later push. A push lasts 100 ms. In a 12 s trial a second push follows six seconds later. The replay removes both together. In live Single walk, choose up to five disturbances. All start at 2 s by default. Click the event label on a live graph to edit its settings. Drag the label to shift the whole schedule, or use the keyboard to open it and adjust Start time. Releasing a drag runs the revised walk from reset. Remove one in replay while keeping the others fixed. A slick floor reduces friction while a sticky floor pulls feet toward the surface. Both effects can act at the same contact. Explore under the graph explains the colors, controller and scoring. Lower friction makes the floor more slippery. Sensor lag delays the robot’s measurements. Each comparison removes the selected disturbance completely.</p>
+<p>The goal is to finish at least 45 cm forward and less than 20 cm off center without falling. The five other timings use the current controller.</p></details>
+<details class="modelTopic" name="modelTopic"><summary>Regaining balance</summary><p>Choose Side push, then Explore a walk that regained balance. The pilot tests a 5 N push at 20 timings. A sustained lean with a return to steady forward motion differs from falling and getting up. Open Motion &amp; timing to see the rule and session measurements.</p></details>
+<details class="modelTopic" name="modelTopic"><summary>Top view</summary><p>Follow the center of the trunk from above. Forward is right and each square is 10 cm. The shaded region marks the position goal. A fall still counts even if the robot reaches that region. Top view is available when 3D graphics cannot load.</p></details>
+<details class="modelTopic" name="modelTopic"><summary>Inspecting a lost walk</summary><p>Current and Update ran separately from reset with the same disturbance. They can move differently before it starts. Select a finish row to switch controllers at the same instant. A lost walk opens at the fall threshold or the finish. The sideways exit marks the last departure from the 20 cm band.</p>
+<p>Request shows the forward speed sent to the walking policy. Zero means the controller asked for no forward motion. The robot can still move. The last request at 5.98 s applies through the final interval.</p></details>
+<details class="modelTopic" name="modelTopic"><summary>Watch the split</summary><p>The teal dashed path follows the original. Yellow follows the alternative. Watch split rewinds both walks to half a second before the change. Playback slows to quarter speed, holds the first differing pose for 0.6 seconds and stops at the largest tilt gap. Press Play to continue at normal speed. With looping on, the automatic comparison continues after the highlight. Reduced motion starts paused.</p></details>
+<details class="modelTopic" name="modelTopic"><summary>Measuring the split</summary><p>First divergence marks the first difference in position or velocity. The rulers compare the two simulated walks in 3D at the trunk and both ankle origins. Their shared scale expands to fit each sample. An ankle gap measures separation between walks, not sliding along the floor. Motion print connects the body origins in a fixed oblique projection. Each diagram centers the trunk horizontally and keeps the same ground height.</p></details>
+<details class="modelTopic" name="modelTopic"><summary>Reading the timeline</summary><p>The ankle traces follow the height of each ankle body origin above the floor. They do not show sole contact. Expand a graph to inspect the curve, focus on a smaller time interval and locate its peak.</p>
+<p>Drag the graph or use the arrow keys to inspect the walk. Switch between tilt from vertical, distance off center and forward travel from the start. Zoom in to inspect a one-second window around the disturbance. Press play to watch that window at quarter speed. The time axis always shows simulation seconds. Following an event outside that window restores the full timeline. In a policy review, dashed teal shows Base and solid gold shows New. In a playground comparison, teal shows the original and gold shows the walk without the disturbance. During comparison the floor trails follow the most recent second of each trunk path after divergence. The orange marker shows when the disturbance starts. Each step is 20 ms. The largest gap compares both tilts at the same time. A fall begins at the first of five consecutive samples at or above 1.2 radians (69°). Getting back up does not erase the fall.</p>
+<p>Every trial starts with a 0.20 m/s request. The playground checks an unchanged rerun and then removes one disturbance. Camera framing and colors are illustrative. The robot’s poses come from the simulator.</p>
+<p>Playground walks run for 12 seconds by default and loop from reset. Use the duration menu to repeat the original six-second experiment. Study scores and controller tests always use six seconds.</p>
+<p>The glove marks a force applied to the trunk. The blue sheen represents lower friction across the floor. The clock shows current time in white and sensor time in gold, one turn per second. Hand contact and flowing water are visual cues only.</p>
+<p>Recorded mode plays saved simulations. Live mode computes new trials in a local worker.</p></details>
+<details class="modelTopic" name="modelTopic"><summary>Where the idea came from</summary><p>The Gemini Multimodal AI Agent in Awesome LLM Apps lets people ask questions about video. Aftermath takes that question into a simulator where you can change one condition and test an explanation. Microduck, Microduck RL and MuJoCo provide the robot, walking policy and physics.</p></details>
+</template>
+<noscript>Enable JavaScript to run the simulation.</noscript>
+<script>/*JS*/</script>
+</body>
+</html>

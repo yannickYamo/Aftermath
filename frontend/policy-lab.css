@@ -1,0 +1,509 @@
+#policyBench {
+  min-width: 0;
+  container-type: inline-size;
+}
+#policyBench h2 {
+  margin: 0;
+}
+.policyControls,
+.policyLegend {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px;
+}
+.policyLegend {
+  justify-content: start;
+  gap: 6px 16px;
+  margin-top: 6px;
+  color: var(--teal);
+  font: 560 13px var(--sans);
+}
+.policyLegend span + span {
+  color: var(--gold);
+}
+.policyLegend span::before {
+  display: inline-block;
+  content: '';
+  width: 22px;
+  border-top: 2px dashed currentColor;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+.policyLegend span + span::before {
+  border-top-style: solid;
+}
+#policyBench .policyScope,
+#policyBench .policyGoal {
+  font-size: 13px;
+  color: var(--muted);
+}
+#policyBench .policyMargin {
+  color: var(--ink);
+  font-size: 16px;
+}
+#policyBench .policyTiming:empty {
+  display: none;
+}
+#policyBench details {
+  border-top: 1px solid var(--line);
+}
+#policyBench p {
+  font-size: 15px;
+  margin-block: 8px 14px;
+}
+#policyBench .policyPick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+#policyBench .policyPick :is(button, select),
+#policyReport {
+  background: var(--wash);
+  color: var(--teal);
+  border-radius: 2px;
+  min-height: 44px;
+  padding: 10px 12px;
+  font: 580 14px/1.35 var(--sans);
+}
+#policyBench button:hover {
+  background: var(--line);
+}
+#policyBench .policyPick button[aria-pressed='true'] {
+  box-shadow: inset 0 -3px var(--teal);
+  color: var(--ink);
+}
+#policyBench #policyRun {
+  background: var(--gold);
+  color: var(--field);
+}
+#policyBench #policyIdentity,
+#policyBench #policyStatus {
+  font: 500 13px/1.65 var(--mono);
+  overflow-wrap: anywhere;
+}
+#policyBench #policyStatus {
+  color: var(--gold);
+}
+#policyBench #policyStatus:empty {
+  display: none;
+}
+#policyEvidence:not(:empty) {
+  margin: 12px 0;
+  border-top: 1px solid var(--line);
+  padding-top: 14px;
+}
+#policyBench h3 {
+  font: 730 clamp(20px, 3vw, 28px)/1.2 var(--display);
+  margin: 6px 0;
+}
+#policyBench h4 {
+  margin: 16px 0 0;
+}
+#policyBench .policyResults {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr);
+  gap: 15px;
+}
+#policyBench .policyResults p {
+  font-size: 14px;
+}
+#policyBench .policyRow {
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 6px;
+  border-radius: 0;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  gap: 2px;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  align-items: center;
+  text-align: right;
+  font: 540 14px/1.3 var(--sans);
+}
+#policyBench .policyRow span:nth-child(2) {
+  color: var(--teal);
+}
+#policyBench .policyRow span:nth-child(3) {
+  color: var(--gold);
+}
+#policyBench div.policyRow {
+  color: var(--muted);
+  font-size: 13px;
+}
+#policyBench .policyRow > :first-child {
+  text-align: left;
+}
+#policyBench .policyRow[aria-pressed='true'] {
+  background: var(--wash);
+  color: var(--ink);
+  box-shadow: inset 0 -1px var(--gold);
+}
+#policyChart {
+  margin: 0;
+  padding: 14px;
+  background: var(--instrument);
+  align-self: start;
+}
+#policyChart :is(label, .policyAxis, .policyReadings div) {
+  color: var(--muted);
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px;
+  font: 500 12px/1.5 var(--mono);
+}
+#policyChart svg {
+  display: block;
+  width: 100%;
+  max-height: 280px;
+  margin: 6px 0;
+}
+#policyChart input {
+  width: 100%;
+  margin: 0;
+  min-height: 44px;
+  cursor: ew-resize;
+}
+#policyChart .policyReadings div {
+  color: var(--teal);
+  padding: 5px 0;
+}
+#policyChart .policyReadings div + div {
+  color: var(--gold);
+  border-top: 1px solid var(--line);
+}
+#policyBench #policyChart p {
+  margin-bottom: 0;
+}
+#policyBench summary {
+  min-height: 44px;
+  padding: 12px 0;
+}
+#policyBench pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: 500 13px/1.7 var(--mono);
+  color: var(--gold);
+}
+@container (max-width: 720px) {
+  .policyControls .policyPick {
+    width: 100%;
+  }
+  #policyBench .policyRow {
+    padding-inline: 2px;
+    font-size: 13px;
+  }
+  #policyBench .policyResults {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+  #policyBench .policyPick :is(button, select) {
+    flex-grow: 1;
+  }
+}
+#evidence #testWalkRule {
+  display: block;
+  text-align: left;
+  padding: 8px 0;
+  min-height: 44px;
+  color: var(--teal);
+  font-weight: 600;
+}
+#evidence #testWalkRule:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#policyBench #policySources {
+  margin-bottom: 16px;
+  gap: 1px;
+}
+#policyBench #policySources button {
+  color: var(--muted);
+  background: transparent;
+}
+#policyBench #policySources button[aria-pressed='true'] {
+  color: var(--ink);
+  background: var(--wash);
+}
+#policySetup ul {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 12px 0;
+  padding: 0;
+  gap: 4px 16px;
+  color: var(--teal);
+  font: 500 13px/1.55 var(--mono);
+}
+#policySetup p {
+  border-block: 1px solid var(--line);
+  padding: 10px 0;
+  font-variant-numeric: tabular-nums;
+}
+#policySetup strong {
+  color: var(--ink);
+}
+#policyBench [hidden] {
+  display: none;
+}
+#policyBench .walkScores {
+  border-collapse: collapse;
+  width: 100%;
+  font: 540 14px/1.35 var(--sans);
+}
+#policyBench .walkScores :is(th, td) {
+  text-align: right;
+  padding: 9px 2px;
+  border-bottom: 1px solid var(--line);
+}
+#policyBench .walkScores th:first-child {
+  color: var(--muted);
+  text-align: left;
+}
+#policyBench .walkScores tr > :nth-child(2) {
+  color: var(--teal);
+}
+#policyBench .walkScores tr > :nth-child(3) {
+  color: var(--gold);
+}
+#policyEvidence details p {
+  overflow-wrap: anywhere;
+}
+#policyBench #policyVerdict {
+  scroll-margin-top: 60px;
+}
+
+#policyBench .ruleMissions {
+  border-block: 1px solid var(--line);
+  padding-block: 10px;
+  margin-bottom: 16px;
+}
+#policyBench .ruleMissions:has(#ruleMissions),
+#policyBench .rolloutLink {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+}
+#policyBench .ruleMissions span {
+  flex: 1 1 28ch;
+  color: var(--muted);
+  font: 500 14px/1.4 var(--sans);
+}
+#policyBench .ruleMissions h4 {
+  margin: 5px 0;
+  font: 690 20px/1.15 var(--display);
+  scroll-margin-block-start: 110px;
+}
+#policyBench .ruleMissions button {
+  padding: 10px 12px;
+  border-radius: 2px;
+  min-height: 44px;
+  background: var(--wash);
+  color: var(--teal);
+  text-align: left;
+  font: 650 14px/1.35 var(--sans);
+}
+#policyBench .ruleMissions details {
+  border-top: none;
+  margin-bottom: 6px;
+}
+#policyBench .ruleMissions summary {
+  color: var(--teal);
+}
+#policyBench .ruleMissions button:enabled:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#policyBench #ruleRollout {
+  background: transparent;
+  color: var(--muted);
+  padding-inline: 0;
+}
+#ruleEditor .policyPick label {
+  display: grid;
+  gap: 4px;
+  font: 500 13px var(--mono);
+  color: var(--muted);
+}
+#ruleEditor input,
+.ruleInspect select {
+  color: var(--ink);
+  background: var(--instrument);
+  border: 1px solid var(--line);
+  min-height: 44px;
+  padding: 6px;
+  font: 500 14px var(--mono);
+}
+#ruleEditor input {
+  width: 9ch;
+}
+#ruleEditor .policyPick {
+  align-items: end;
+}
+#policyBench .rolloutLink {
+  display: flex;
+  align-items: center;
+  gap: 8px 14px;
+  flex-wrap: wrap;
+  margin-block: 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+#policyBench #testRuleFleet,
+#policyBench #ruleExpand {
+  background: var(--gold);
+  color: var(--field);
+  border-radius: 2px;
+  padding: 10px 14px;
+  min-height: 44px;
+  font: 640 15px var(--sans);
+}
+#policyBench #testRuleFleet:hover,
+#policyBench #ruleExpand:hover {
+  background: #ffdc77;
+}
+#ruleReview {
+  margin-block: 14px;
+}
+.ruleInspect {
+  display: grid;
+  color: var(--muted);
+  gap: 6px;
+  margin-top: 15px;
+  font-size: 14px;
+}
+.ruleInspect select {
+  max-width: 100%;
+  width: 100%;
+  min-width: 0;
+  font: 500 14px var(--sans);
+}
+#policyBench #ruleNext {
+  color: var(--teal);
+  min-height: 44px;
+  padding: 6px 10px;
+  background: var(--wash);
+}
+.ruleBalance {
+  display: flex;
+  gap: 10px 24px;
+  flex-wrap: wrap;
+  font: 600 16px var(--mono);
+}
+.ruleBalance b:first-child {
+  color: var(--teal);
+}
+.ruleBalance b:not(:first-child) {
+  color: var(--gold);
+}
+#ruleReview .policyRow {
+  grid-template-columns: minmax(0, 1fr) 64px 55px;
+}
+#ruleReview .ruleMarks {
+  display: flex;
+  height: 14px;
+  align-items: center;
+  gap: 2px;
+  margin-top: 3px;
+}
+.ruleMarks i {
+  flex: 1 1 0;
+  max-width: 9px;
+  height: 2px;
+  background: var(--muted);
+}
+.ruleMarks i[data-change='gain'] {
+  align-self: start;
+  height: 8px;
+  background: var(--teal);
+}
+.ruleMarks i[data-change='loss'] {
+  align-self: end;
+  height: 8px;
+  background: var(--gold);
+}
+#ruleReview .ruleKey {
+  font-size: 13px;
+  color: var(--muted);
+}
+.ruleKey b:first-child {
+  color: var(--teal);
+}
+.ruleKey b:last-child {
+  color: var(--gold);
+}
+#rulePreview {
+  max-width: 590px;
+  margin-block: 14px 6px;
+  font: 500 13px/1.5 var(--mono);
+}
+#rulePreview div {
+  display: grid;
+  grid-template-columns: 16ch minmax(36px, 1fr) 10ch;
+  align-items: center;
+  gap: 10px;
+  margin-top: 5px;
+}
+#rulePreview i {
+  display: block;
+  background: var(--wash);
+  height: 5px;
+}
+#rulePreview i i {
+  background: var(--gold);
+}
+#rulePreview b {
+  color: var(--gold);
+  text-align: right;
+}
+.ruleCoach .policyPick {
+  margin-block: 8px;
+}
+.ruleCoach .policyPick span {
+  margin-right: 8px;
+  font-size: 15px;
+}
+#policyBench .policyPick #ruleGain {
+  color: var(--field);
+  background: var(--teal);
+}
+#ruleScore .ruleDiagnosis {
+  margin-bottom: 12px;
+  font-weight: 580;
+}
+#ruleScore .ruleDiagnosis strong {
+  color: var(--gold);
+}
+@container (max-width:380px) {
+  #rulePreview {
+    font-size: 11px;
+  }
+  #rulePreview div {
+    gap: 4px;
+  }
+}
+#policyBench #slickLesson {
+  border-block: 1px solid var(--line);
+  padding-block: 10px;
+  gap: 8px 14px;
+  font-size: 14px;
+}
+#policyBench #slickLesson span {
+  flex: 1 1 240px;
+}
+#policyBench #slickLesson button {
+  color: var(--field);
+  background: var(--gold);
+}
+#policyBench:has(#slickLesson:not([hidden])) #policyRun {
+  background: var(--wash);
+  color: var(--teal);
+}
+#policyBench [hidden] {
+  display: none;
+}

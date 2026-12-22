@@ -1,0 +1,116 @@
+#experiment, #about { display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+#experiment { background: var(--gold); color: var(--ink); }
+#experiment:hover { background: #ffda65; }
+#about .icon { display: none; }
+#labActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px 18px;
+  margin-block: 10px 14px;
+}
+#labActions nav { padding: 0; }
+#controlLoop {
+  display: grid;
+  grid-template-columns: auto repeat(3, minmax(68px, 1fr));
+  column-gap: clamp(8px, 1.35vw, 22px);
+  align-items: center;
+  text-align: left;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid #aec5bd;
+  background: #ffffff75;
+}
+#controlLoop:hover { background: var(--paper); border-color: var(--teal); }
+#controlLoop > span { color: var(--muted); font-size: 12px; font-weight: 520; }
+#controlLoop .stripTitle { color: var(--teal); font-size: 15px; font-weight: 720; }
+#controlLoop .channelName { display: block; font: 480 11px/1.5 var(--mono); }
+#controlLoop output { display: block; font: 600 14px/1.4 var(--mono); color: var(--ink); }
+dialog:has(#workbench) { width: min(96%, 870px); }
+#workbench { min-width: 0; }
+#workbench h2 { margin-right: 44px; }
+#workbench h3 { font-size: clamp(18px, 2.1vw, 23px); letter-spacing: -.02em; }
+#workbench p { max-width: 76ch; font-size: 15px; }
+#workbench .fine { font-size: 13px; }
+#workbench .variables, #sweepPlan, .sweepActions, .sweep-inputs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+#workbench .variables {
+  clear: both;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+#workbench .variables button { background: var(--wash); border-radius: 7px; }
+#workbench [data-variable][aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.sweep-inputs { gap: 8px 24px; align-items: start; padding-top: 12px; }
+.sweep-inputs label { font-size: 14px; font-weight: 650; }
+.sweep-inputs label:first-child { flex: 1 1 260px; min-width: 0; }
+.sweep-inputs output { margin-left: 8px; color: var(--teal); font-family: var(--mono); }
+.sweep-inputs select, .sweep-inputs input { display: block; min-height: 44px; width: 100%; margin: 4px 0; }
+.sweep-inputs select { background: var(--wash); border-radius: 6px; border: none; padding: 0 10px; }
+#sweepPlan {
+  border-radius: 8px;
+  color: var(--amber);
+  background: var(--instrument);
+  font: 570 13px/1.5 var(--mono);
+  padding: 12px;
+  margin: 16px 0;
+  gap: 10px 18px;
+}
+#sweepPlan span:first-child { margin-right: auto; color: var(--mint); }
+.sweepActions { margin: 18px 0 0; }
+.sweepActions button { color: var(--teal); }
+#sweepRun, #sweepEdit { background: var(--gold); color: var(--ink); }
+#sweepStatus:not(:empty) { margin: 20px 0; font: 550 14px/1.5 var(--mono); color: var(--teal); }
+@media (max-width: 1140px) {
+  #labActions nav button { padding-inline: 10px; }
+  #controlLoop { column-gap: 8px; }
+  #labActions { gap: 6px; }
+}
+@media (max-width: 1000px) {
+  .wordmark { display: none; }
+  #labActions nav button { flex-direction: column; font-size: 13px; padding: 6px; gap: 2px; }
+  #labActions nav { gap: 6px; }
+  #labActions nav .icon { width: 18px; height: 18px; }
+}
+@media (max-width: 850px) {
+  #labActions { flex-direction: column; margin-block: 6px; }
+  #controlLoop { width: 100%; grid-template-columns: 1.55fr repeat(3,1fr); padding: 4px 6px; }
+  #controlLoop .stripTitle { font-size: 13px; }
+  #controlLoop .channelName { font: 470 11px var(--sans); }
+  #controlLoop output { font-size: 12px; }
+  #controlLoop > span { font-size: 11px; }
+  #labActions nav { width: 100%; }
+  #labActions nav button { flex-direction: row; font-size: 13px; }
+  main { min-height: 840px; }
+  main:has(#intro[data-welcome]) { min-height: 780px; }
+}
+@media (max-width: 530px) {
+  #about { width: 44px; }
+  #about .icon { display: block; }
+  #about span, #map .icon { display: none; }
+  #labActions nav button { flex-direction: column; font-size: 12px; padding: 5px 1px; }
+  #workbench .variables { gap: 3px; }
+  #workbench .variables button { padding-inline: 5px; flex: 1; font-size: 13px; }
+  #sweepPlan { gap: 5px 12px; font-size: 12px; }
+  #sweepPlan span:first-child { width: 100%; }
+  .sweep-inputs label:first-child { flex-basis: 100%; }
+}
+@media (max-width: 390px) {
+  #experiment .icon { display: none; }
+  #controlLoop { column-gap: 3px; grid-template-columns: 1.65fr 1.2fr 1fr 1.12fr; }
+  #controlLoop .stripTitle { font-size: 12px; }
+  #controlLoop output { font-size: 11px; }
+}
+#editRule, #evidence #backSweep {
+  padding-left: 0;
+  color: var(--teal);
+  background: transparent;
+}
+#editRule { margin-top: 12px; }
+#workbench .orderFinding {
+  color: var(--ink);
+}

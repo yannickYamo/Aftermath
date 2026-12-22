@@ -1,0 +1,21 @@
+{
+  "categories": { "correctness": "error" },
+  "env": { "browser": true, "es2024": true },
+  "rules": {
+    "no-undef": "error",
+    "no-unused-vars": ["error", { "ignoreRestSiblings": true }],
+    "no-debugger": "error",
+    "no-eval": "error",
+    "no-implied-eval": "error",
+    "no-throw-literal": "error",
+    "no-var": "error",
+    "eqeqeq": ["error", "always", { "null": "ignore" }]
+  },
+  "overrides": [
+    {
+      "files": ["frontend/warehouse-{view,learning,coach,decision,fleet,fleet-plot,format,layout,pairs,player,progress,results,workspace}.js"],
+      "rules": { "max-lines-per-function": ["error", { "max": 60, "skipBlankLines": true, "skipComments": true }] }
+    },
+    { "files": ["build.js", "backend/**", "tests/**", "experiments/**"], "env": { "node": true } }
+  ]
+}

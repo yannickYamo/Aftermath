@@ -1,0 +1,320 @@
+/* Every instrument keeps the same top edge. The close control has its own
+   row so it never floats over a sample, a filter, or an action on scroll. */
+dialog,
+dialog:has(#scope),
+dialog:has(#feedback) {
+  --edge: clamp(12px, 2.4vw, 28px);
+  --bar: 45px;
+  --plot: var(--instrument);
+  --rail: #566368;
+  --warning: var(--alert);
+  --amber: var(--gold);
+  --mint: var(--teal);
+  --scope-ground: var(--plot);
+  --scope-ink: var(--ink);
+  --scope-muted: var(--muted);
+  --scope-stroke: var(--rail);
+  color-scheme: dark;
+  color: var(--ink);
+  background: var(--paper);
+  padding: 0 var(--edge) var(--edge);
+  max-width: calc(100vw - 16px);
+  max-height: min(94dvh, 100dvh - 16px);
+  scroll-padding-block: calc(var(--bar) + 8px) 12px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--rail) var(--plot);
+  border: 1px solid var(--rail);
+  border-radius: 3px;
+  box-shadow: 0 24px 90px #0009;
+}
+dialog:has(.controller-lab), dialog:has(.policy-study) { scroll-padding-top: calc(var(--bar) + 8px); }
+dialog::backdrop, dialog:has(#scope)::backdrop { background: #040809cd; }
+dialog:has(.policy-study) { --section: 'Policy studies'; }
+dialog:has(.controller-lab) { --section: 'Controller lab'; }
+dialog:has(.drift) { --section: 'Trial mix'; }
+dialog:has(#workbench) { --section: 'Experiment'; }
+dialog:has(#feedback) { --section: 'Control loop'; }
+dialog:has(#inspector) { --section: 'Signal comparison'; }
+dialog:has(#motionSheet) { --section: 'Motion print'; }
+dialog:has(#scope) { --section: 'Telemetry'; }
+dialog > form {
+  float: none;
+  display: flex;
+  align-items: center;
+  margin: 0 calc(-1 * var(--edge)) clamp(12px, 2vh, 22px);
+  padding-left: var(--edge);
+  height: var(--bar);
+  background: var(--plot);
+  border-bottom: 1px solid var(--line);
+  z-index: 4;
+}
+dialog > form::before {
+  content: 'Aftermath  /  ' var(--section, 'Model notes');
+  font: 550 11px/1.3 var(--mono);
+  white-space: pre-wrap;
+  text-transform: uppercase;
+  letter-spacing: .085em;
+  color: var(--muted);
+}
+dialog > form > button, dialog:has(#scope) > form > button {
+  margin-left: auto;
+  flex: none;
+  color: var(--ink);
+  background: transparent;
+  border: 0;
+  border-left: 1px solid var(--line);
+  border-radius: 0;
+  outline-offset: -4px;
+}
+dialog > form > button .icon { width: 20px; height: 20px; }
+dialog article { min-width: 0; overflow-wrap: anywhere; }
+dialog h2, dialog #scope h2 {
+  font: 790 clamp(26px, 3.2vw, 40px)/1.02 var(--display);
+  font-stretch: 78%;
+  text-transform: uppercase;
+  letter-spacing: -.02em;
+  margin-right: 0;
+}
+dialog small, dialog #scope small {
+  font: 500 11px/1.5 var(--mono);
+  letter-spacing: .09em;
+  color: var(--teal);
+}
+dialog #feedback > small { padding-right: 0; }
+dialog #workbench h2 { margin-right: 0; }
+dialog p { line-height: 1.48; }
+dialog p strong { color: var(--ink); }
+dialog summary { color: var(--teal); }
+dialog code { color: var(--ink); font: 13px var(--mono); }
+dialog :is(button, select), dialog .filters select, dialog .sweep-inputs select,
+dialog .lab-actions select, dialog .motorControls :is(button, select),
+dialog :is(#studies, #readCell, #projection, #shareValue, #sweepPlan),
+dialog #workbench .variables button, dialog #feedback :is(button, select),
+dialog #scope button, dialog #printFrames button, dialog .motorSheet td button {
+  border-radius: 2px;
+}
+dialog select, dialog .lab-actions select, dialog .motorControls :is(button, select), dialog #feedback :is(button, select),
+dialog #scope button, dialog .sweep-inputs select {
+  background: var(--wash);
+  color: var(--ink);
+  border: 1px solid #768489;
+  max-width: 100%;
+}
+dialog select option { color: var(--ink); background: var(--paper); }
+dialog input { accent-color: var(--teal); }
+dialog :is(button, summary, input, select, [tabindex]):focus-visible {
+  outline: 2px solid #a6d9ff;
+}
+dialog :is(button, summary, select):focus-visible { outline-offset: -3px; }
+dialog #studies, dialog #sweepViews, dialog #workbench .variables {
+  gap: 2px;
+  padding: 0;
+  background: transparent;
+  border-bottom: 1px solid var(--line);
+}
+dialog #studies button, dialog #sweepViews button, dialog #workbench .variables button {
+  color: var(--muted);
+  background: transparent;
+  border-radius: 0;
+}
+dialog #studies button[aria-pressed=true], dialog #sweepViews button[aria-pressed=true],
+dialog #workbench .variables button[aria-pressed=true] {
+  color: var(--ink);
+  background: var(--wash);
+  box-shadow: inset 0 -2px var(--gold);
+}
+dialog :is(#sweepRun, #sweepEdit, #exampleLoss, #replayCell, #shareValue, #labRun),
+dialog #feedback #feedbackFollow, dialog #feedback .feedbackChanges [aria-current] {
+  color: #141919;
+  background: var(--gold);
+  border-color: transparent;
+  font-weight: 720;
+}
+dialog :is(#sweepRun, #sweepEdit, #exampleLoss, #replayCell, #labRun):focus-visible,
+dialog #feedback :is(#feedbackFollow, [aria-current]):focus-visible,
+dialog :is(#savePrint, #saveSignals):focus-visible { outline-color: #101619; }
+dialog :is(#motorSave, #sweepCSV, #scopeSave, #feedbackReturn) { color: var(--teal); }
+dialog #workbench .orderFinding, dialog #feedbackOrigin, dialog #inspector .sequence {
+  color: var(--ink);
+}
+
+/* Plot surfaces. The amber series is solid, mint dashed. The drift SVG
+   carries print colors as attributes, so override those only in the UI. */
+dialog #printFrames, dialog .feedbackPanel, dialog .motorSheet, dialog .outcomes,
+dialog .swPlot, dialog .track, dialog #scopeTick, dialog #panels, dialog #sweepPlan {
+  background: var(--plot);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  border-radius: 2px;
+  box-shadow: none;
+}
+dialog #inspector, dialog .track.dual, dialog .feedbackPanel {
+  --base: var(--teal);
+  --trace: var(--teal);
+  --alt: var(--gold);
+}
+dialog .feedbackPanel { --trace: var(--gold); }
+dialog #inspector .signalRow { padding-inline: 6px; }
+dialog #panels > div + div { border-top: 1px solid var(--line); }
+dialog .chart .grid, dialog #scope .scopeGrid { stroke: var(--line); }
+dialog .chart .cursor circle { fill: var(--plot); }
+dialog .chart .boundary { stroke: #ff9189; }
+dialog .chart .onset { stroke: var(--warning); }
+dialog .chart .annotation { fill: var(--warning); }
+dialog .chart .spread { fill: var(--teal); }
+dialog #scope .scopeBar:first-of-type { position: static; margin-block: 10px; }
+dialog #scope h2 { font-size: clamp(23px, 2.6vw, 32px); }
+/* The scope maps pointer X from the bounding box into its client width.
+   An inset stroke keeps those two coordinate systems identical. */
+dialog #scopeTick {
+  height: clamp(210px, 100dvh - 406px, 880px);
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+dialog #scope :is(.channel0, .channel1) { --channel: var(--gold); }
+dialog #scope.scopeDual .channel0 { --channel: var(--teal); }
+dialog #scope .scopeCursor path { stroke: var(--ink); }
+dialog #scope .scopeOnset { stroke: var(--warning); }
+dialog #scope .scopeSplit { stroke: var(--teal); }
+dialog #printFrames button { color: var(--ink); }
+dialog #printFrames button svg circle { fill: var(--plot); }
+dialog #printFrames button + button { border-color: var(--line); }
+dialog #printFrames b:nth-of-type(2), dialog #feedbackApplied { color: var(--teal); }
+dialog #feedbackAngle { color: var(--gold); }
+dialog .feedbackPanel dl, dialog .feedbackPanel dd { border-color: var(--line); color: var(--muted); }
+dialog .feedbackPanel .chart .appliedDot, dialog .feedbackPanel .chart .appliedLine { stroke: var(--teal); }
+dialog .feedbackPanel .chart .appliedDot { fill: var(--plot); }
+dialog .feedbackBar label { min-width: 0; }
+dialog .lab-design { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+dialog .lab-design label { gap: 8px; }
+dialog .lab-design polyline { stroke: var(--gold); }
+dialog .lab-design strong, dialog .lab-values span:last-child { color: var(--gold); }
+dialog .lab-design circle { stroke: var(--plot); }
+dialog #mixPlot svg { fill: var(--muted); font-family: var(--sans); }
+dialog #mixPlot svg > rect { fill: var(--plot); }
+dialog #mixPlot svg > path { stroke: var(--line); }
+dialog #mixPlot [stroke-dasharray] { stroke: var(--muted); }
+dialog #mixPlot [stroke-width="6"] { stroke: var(--gold); }
+dialog #mixPlot g[stroke-width="3.5"] { stroke: var(--teal); }
+dialog #mixPlot g[stroke-width="3.5"][stroke-dasharray] { stroke: var(--ink); }
+dialog #mixPlot g[stroke-width="2"] { stroke: var(--plot); }
+dialog #mixPlot g + text, dialog #mixPlot g + text + g { fill: var(--teal); }
+dialog #mixPlot g[stroke-dasharray] + text, dialog #mixPlot g[stroke-dasharray] + text + g { fill: var(--ink); }
+
+/* Keep the experiment key on screen as the focused joint moves. Leave
+   the matrix's per-cell inline intensity and semantic shapes intact. */
+dialog .swPlot {
+  --sw-rule: var(--line);
+  --sw-muted: var(--muted);
+  --sw-mark: var(--gold);
+}
+dialog .swPlot .swReference { --sw-mark: var(--teal); }
+dialog .swAxis b { color: var(--warning); }
+dialog .swScale {
+  background: repeating-linear-gradient(90deg, var(--line) 0 1px, transparent 1px 10%);
+  border-color: var(--line);
+}
+dialog .swScale .swBand { border-color: var(--warning); }
+dialog #sweepPlan { color: var(--gold); }
+dialog .motorSheet thead { top: var(--bar); background: var(--plot); }
+dialog .motorSheet #motorStamp { height: 36px; padding-right: 0; color: var(--muted); }
+dialog .motorSheet button { scroll-margin-top: 78px; }
+dialog .motorSheet tr { border-color: var(--line); }
+dialog .motorSheet td button::before { background: var(--rail); }
+dialog .motorSheet td button[data-sign="1"] { color: var(--gold); }
+dialog .motorSheet td button[data-sign="-1"] { color: var(--teal); }
+dialog .motorSheet tbody tr:focus-within { background: var(--wash); }
+dialog .outcomes {
+  --faint: var(--muted);
+  --rule: var(--line);
+  --mint: var(--teal);
+  --amber: var(--gold);
+}
+dialog .rankings .worse, dialog .verdict strong, dialog .losses :is(summary, span),
+dialog .change-loss, dialog .change-loss button { color: var(--warning); }
+dialog .change-loss, dialog .change-loss button { background: #382923; }
+dialog .change-loss span { color: #f6ccb6; }
+dialog .matchScroll { scroll-padding-block: 44px 6px; overscroll-behavior: contain; }
+dialog .matchScroll tr:focus-within { background: var(--wash); }
+dialog .successTrack i { border-radius: 0; }
+dialog .rankings b, dialog .successTrack, dialog .policy-grid td { font-variant-numeric: tabular-nums; }
+dialog .policy-grid button[aria-pressed=true] { box-shadow: inset 0 0 0 2px var(--gold); }
+dialog .policy-grid button { color: white; }
+dialog .matrixTime output { color: var(--ink); }
+dialog #labReset { color: var(--muted); }
+dialog #labBack { display: block; margin-bottom: 8px; }
+dialog .lab-design input { min-height: 44px; }
+
+@media (hover: hover) {
+  dialog > form > button:hover, dialog:has(#scope) > form > button:hover,
+  dialog #scope button:enabled:hover, dialog #feedback button:enabled:hover,
+  dialog .motorSheet td button:enabled:hover, dialog #printFrames button:enabled:hover,
+  dialog .swPlot button:enabled:hover, dialog .outcomes button:enabled:hover,
+  dialog .motorControls button:enabled:hover { background: #2f3e43; }
+  dialog #feedback button[aria-current]:enabled:hover, dialog #feedback #feedbackFollow:enabled:hover,
+  dialog :is(#sweepRun, #sweepEdit, #exampleLoss, #replayCell, #labRun):enabled:hover {
+    color: #101619;
+    background: #ffdf82;
+  }
+  dialog #workbench .variables button:hover, dialog #studies button:hover,
+  dialog #sweepViews button:hover { color: var(--ink); background: var(--wash); }
+  dialog .change-loss button:hover, dialog .studyActions button:hover,
+  dialog #motorSave:hover, dialog #editRule:hover, dialog #sweepCSV:hover {
+    text-decoration: underline;
+    text-underline-offset: .2em;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog[open] { animation: field-open 155ms cubic-bezier(.2,.7,.3,1); }
+  dialog[open]::backdrop { animation: field-shade 130ms ease-out; }
+  dialog button { transition: background-color 100ms ease-out, color 100ms ease-out; }
+  @keyframes field-open {
+    from { opacity: .3; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes field-shade { from { opacity: 0; } to { opacity: 1; } }
+}
+@media (max-width: 720px) {
+  dialog, dialog:has(#feedback), dialog:has(#scope) {
+    width: calc(100vw - 16px);
+    max-height: calc(100dvh - 16px);
+  }
+  dialog .feedbackPanel dd { letter-spacing: -.025em; }
+  dialog select, dialog #feedback select, dialog .motorControls select,
+  dialog .controller-lab .ruler select { font-size: 16px; }
+  dialog #scopeTick { height: clamp(225px, 45dvh, 520px); }
+  dialog .lab-design { grid-template-columns: minmax(0, 1fr); }
+  dialog .motorSheet td button { min-height: 44px; }
+  dialog .lab-actions > select { width: 100%; }
+  dialog .policy-study :is(#studies, .studyActions, .studyActions button) { width: 100%; }
+  dialog #studies button { flex: 1 1 0; }
+  dialog #sweepViews button { font-size: 14px; }
+}
+@media (max-width: 480px) {
+  dialog #workbench .variables button { flex: 1 1 0; padding-inline: 2px; }
+  dialog .sweepActions button { flex: 1 1 100%; }
+  dialog .signalActions button { padding-inline: 6px; flex-grow: 1; }
+  dialog #feedback .feedbackBar label { flex: 1 1 42%; }
+  dialog .feedbackBar > div { width: 100%; gap: 2px; justify-content: space-between; }
+  dialog #feedback .feedbackActions button { flex: 1 1 auto; }
+  dialog #printFrames button { min-width: 0; grid-template-columns: 1.65fr repeat(4, minmax(0, 1fr)); }
+  dialog #printFrames button svg { min-width: 0; }
+  dialog #printFrames b { white-space: nowrap; font-size: clamp(10.5px, 3.1vw, 12px); }
+  dialog .controller-lab table { font-size: 12px; }
+}
+@media (max-width: 360px) {
+  dialog, dialog:has(#feedback), dialog:has(#scope) { --edge: 8px; }
+  dialog .motorSheet { padding-inline: 2px; }
+  dialog .motorSheet th:first-child { font-size: 11px; }
+  dialog #feedback .feedbackBar label { flex-basis: 100%; }
+}
+@media (forced-colors: active) {
+  dialog :is(button, select, summary) { border: 1px solid ButtonText; }
+  dialog [aria-pressed=true], dialog [aria-current] { outline: 2px solid Highlight; outline-offset: -3px; }
+  dialog :focus-visible { outline-color: Highlight; }
+  dialog .chart :is(.grid, .series, .cursor line, .cursor circle, .appliedLine, .appliedDot),
+  dialog #scope :is(.scopeGrid, .scopeLine, .scopeCursor path) { stroke: CanvasText; }
+  dialog .chart text, dialog #scope text { fill: CanvasText; }
+  dialog #mixPlot svg { forced-color-adjust: none; }
+  dialog #printFrames button svg circle { fill: #102f30; }
+}

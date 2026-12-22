@@ -1,0 +1,658 @@
+/* The walk runs between two fixed rails. Shared seams line up the header,
+   signal deck and footer with the same test surface at every width. */
+:root {
+  color-scheme: dark;
+  --field: #0e1315;
+  --paper: #171d20;
+  --wash: #252e31;
+  --instrument: #111719;
+  --line: #3b4547;
+  --ink: #f2f1e8;
+  --muted: #adb6b6;
+  --gold: #ffce45;
+  --teal: #78dbcb;
+  --bone: var(--ink);
+  --amber: var(--gold);
+  --mint: var(--teal);
+  --alert: #ffa37d;
+  --gutter: clamp(16px, 1.95vw, 36px);
+  --header: clamp(62px, 7.5dvh, 76px);
+  --measure: 1800px;
+  --lab-columns: max(22%,197px) minmax(0,1fr) max(25%,239px);
+  background: var(--field);
+  accent-color: var(--teal);
+  scrollbar-color: #627071 var(--field);
+}
+body { background: var(--field); }
+::selection { background: var(--gold); color: var(--field); }
+:focus-visible { outline-color: #a8eaff; }
+:where(header, main) :is(button,select,summary):focus-visible {
+  outline: 2px solid #a8eaff;
+  outline-offset: -2px;
+}
+:is(header,main) a { color: var(--teal); text-underline-offset: 3px; }
+header button, #console :is(button, select), #evidence button { border-radius: 2px; }
+:is(header,#labActions) .icon { stroke-width: 1.7; stroke-linecap: square; stroke-linejoin: miter; }
+
+/* Masthead. Primary color stays with the experiment in view. */
+header {
+  gap: 6px;
+  padding-inline: max(var(--gutter), (100% - var(--measure)) / 2 + var(--gutter));
+  background: var(--field);
+  border-bottom: 1px solid var(--line);
+}
+header strong { flex: none; }
+.wordmark {
+  font: 550 13px/1.1 var(--sans);
+  letter-spacing: .01em;
+  border-color: var(--line);
+}
+header button { padding: 0 15px; min-height: 44px; font-weight: 620; }
+header #about { color: var(--muted); }
+header #map, header #experiment {
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: var(--paper);
+  justify-content: center;
+}
+header #experiment .icon { color: var(--gold); }
+header #map .icon { color: var(--teal); }
+header :is(#map,#experiment,#about):enabled:hover {
+  color: var(--ink);
+  background: var(--wash);
+  border-color: var(--muted);
+}
+
+/* The rails share a top baseline. Both can scroll without moving the robot. */
+main {
+  max-width: var(--measure);
+  grid-template-columns: var(--lab-columns);
+  min-height: 626px;
+  border-inline: 1px solid var(--line);
+}
+#intro, aside {
+  margin: 0;
+  padding: clamp(20px, 4dvh, 56px) var(--gutter) 12px;
+  scrollbar-width: thin;
+  scrollbar-color: #5b6769 transparent;
+  scroll-padding-block: 12px;
+}
+#intro { border-right: 1px solid var(--line); container-type: inline-size; }
+aside { border-left: 1px solid var(--line); background: var(--instrument); }
+#intro > small, #label, #evidence .outcome {
+  font: 550 12px/1.35 var(--mono);
+  letter-spacing: .035em;
+  color: var(--muted);
+}
+#intro > small::before {
+  width: 14px;
+  height: 8px;
+  border-radius: 0;
+  background: repeating-linear-gradient(115deg, transparent 0 2px, var(--gold) 2px 5px);
+}
+#intro h1, #evidence h2 {
+  font-family: var(--display, var(--sans));
+  text-transform: uppercase;
+  font-stretch: 75%;
+  letter-spacing: -.025em;
+  font-weight: 780;
+  text-wrap: balance;
+  overflow-wrap: normal;
+  word-break: normal;
+  font-variation-settings: 'wdth' 75;
+}
+#intro h1 {
+  margin: clamp(16px, 3.5dvh, 44px) 0 18px;
+  font-size: clamp(26px, 18cqi, 76px);
+  line-height: 1.02;
+}
+#intro[data-welcome] h1 { font-size: clamp(34px, 21cqi, 88px); }
+#intro > p { font-size: clamp(15px, 1.17vw, 19px); line-height: 1.42; }
+#intro > #offsets {
+  max-width: none;
+  width: 100%;
+  margin: clamp(24px, 5dvh, 68px) 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+#offsets p { color: var(--ink); }
+#offsets small { color: var(--muted); }
+#offsets .offset { margin-bottom: 24px; }
+#offsets .offset i::after { border-color: var(--gold); }
+#label { color: var(--teal); }
+#evidence { font-size: clamp(14px, 1.06vw, 16px); }
+#evidence h2 {
+  margin: 14px 0 8px;
+  font-size: clamp(26px, 2.35vw, 42px);
+  line-height: 1;
+  letter-spacing: -.012em;
+}
+#evidence .outcome { font-size: 11px; margin-block: 14px 6px; }
+#evidence > p { margin: 8px 0 14px; }
+#evidence .matched { font: 560 13px/1.3 var(--sans); }
+#evidence .finding { line-height: 1.35; padding-inline: 0; }
+#evidence :is(#strength,#finish,.pilot), #evidence #finish button { border-radius: 2px; }
+#evidence #finish button:disabled { color: var(--ink); background: #324245; }
+#finish .miss { color: var(--alert); }
+#evidence #strength {
+  padding: 0;
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+#evidence #strength button {
+  font: 520 12px/1.3 var(--mono);
+  border-radius: 0;
+  background: var(--paper);
+}
+#evidence #strength button[aria-pressed=true] {
+  box-shadow: inset 0 -2px var(--teal);
+  background: #203635;
+}
+#evidence #releasePreview {
+  margin: clamp(18px, 3dvh, 36px) 0 12px;
+  width: 100%;
+  padding-block: 16px;
+  border-block-color: var(--line);
+}
+#releasePreview small { color: var(--muted); }
+#releasePreview strong { font-weight: 620; margin: 6px 0 10px; }
+#releasePreview i { background: var(--line); height: 6px; }
+#releasePreview span:last-child { font-size: 13px; line-height: 1.45; }
+#evidence .run-details { font-size: 14px; }
+#evidence .run-details table { font-size: 12px; }
+#evidence button, #evidence #print { border-radius: 2px; }
+#evidence #test, #evidence .moments button {
+  width: 100%;
+  padding-inline: 6px;
+  border-radius: 2px;
+  text-align: center;
+}
+#evidence #test { background: var(--gold); color: var(--field); font-weight: 700; }
+#evidence .moments { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 4px; }
+#evidence .moments button {
+  background: var(--wash);
+  color: var(--ink);
+  border-top: 2px solid var(--line);
+  font-size: 13px;
+  line-height: 1.25;
+}
+#evidence .moments span {
+  margin-top: 6px;
+  color: var(--muted);
+  font: 500 clamp(11px, .84vw, 13px)/1.3 var(--mono);
+  letter-spacing: -.035em;
+}
+#evidence .moments button[aria-current=time] {
+  background: #342e20;
+  color: var(--ink);
+  border-color: var(--gold);
+}
+#evidence .moments button[aria-current=time] span { color: var(--gold); }
+#evidence #test:hover { background: #ffdb76; box-shadow: none; }
+#evidence #releasePreview:hover { box-shadow: none; border-color: var(--teal); }
+#evidence #releasePreview:focus-visible { outline-offset: 3px; }
+#evidence :is(.finding,#signals):hover { color: var(--teal); box-shadow: none; text-decoration: underline; }
+#evidence .investigation p { color: var(--muted); }
+
+/* Experiment deck. The physical perturbations stay put during a replay. */
+#console {
+  width: 100%;
+  min-width: 0;
+  background: var(--instrument);
+  border-top: 1px solid var(--line);
+}
+#labActions {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) clamp(114px,16vw,280px);
+  margin: 0;
+  gap: 0;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+#labActions nav {
+  display: grid;
+  grid-template-columns: repeat(5,minmax(0,1fr)) clamp(48px,5.3vw,80px);
+  gap: 1px;
+  height: 100%;
+  border-right: 1px solid var(--line);
+  background: var(--line);
+}
+#console #labActions nav button {
+  height: 100%;
+  min-height: clamp(58px,7.2dvh,72px);
+  gap: clamp(6px,1vw,14px);
+  padding: 6px 4px;
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: clamp(14px,1.1vw,17px);
+  font-weight: 630;
+}
+#labActions nav #reset { width: 100%; }
+#labActions nav .icon { color: var(--muted); width: 23px; height: 23px; }
+#console #labActions nav button:enabled:hover { background: var(--wash); }
+#console #labActions nav button[aria-pressed=true] {
+  background: #352f21;
+  color: var(--gold);
+  box-shadow: inset 0 -3px var(--gold);
+}
+#console #labActions nav button[aria-pressed=true] .icon { color: var(--gold); }
+main:has([data-welcome]) #console #labActions [data-case=slip] {
+  background: var(--gold);
+  color: var(--field);
+}
+main:has([data-welcome]) #console #labActions [data-case=slip] .icon { color: inherit; }
+main:has([data-welcome]) #console #labActions [data-case=slip]:enabled:hover { background: #ffdc77; }
+#tools {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 100%;
+  padding-inline: 6px;
+  color: var(--muted);
+}
+#tools:hover, #tools[aria-expanded=true] { background: var(--wash); color: var(--teal); }
+#tools[aria-expanded=true] { box-shadow: inset 0 -3px var(--teal); }
+#instruments:not([hidden]) {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(360px, 1fr);
+  background: var(--line);
+  gap: 1px;
+  border-bottom: 1px solid var(--line);
+}
+#exports {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  background: var(--paper);
+}
+#exports label { font-size: 14px; color: var(--muted); }
+#exports:has(#duration[hidden]) label { display: none; }
+#exports select { min-height: 44px; }
+#exports button:hover { color: var(--teal); }
+#controlLoop {
+  height: 100%;
+  grid-template-columns: 1.85fr 1fr 1fr 1fr;
+  padding: 6px var(--gutter);
+  gap: 8px;
+  border: 0;
+  border-radius: 0;
+  background: var(--paper);
+}
+#controlLoop:hover { background: var(--wash); }
+#controlLoop .channelName { font: 500 13px/1.35 var(--sans); }
+#controlLoop output { color: var(--ink); margin-top: 1px; }
+#console .track {
+  padding: 0 var(--gutter) 6px;
+  background: var(--instrument);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  border-bottom: 1px solid var(--line);
+}
+#console .ruler {
+  gap: 2px 8px;
+  min-height: 56px;
+  border-color: var(--line);
+  padding-block: 5px;
+}
+#console .ruler :is(button,select) { border-radius: 2px; }
+#console .ruler :is(button,select):hover { background-color: var(--wash); }
+#console #play { background: var(--wash); color: var(--ink); }
+#console #play:hover { background: #384245; }
+#console #signal { border-left: 1px solid var(--line); }
+#console #clock { font-size: 16px; letter-spacing: -.02em; }
+#console .values { color: var(--muted); }
+#console .values output { font-size: 15px; }
+#console #plotNotes {
+  position: static;
+  padding-block: 2px;
+  color: var(--muted);
+  font-size: 12px;
+}
+#console #rail { margin-top: 4px; }
+#console footer {
+  padding-inline: var(--gutter);
+  background: var(--field);
+}
+#console #mode {
+  gap: 8px;
+  display: inline-flex;
+  align-items: center;
+  text-transform: uppercase;
+  letter-spacing: .03em;
+  color: var(--muted);
+}
+#mode::before { content: ''; width: .58em; height: .58em; background: var(--teal); }
+#console #save { padding-right: 4px; }
+#console footer button:hover { color: var(--ink); }
+
+/* Keep the result and its proof together. A study still needs its own
+   review controls even when the playground tools are collapsed. */
+main:not([data-tools]) #intro #offsets > div,
+main:not([data-tools]) #evidence :is(#strength, #timing, #timings, #pilot, #signals, .displacement),
+main:not([data-tools],[data-review]) #evidence > :is(.finding:not(.fallJump),.run-details),
+main:not([data-tools]) #console .track:has(#slow[hidden]) #zoom {
+  display: none;
+}
+#evidence #strength::before {
+  content: attr(data-label);
+  grid-column: 1 / -1;
+  font: 500 12px var(--mono);
+  background: var(--instrument);
+  color: var(--muted);
+  padding: 8px;
+}
+#evidence .finishLine {
+  margin: 20px 0 24px;
+  color: var(--muted);
+  font: 500 12px var(--mono);
+}
+.finishLine div {
+  position: relative;
+  height: 6px;
+  margin-top: 14px;
+  background: linear-gradient(to right, var(--teal) var(--goal), var(--gold) var(--goal));
+}
+.finishLine div::after {
+  content: '';
+  position: absolute;
+  inset: -6px auto -6px var(--goal);
+  border-left: 2px solid var(--ink);
+}
+#evidence .result { color: var(--ink); }
+#evidence > code {
+  display: block;
+  font: 500 13px/1.45 var(--mono);
+  overflow-wrap: anywhere;
+  user-select: all;
+}
+#evidence > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 650;
+}
+#evidence .mobileChange { display: none; }
+#evidence .moments button, #stage #split span, #evidence #strength button,
+#evidence summary, #evidence button, #intro p, dialog article :is(h2,h3,button) {
+  word-break: normal;
+  overflow-wrap: normal;
+}
+#evidence .moments span { text-wrap: balance; }
+#evidence .moments span b { white-space: nowrap; font-weight: inherit; }
+#evidence .run-details > div { overflow-x: auto; }
+#evidence .run-details tr > * { overflow-wrap: normal; }
+#console .values output { white-space: nowrap; }
+#console .values { flex-wrap: wrap; }
+#evidence .outcome + h2 { clear: both; }
+@media (max-width: 850px) {
+  #evidence .mobileChange { display: inline; font-weight: 650; }
+  aside:has(#test,.moments) #label { float: left; margin-right: 8px; }
+  aside:has(#test,.moments) #evidence .outcome { display: inline; margin: 0; }
+}
+
+/* Compact desktops. A long evidence label may wrap, but both replay
+   timestamps must stay in the same row inside the rail. */
+@media (min-width: 851px) and (max-width: 1150px) {
+  :root { --gutter: 15px; }
+  #intro > small, #label { font-size: 11px; letter-spacing: .015em; }
+  #evidence .moments button { font-size: 12px; padding-inline: 3px; }
+  #evidence .moments span { letter-spacing: -.05em; }
+  #evidence #strength button { font-size: 11px; }
+  #evidence .run-details table { font-size: 11px; }
+  #controlLoop { grid-template-columns: 1.75fr repeat(3,1fr); padding: 6px 10px; gap: 4px; }
+  #controlLoop .channelName { font-size: 12px; }
+  #console #labActions nav button { font-size: 13px; gap: 5px; }
+  #console .ruler { gap: 2px 5px; }
+  #console .ruler :is(button,select) { padding-inline: 6px; }
+  #console .values { font-size: 12px; }
+  #console .values output { font-size: 13px; }
+}
+@media (min-width: 851px) and (max-height: 790px) {
+  :root { --header: 58px; }
+  #intro, aside { padding-block: 16px 8px; }
+  #intro h1 { margin: 14px 0 10px; max-width: 100%; }
+  #intro > #offsets, #evidence #releasePreview { margin-top: 14px; padding-block: 8px; }
+  #evidence h2 { margin: 8px 0 4px; }
+  #evidence > p { margin-block: 4px 8px; }
+  #evidence .outcome { margin-top: 6px; }
+  #console .track { padding-bottom: 2px; }
+}
+@media (max-width: 850px) {
+  :root {
+    --header: 60px;
+    --gutter: clamp(10px, 2.6vw, 20px);
+  }
+  main, main:has(#intro[data-welcome]) {
+    grid-template-columns: minmax(0,1fr);
+    border-inline: none;
+    min-height: 0;
+    height: auto;
+    min-block-size: calc(100dvh - var(--header));
+  }
+  main { grid-template-rows: 222px minmax(264px, 1fr) auto; }
+  main:has(#intro[data-welcome]) { grid-template-rows: auto minmax(264px, 1fr) auto; }
+  header { gap: 4px; }
+  header button { padding-inline: 9px; min-height: 44px; }
+  #intro[data-welcome], aside {
+    margin: 0;
+    padding: 12px var(--gutter);
+    border: none;
+    border-bottom: 1px solid var(--line);
+  }
+  #intro[data-welcome] {
+    display: grid;
+    grid-template-columns: auto minmax(0,1fr);
+    column-gap: 26px;
+    text-align: left;
+    align-items: center;
+  }
+  #intro > small { justify-content: start; font-size: 11px; }
+  #intro[data-welcome] h1 { font-size: 36px; grid-area: 2 / 1; margin: 6px 0 0; }
+  #intro[data-welcome] > p {
+    margin: 0;
+    grid-area: 1 / 2 / 3;
+    font-size: 15px;
+    line-height: 1.3;
+  }
+  #evidence { font-size: 14px; }
+  #evidence h2 { margin: 6px 0 4px; font-size: 25px; }
+  #evidence > p { margin: 4px 0; }
+  #evidence .matched { font-size: 12px; }
+  #evidence .outcome, #label { font-size: 11px; letter-spacing: 0; }
+  #evidence .moments { margin-block: 6px; }
+  #evidence .moments span { margin-top: 3px; }
+  #instruments:not([hidden]) { grid-template-columns: 1fr; }
+  #console #labActions nav button { min-height: 50px; }
+  #controlLoop {
+    border-top: 1px solid var(--line);
+    padding: 5px var(--gutter);
+    grid-template-columns: 1.65fr repeat(3, minmax(0,1fr));
+    gap: 4px;
+  }
+  #controlLoop .channelName { font-size: 12px; line-height: 1.2; }
+  #console .track { padding: 0 var(--gutter) 4px; }
+  #console .ruler { padding-block: 2px; min-height: 48px; gap: 0 4px; }
+  #console #clock { font-size: 14px; }
+  #console .values { font-size: 12px; }
+  #console .values output { font-size: 13px; }
+  #console footer { gap: 0 10px; }
+}
+@media (max-width: 710px) {
+  header #about { width: 44px; }
+  header #about span { display: none; }
+  header #about .icon { display: block; width: 20px; height: 20px; }
+  #console .ruler button { padding-inline: 5px; }
+  #console .ruler select { padding-inline: 2px; }
+}
+@media (max-width: 595px) {
+  :root { --header: 56px; }
+  header { gap: 2px; }
+  header #map .icon { display: none; }
+  header :is(#experiment,#map) { font-size: 12px; padding-inline: 8px; }
+  header #map { border-color: transparent; background: transparent; }
+  #intro[data-welcome] { display: block; padding-block: 10px; }
+  #intro[data-welcome] h1 { font-size: clamp(30px, 8.2vw, 40px); margin: 5px 0; }
+  #intro[data-welcome] > p { font-size: 14px; }
+  #console .ruler { display: flex; flex-wrap: wrap; }
+  #console .values { flex: 1 0 100%; justify-content: center; flex-wrap: wrap; min-height: 24px; }
+  #console #zoom { margin-left: auto; }
+  #console .ruler #expand { margin-left: auto; }
+  #console #signal { font-size: 12px; }
+  #console .ruler :is(#loop,#play,#expand) { width: 44px; }
+  #console .ruler #zoom:not([hidden]) { order: 1; }
+  #console .ruler:has(#zoom:not([hidden])) .values { flex: 1 1 200px; }
+  #intro > small { font-size: 10px; }
+  #console #labActions nav button { font-size: 13px; }
+  #console .values output { font-size: 12px; }
+  #console #mode { font-size: 11px; letter-spacing: 0; }
+  #console #plotNotes { font-size: 11px; }
+}
+@media (max-width: 530px) {
+  #labActions { grid-template-columns: minmax(0,1fr) clamp(64px,18vw,92px); }
+  #labActions nav { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  #labActions #tools { flex-direction: column; gap: 4px; padding: 0; font-size: 12px; }
+  #labActions #tools .icon { height: 20px; width: 20px; }
+  #console #labActions nav button { min-height: 56px; gap: 4px; padding-inline: 1px; }
+  #console #labActions nav .icon { height: 20px; width: 20px; }
+  #controlLoop .channelName { font-size: 11px; }
+  #console footer { gap: 0 4px; justify-content: space-between; }
+  #console #mode { text-transform: none; margin: 0; gap: 5px; }
+  #console footer button { padding-inline: 2px; font-size: 12px; }
+  #console #save { padding-inline: 2px; }
+}
+@media (max-width: 420px) {
+  header #experiment .icon { display: none; }
+  header :is(#experiment,#map) { padding-inline: 5px; }
+  #label, #evidence .outcome { font-size: 10px; }
+  #exports :is(button,select,label) { font-size: 12px; padding-inline: 4px; }
+  #exports #save .icon { display: none; }
+  #evidence h2 { font-size: 22px; }
+  #evidence { font-size: 13px; line-height: 1.32; }
+  #evidence .moments button { padding: 6px 3px; }
+  #evidence .moments span { letter-spacing: -.05em; }
+  #controlLoop { grid-template-columns: 1.65fr 1.15fr 1fr 1.1fr; }
+  #console .ruler { column-gap: 2px; }
+  #console .values, #console .values output { font-size: 11px; }
+  #console .ruler #clock { font-size: 13px; }
+  #console #mode { font: 550 12px/1.25 var(--sans); }
+  #console footer { gap: 0 2px; }
+  #console footer button { font-size: 11px; }
+}
+@media (max-width: 360px) {
+  :root { --gutter: 9px; }
+  header :is(#experiment,#map) { font-size: 11px; padding-inline: 3px; }
+  #console #labActions nav button { font-size: 12px; }
+  #controlLoop > span { font-size: 10px; }
+  #controlLoop .stripTitle { font-size: 12px; }
+  #console footer button { padding-inline: 1px; }
+}
+@media (forced-colors: active) {
+  header button, #console button, #evidence button { border: 1px solid ButtonText; }
+  #console #labActions nav button[aria-pressed=true], #evidence :is([aria-pressed=true],[aria-current=time]) {
+    outline: 2px solid Highlight;
+    outline-offset: -3px;
+  }
+  #gait polyline { stroke: CanvasText; }
+}
+
+/* Keep the console at its final height. Never show a previous walk's graph
+   or motor readings underneath a new, still unverified trajectory. */
+main[data-preview] .track > :not(.liveTrace),
+main[data-preview] #controlLoop { visibility: hidden; }
+.liveTrace {
+  position: absolute;
+  inset: 8px var(--gutter);
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 6px;
+  font: 500 13px/1.4 var(--mono);
+  color: var(--ink);
+}
+.liveTrace svg { width: 100%; height: 100%; border-bottom: 1px solid var(--line); }
+.liveTrace polyline { fill: none; stroke: var(--gold); stroke-width: 2; vector-effect: non-scaling-stroke; }
+
+/* Match the plot order, including the line patterns in monochrome. Each
+   timestamp stays with the pair of readings on a narrow instrument rail. */
+#test .comparePair, #runReview .comparePair {
+  display: block;
+  font: 540 13px/1.3 var(--sans);
+  margin-top: 3px;
+  text-wrap: balance;
+}
+#runResponse summary {
+  cursor: pointer;
+  color: var(--teal);
+  padding-block: 12px;
+}
+.responseOrder {
+  margin-block: 14px 10px;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--ink);
+}
+:is(#intro,#evidence,#runResponse) .responseOrder p {
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 6px 0 12px;
+  max-width: none;
+}
+.responseNames, :is(#intro,#evidence,#runResponse) .responseOrder button[data-tick] {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 2px 6px;
+  font: 580 13px/1.3 var(--sans);
+  text-align: left;
+  align-items: baseline;
+}
+.responseNames { margin-block: 8px 6px; align-items: end; }
+.responseNames span::before {
+  content: '';
+  display: block;
+  width: 24px;
+  border-top: 2px dashed;
+  margin-bottom: 4px;
+}
+.responseNames span + span::before { border-top-style: solid; }
+:is(#intro,#evidence,#runResponse) .responseOrder button[data-tick] {
+  width: 100%;
+  background: transparent;
+  color: var(--ink);
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  padding: 6px 0;
+  margin: 0;
+  min-height: 48px;
+  text-wrap: wrap;
+}
+.responseOrder button span { grid-column: 1 / -1; grid-row: 1; margin-right: 7ch; }
+.responseOrder time {
+  grid-area: 1 / 2;
+  text-align: right;
+  font: 520 12px/1.3 var(--mono);
+  color: var(--muted);
+}
+.responseOrder button b { font: 570 13px/1.3 var(--mono); }
+.responseNames span, .responseOrder button b { color: var(--teal); }
+.responseNames span + span, .responseOrder button b + b { color: var(--gold); }
+:is(#intro,#evidence,#runResponse) .responseOrder button[data-tick]:is(:hover,:focus-visible) {
+  background: var(--wash);
+}
+.responseOrder button[aria-current] time { color: var(--ink); text-decoration: underline; }
+:is(#intro,#evidence) .responseOrder #traceJoint {
+  width: 100%;
+  color: var(--teal);
+  background: transparent;
+  padding: 6px 0;
+  min-height: 44px;
+  font-size: 14px;
+  text-align: left;
+  margin: 0;
+}
+.responseOrder #traceJoint:hover { text-decoration: underline; }

@@ -1,0 +1,160 @@
+{
+  "scope": "Structured evidence selection in 12 playground settings and two balance examples. No language model or free-text diagnosis evaluated.",
+  "supported": 36,
+  "accepted": 36,
+  "unsupported": 365,
+  "unsupportedAccepted": 0,
+  "challenges": {
+    "missing field": 36,
+    "wrong tick": 36,
+    "wrong original": 36,
+    "wrong alternative": 36,
+    "changed measurement": 36,
+    "changed reference": 36,
+    "type coercion": 36,
+    "unmeasured hardware": 36,
+    "unsupported prose": 36,
+    "executable content": 36,
+    "no evidence": 1,
+    "no alternative": 1,
+    "forged control": 1,
+    "wrong divergence": 1,
+    "missing sensors": 1
+  },
+  "trials": [
+    {
+      "key": "push-2",
+      "originalHash": "543fb49e5c477218b7674853629e742b78bbf69d50da5134406af7be00462de6",
+      "alternativeHash": "8d02ded2bfaebbd079448a03168f96231ce63afbd4c941fc189d3d36e690c422",
+      "claims": [
+        "force",
+        "finish"
+      ]
+    },
+    {
+      "key": "push-4",
+      "originalHash": "be321620e3e23ae97dc50bc6c7abb4d00eb4aa3a24e4764f855fb04abbc37e5f",
+      "alternativeHash": "0944de73bd5f710a83d784cb698e29c5d64880366f7a4afe3a3fa0792627c00e",
+      "claims": [
+        "force",
+        "finish"
+      ]
+    },
+    {
+      "key": "push-6",
+      "originalHash": "3c5f629c074ca1f778fbabbcaef4edb647bc6421a27905fdfe7e9217f4f8e126",
+      "alternativeHash": "17da66f858f8bd0f1b54cd3d60806a1b1ed751ed7948678874ea34280c3ac241",
+      "claims": [
+        "force",
+        "lean",
+        "finish"
+      ]
+    },
+    {
+      "key": "push",
+      "originalHash": "c458aaefb1ca2de91086a7fab5263c6243a91962df8f13e37f0d29f1727f6cbd",
+      "alternativeHash": "d81e2f6074d2c65c3c125516f15a572d32befe070b834ebd5333265cc26f0cd0",
+      "claims": [
+        "force",
+        "lean",
+        "finish"
+      ]
+    },
+    {
+      "key": "slip-0.8",
+      "originalHash": "30b1d6309dbe97acb43fb18ee38c177085c076933e06fcaa68e899fbfbf2300d",
+      "alternativeHash": "9d9229805fe4bb255ea918f736b39a12da27d89365b457aabcdef40df61b523b",
+      "claims": [
+        "contact",
+        "finish"
+      ]
+    },
+    {
+      "key": "slip-0.4",
+      "originalHash": "159a2348d992bd2fd8c174f0d00ab2ab2e04db07fd2abb7327dc81762e9fddc6",
+      "alternativeHash": "b7ccaf04223f4ae83f2386169a5f9adb97fdbc6342008c8633499b55bc2b9f95",
+      "claims": [
+        "contact",
+        "finish"
+      ]
+    },
+    {
+      "key": "slip-0.2",
+      "originalHash": "0206081f4131ec620988753328033f6e1e39e6dc2897f35cf8adb170090d72d5",
+      "alternativeHash": "019de337c9ddbb963c875a9199d4b2ec36f1ed6a843e19907ac66fde3951644d",
+      "claims": [
+        "contact",
+        "finish"
+      ]
+    },
+    {
+      "key": "slip",
+      "originalHash": "040f393ea1d4187b31b22be0907f236ed5857e197b5a0d4ce2c1417713f9da78",
+      "alternativeHash": "d81e2f6074d2c65c3c125516f15a572d32befe070b834ebd5333265cc26f0cd0",
+      "claims": [
+        "contact",
+        "lean",
+        "finish"
+      ]
+    },
+    {
+      "key": "delay-2",
+      "originalHash": "f1de1557f676eb74977ab48208b6ea824f0894a9da89cb6291fe4eec0d8c8806",
+      "alternativeHash": "f77c09a496e2eecf74fd5ea6340eaec3588a87cb73790b9fc42f3c7c4b5d0d33",
+      "claims": [
+        "source",
+        "finish"
+      ]
+    },
+    {
+      "key": "delay-4",
+      "originalHash": "eb92d986b5cfe826cffd6783b89f394a7231eaf18df311a938c5a928d390dd79",
+      "alternativeHash": "e0fe4028b5b64e1039df1473b7603a4b926b2777a0180eca683e39c3a7658aef",
+      "claims": [
+        "source",
+        "lean",
+        "finish"
+      ]
+    },
+    {
+      "key": "delay-6",
+      "originalHash": "ccdd69f50b23fd68bd1ba8265b74f9a8154205518879a4c45fe3e2014e7a38e8",
+      "alternativeHash": "7516c184706ea8171aa2599b57631b0d650e68c9efc40f5cbcbdb9cdcec45c3d",
+      "claims": [
+        "source",
+        "lean",
+        "finish"
+      ]
+    },
+    {
+      "key": "delay",
+      "originalHash": "0b80ee47d7c68ec67351c9fe820c65d45403bba69b06597e38bece4bb78d5113",
+      "alternativeHash": "d81e2f6074d2c65c3c125516f15a572d32befe070b834ebd5333265cc26f0cd0",
+      "claims": [
+        "source",
+        "lean",
+        "finish"
+      ]
+    },
+    {
+      "key": "balance",
+      "originalHash": "27fd674f15d6dd2c9fa31a4cd4570f2051ea1925e4a692cc1c911f297887c89f",
+      "alternativeHash": "0509b5a3eae213200cc86b49aa01374b9840bde109e223adbdbe6c126bf12d0b",
+      "claims": [
+        "force",
+        "lean",
+        "finish"
+      ]
+    },
+    {
+      "key": "recovery",
+      "originalHash": "27415c07bd7e51dc39fbba971f0a62a56f6eb7e567ea75ee5f65744291557ce1",
+      "alternativeHash": "1c91ee7c275417b1004b99926192f1a4141e29ca49dbbd35638a1877e18bc25a",
+      "claims": [
+        "force",
+        "lean",
+        "finish"
+      ]
+    }
+  ]
+}

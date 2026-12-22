@@ -1,0 +1,66 @@
+#sweepViews, .motorControls, .motorControls > div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+#sweepViews { margin: 14px 0 6px; }
+#sweepViews button { background: var(--wash); flex: 1; padding-inline: 4px; font-size: 15px; }
+#sweepViews button[aria-pressed=true] { background: var(--ink); color: var(--paper); }
+.motorControls { justify-content: space-between; padding-block: 6px; }
+.motorControls label { font-weight: 600; font-size: 14px; }
+.motorControls :is(button,select) {
+  min-height: 44px;
+  background: var(--paper);
+  border: 1px solid #8da39a;
+  padding: 5px 9px;
+  border-radius: 7px;
+  font-size: 14px;
+  color: var(--ink);
+}
+.motorControls output { font: 550 14px var(--mono); text-align: center; min-width: 17ch; }
+#motorFinding { font-size: 16px; font-weight: 650; padding-block: 6px 10px; }
+.motorSheet { background: #1b1a16; color: #efebe0; border-radius: 10px; padding: 0 12px 12px; }
+.motorHint { padding: 10px 3px; font-size: 14px; color: #c2bcac; }
+.motorSheet table { table-layout: fixed; width: 100%; margin: 0; border-collapse: collapse; color: inherit; }
+.motorSheet th, .motorSheet td {
+  border: 0; padding: 2px; text-align: center; background: transparent;
+  font: 550 14px/1.1 var(--mono); color: inherit;
+}
+.motorSheet .jointCol { width: 23%; }
+.motorSheet th:first-child { text-align: left; font: 500 14px/1.1 var(--sans); }
+/* The upper row leaves room for the dialog's sticky close button. */
+dialog:has(.motorSheet) form { z-index: 3; }
+.motorSheet thead { position: sticky; top: 0; z-index: 2; background: #1b1a16; }
+.motorSheet #motorStamp { padding-right: 48px; height: 46px; color: #c2bcac; }
+.motorSheet thead th { padding-block: 6px; }
+.motorSheet button { scroll-margin-top: 92px; }
+.motorSheet th:first-child::first-letter { text-transform: uppercase; }
+.motorSheet tr { border-bottom: 1px solid #424438; }
+.motorSheet tbody tr:nth-child(6), .motorSheet tbody tr:nth-child(10) { border-top: 2px solid #858174; }
+.motorSheet td button {
+  width: 100%; display: block; position: relative; min-height: 35px;
+  background: transparent; border: 0; padding: 2px 0 10px;
+  font: 550 13px/1 var(--mono); color: #c2bcac; border-radius: 4px;
+}
+.motorSheet td button[data-sign="1"] { color: #ffcb30; }
+.motorSheet td button[data-sign="-1"] { color: #69dccb; }
+.motorSheet td button.strongest { box-shadow: inset 0 0 0 1px currentColor; }
+.motorSheet td button:is(:hover,:focus-visible) { background: #39372f; outline: 2px solid #83cbff; outline-offset: 0; }
+.motorSheet td button::before, .motorSheet td button::after, .motorSheet td i { content: ''; position: absolute; }
+.motorSheet td button::before { bottom: 7px; left: 0; width: 100%; height: 1px; background: #535248; }
+.motorSheet td button::after { bottom: 4px; left: 50%; width: 1px; height: 7px; background: #aca99c; }
+.motorSheet td i { bottom: 6px; left: 50%; height: 3px; background: currentColor; }
+.motorSheet td button[data-sign="-1"] i { left: auto; right: 50%; }
+@media (max-width: 540px) {
+  .motorSheet { padding-inline: 4px; }
+  .motorSheet td, .motorSheet th { padding: 1px; }
+  .motorSheet td button, .motorSheet th, .motorSheet th:first-child { font-size: 12px; }
+  .motorSheet td button { min-height: 42px; }
+  .motorControls > div { justify-content: space-between; width: 100%; gap: 1px; }
+  .motorControls output { font-size: 12px; min-width: 0; }
+  .motorControls button { padding-inline: 4px; font-size: 13px; }
+}
+@media (max-width: 370px) {
+  .motorSheet td button, .motorSheet th { font-size: 11px; }
+}

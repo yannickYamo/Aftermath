@@ -1,0 +1,81 @@
+{
+  "scope": "Local Node CPU timing for one versus two serial VelStand calls per recorded observation. Both match the archived action exactly. No physics, browser, or deployment measurement.",
+  "method": "One warmup round per mode. Alternate mode order between measured rounds. Nearest-rank milliseconds per decision. Total inference time includes unsuccessful walks and divides by repeated archived completions.",
+  "sample": "Five moderate baseline exemplars including clean. Fixed convenience sample, independent of the mix slider. Repetitions measure timing only.",
+  "runtime": {
+    "node": "v22.22.0",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
+    "platform": "linux",
+    "arch": "x64"
+  },
+  "sha256": "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a",
+  "traces": [
+    {
+      "scenario": "clean",
+      "at": 100,
+      "traceHash": "d81e2f6074d2c65c3c125516f15a572d32befe070b834ebd5333265cc26f0cd0",
+      "success": true
+    },
+    {
+      "scenario": "push",
+      "at": 137,
+      "traceHash": "9f176d6529f35899daa27ae437f2b8fed74592c5776fc1af3fbc9ff37b53073e",
+      "success": true
+    },
+    {
+      "scenario": "slip",
+      "at": 119,
+      "traceHash": "a0eb8aa4f44f45ef56de947243c06efd8e691ef8906f05de7a475d96e629223e",
+      "success": false
+    },
+    {
+      "scenario": "delay",
+      "at": 93,
+      "traceHash": "87844ca6a70c8ec057be3169e784e0c77540ef8b768d5623a857b2c3fb02e477",
+      "success": false
+    },
+    {
+      "scenario": "combined",
+      "at": 95,
+      "traceHash": "df9aaf3eca2f0c18b82bac6b2fabefbc4b2d91f4754df4b1191753e942e6e622",
+      "success": true
+    }
+  ],
+  "rounds": 6,
+  "episodesPerRound": 5,
+  "completedPerRound": 3,
+  "normal": {
+    "callsPerAttempt": 300,
+    "decisions": 9000,
+    "verifiedOutputs": 9000,
+    "roundMs": [
+      1361.575500999963,
+      1340.8918350000495,
+      1212.9428119999502,
+      1795.7954500000887,
+      1098.3656189997964,
+      1274.7259040002245
+    ],
+    "p50Ms": 0.725124999997206,
+    "p95Ms": 1.5633530000013707,
+    "p99Ms": 4.536447000002227,
+    "msPerSuccess": 449.12761783333735
+  },
+  "redundant": {
+    "callsPerAttempt": 600,
+    "decisions": 9000,
+    "verifiedOutputs": 18000,
+    "roundMs": [
+      3601.0326629999727,
+      3095.9359079999886,
+      3176.460713999906,
+      3382.756531000021,
+      2175.315385999922,
+      2192.0984029999017
+    ],
+    "p50Ms": 1.4719650000006368,
+    "p95Ms": 4.569752999999764,
+    "p99Ms": 7.598549999998795,
+    "msPerSuccess": 979.0888669444279
+  }
+}

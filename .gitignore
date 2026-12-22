@@ -1,0 +1,30 @@
+node_modules/
+.local-git/
+dist/
+.artifacts/
+.git/
+
+frontend/.pomeranian/
+
+# Private setup and downloaded simulator assets stay outside source snapshots.
+.aws/
+.codex/
+.ssh/
+.npmrc
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.onnx
+*.stl
+*.wasm
+*.pyc
+__pycache__/
+
+# The white paper stays out of the public repository.
+WHITEPAPER.md
+docs/Aftermath-white-paper.pdf
+docs/paper/
+tests/paper.test.js

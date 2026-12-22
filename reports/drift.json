@@ -1,0 +1,126 @@
+{
+  "source": "reports/recovery.json",
+  "sha256": "93bce57f00148a9fca46bfcd98e653dacd5918cf2c08cca0cbb3c4e389ffeab9",
+  "scope": "Illustrative reweighting of matched moderate simulations, excluding the single clean task. No observed fleet shift or independent evaluation.",
+  "assumptions": "Delay-only share moves from 25% to 70%. Other conditions divide the remainder equally. First change mix on baseline, then switch to the candidate under that mix.",
+  "uncertainty": "Paired policy difference in percentage points under the shifted mix. 95% percentile interval from 10000 draws of 20 shared onset blocks. Excludes training, deployment and mixture uncertainty.",
+  "n": 80,
+  "wins": 13,
+  "losses": 7,
+  "slices": [
+    {
+      "scenario": "push",
+      "n": 20,
+      "base": 14,
+      "candidate": 12,
+      "wins": 0,
+      "losses": 2,
+      "winTicks": [],
+      "lossTicks": [
+        129,
+        130
+      ]
+    },
+    {
+      "scenario": "slip",
+      "n": 20,
+      "base": 1,
+      "candidate": 11,
+      "wins": 10,
+      "losses": 0,
+      "winTicks": [
+        73,
+        106,
+        74,
+        67,
+        93,
+        116,
+        95,
+        120,
+        85,
+        119
+      ],
+      "lossTicks": []
+    },
+    {
+      "scenario": "delay",
+      "n": 20,
+      "base": 7,
+      "candidate": 5,
+      "wins": 2,
+      "losses": 4,
+      "winTicks": [
+        132,
+        69
+      ],
+      "lossTicks": [
+        124,
+        129,
+        116,
+        89
+      ]
+    },
+    {
+      "scenario": "combined",
+      "n": 20,
+      "base": 19,
+      "candidate": 19,
+      "wins": 1,
+      "losses": 1,
+      "winTicks": [
+        89
+      ],
+      "lossTicks": [
+        69
+      ]
+    }
+  ],
+  "reference": {
+    "weights": {
+      "push": 0.25,
+      "slip": 0.25,
+      "delay": 0.25,
+      "combined": 0.25
+    },
+    "base": {
+      "rate": 0.5125,
+      "callsPerSuccess": 585.3658536585
+    },
+    "candidate": {
+      "rate": 0.5875,
+      "callsPerSuccess": 510.6382978723
+    },
+    "callsPerAttempt": 300
+  },
+  "shifted": {
+    "weights": {
+      "push": 0.1,
+      "slip": 0.1,
+      "delay": 0.7,
+      "combined": 0.1
+    },
+    "base": {
+      "rate": 0.415,
+      "callsPerSuccess": 722.8915662651
+    },
+    "candidate": {
+      "rate": 0.385,
+      "callsPerSuccess": 779.2207792208
+    },
+    "callsPerAttempt": 300
+  },
+  "effects": {
+    "mixPp": -9.75,
+    "policyPp": -3,
+    "totalPp": -12.75
+  },
+  "policyInterval": {
+    "lowPp": -20,
+    "highPp": 13
+  },
+  "compute": {
+    "callsPerAttempt": 300,
+    "extraCallsPerAttempt": 300,
+    "scope": "One optional duplicate inference per control tick. Discard its output. Costs count VelStand forward passes including unsuccessful runs; no change to simulation time."
+  }
+}

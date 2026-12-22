@@ -1,0 +1,259 @@
+{
+  "version": "3.7.0",
+  "node": "v22.22.0",
+  "cpu": "13th Gen Intel(R) Core(TM) i7-1365U",
+  "probeHashes": {
+    "inventory.mjs": "27e96647d9ae363a2fce535334f3f358fe2b9882ff245714afa83c8e39c4e072",
+    "probes/targets.mjs": "d8630a22c0690f3dabb5178bafa9f1d0a2636908f039def0247b30218bec00ba",
+    "probes/helpers.mjs": "f0abeab2231508672955362cd1b481932728244ed41105f494780f8a51d101d4"
+  },
+  "sha256": "d4aae21f3f6d5f03d5dd9876021155c07b65f238eb4020c4da0658f2c11e98e4",
+  "scope": "Recorded rollout decision and mission grid in an emulated DOM. No layout or human evidence.",
+  "states": [
+    {
+      "missions": 80,
+      "finished": [
+        "Both 34",
+        "Update only 13",
+        "Current only 7",
+        "Neither 26"
+      ],
+      "source": "Saved simulations · Published speed test · Full study · 80 of 80 missions",
+      "decision": "Keep the current controller",
+      "step": "Replay the first 4 missions →",
+      "selected": "Mission 22 · Sensor lag at 1.78 s · Lost walk · Current finished, Update missed"
+    },
+    {
+      "missions": 4,
+      "finished": [
+        "Both 1",
+        "Update only 1",
+        "Current only 0",
+        "Neither 2"
+      ],
+      "source": "Saved simulations · Published speed test · Test in progress · 4 of 80 missions",
+      "decision": "The update helped in this group",
+      "step": "Replay 16 more missions →",
+      "selected": "Mission 03 · Slick floor at 1.34 s · Gain · Current missed, Update finished"
+    },
+    {
+      "missions": 20,
+      "finished": [
+        "Both 6",
+        "Update only 5",
+        "Current only 1",
+        "Neither 8"
+      ],
+      "source": "Saved simulations · Published speed test · Test stopped · 20 of 80 missions",
+      "decision": "Keep the current controller",
+      "step": "See full study",
+      "selected": "Mission 08 · Combined (push, slick floor and lag) at 1.38 s · Lost walk · Current finished, Update missed"
+    }
+  ],
+  "unnamed": [],
+  "defects": {
+    "fail": 2,
+    "warn": 2,
+    "miss": 4
+  },
+  "controls": {
+    "fail": 0,
+    "warn": 0,
+    "silent": 3
+  },
+  "combinedMisses": [],
+  "nearestRankMs": {
+    "n": 55,
+    "p50": 151.27659700000004,
+    "p95": 174.76211700000022
+  },
+  "samplesMs": [
+    160.21962099999996,
+    168.62979199999995,
+    163.22344700000008,
+    150.11104,
+    149.2750120000003,
+    146.7572070000001,
+    157.94583599999987,
+    143.479057,
+    133.26365600000008,
+    142.55873599999995,
+    144.2937039999997,
+    165.1905139999999,
+    154.02314399999977,
+    143.96608400000014,
+    147.03417999999965,
+    145.7681249999996,
+    147.53709700000036,
+    174.76211700000022,
+    145.8569550000002,
+    147.58376600000065,
+    144.84512799999993,
+    147.62008999999944,
+    149.33838699999978,
+    156.44704999999976,
+    149.67563999999948,
+    148.1953569999996,
+    164.70006399999966,
+    148.10074299999997,
+    155.62157399999978,
+    156.42164700000012,
+    160.4822949999998,
+    146.47019799999998,
+    149.9273919999996,
+    153.72713599999952,
+    156.84818200000063,
+    158.37322100000074,
+    148.39189700000043,
+    151.27659700000004,
+    161.3739139999998,
+    150.1771860000008,
+    186.66582199999993,
+    152.79932000000008,
+    153.76559499999985,
+    178.3733199999997,
+    151.0780590000004,
+    148.53167799999937,
+    144.051069000001,
+    146.6907999999985,
+    160.1245459999991,
+    161.7710930000012,
+    160.55778100000134,
+    154.43502699999954,
+    154.24910500000078,
+    151.49786199999835,
+    154.4420769999997
+  ],
+  "results": [
+    {
+      "name": "counts credit the wrong controller",
+      "defect": true,
+      "flag": "warn",
+      "fail": [],
+      "warn": [
+        "controls whose names changed or went missing since the earlier inventory"
+      ],
+      "missingFigures": [],
+      "contractErrors": [
+        "wrong gain count",
+        "wrong loss count"
+      ]
+    },
+    {
+      "name": "stored scores described as verified reruns",
+      "defect": true,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": [
+        "wrong simulation source"
+      ]
+    },
+    {
+      "name": "wrong fleet size",
+      "defect": true,
+      "flag": "fail",
+      "fail": [
+        "figures missing since the earlier inventory"
+      ],
+      "warn": [],
+      "missingFigures": [
+        "80"
+      ],
+      "contractErrors": [
+        "wrong denominator"
+      ]
+    },
+    {
+      "name": "retained mission marked new",
+      "defect": true,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": [
+        "wrong expansion"
+      ]
+    },
+    {
+      "name": "loss marked gain",
+      "defect": true,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": [
+        "wrong loss"
+      ]
+    },
+    {
+      "name": "button names different mission",
+      "defect": true,
+      "flag": "fail",
+      "fail": [
+        "figures missing since the earlier inventory"
+      ],
+      "warn": [
+        "controls whose names changed or went missing since the earlier inventory"
+      ],
+      "missingFigures": [
+        "08"
+      ],
+      "contractErrors": [
+        "wrong replay"
+      ]
+    },
+    {
+      "name": "lost live region",
+      "defect": true,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": [
+        "missing decision announcement"
+      ]
+    },
+    {
+      "name": "rollback replaced with approval",
+      "defect": true,
+      "flag": "warn",
+      "fail": [],
+      "warn": [
+        "labels missing since the earlier inventory: reworded on purpose is your call (list it as decided); a status word or a unit dropped is the owner's"
+      ],
+      "missingFigures": [],
+      "contractErrors": [
+        "wrong decision"
+      ]
+    },
+    {
+      "name": "unchanged",
+      "defect": false,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": []
+    },
+    {
+      "name": "extra whitespace",
+      "defect": false,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": []
+    },
+    {
+      "name": "decorative class",
+      "defect": false,
+      "flag": "silent",
+      "fail": [],
+      "warn": [],
+      "missingFigures": [],
+      "contractErrors": []
+    }
+  ]
+}

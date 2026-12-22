@@ -1,0 +1,254 @@
+#warehouse #routeOverview {
+  min-height: 44px;
+  margin: 0;
+  padding: 6px 12px;
+  background: var(--wash);
+  color: var(--teal);
+  font: 650 14px/1.25 var(--sans);
+}
+#warehouse #routeFleet[hidden] + #routeOverview {
+  margin-left: auto;
+}
+#warehouse #routeOverview:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#routeFleetDialog {
+  width: min(1000px, 96vw);
+  font: 500 14px/1.45 var(--sans);
+  overflow-y: auto;
+}
+#routeFleetDialog :is(.rf-top, .rf-foot, .rf-notes, .rf-summary, .rf-selection, .rf-brief) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+#routeFleetDialog button {
+  background: var(--wash);
+  color: var(--ink);
+  padding: 6px 12px;
+  min-height: 44px;
+  border-radius: 2px;
+  font: 650 14px/1.3 var(--sans);
+}
+#routeFleetDialog button:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#routeFleetDialog button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+#routeFleetDialog .rf-top {
+  position: sticky;
+  z-index: 1;
+  top: 0;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  padding-block: 4px;
+}
+.rf-top strong,
+#rfSource {
+  font: 600 12px/1.35 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.055em;
+  color: var(--teal);
+}
+#routeFleetDialog .rf-brief {
+  margin-block: 16px 6px;
+}
+#routeFleetDialog h2 {
+  text-transform: none;
+  font: 750 clamp(22px, 2.5vw, 32px)/1.15 var(--sans);
+  letter-spacing: -0.035em;
+  margin: 4px 0;
+}
+#routeFleetDialog p {
+  margin: 0;
+  font-size: 16px;
+  color: var(--ink);
+}
+#routeFleetDialog #rfWiden {
+  background: var(--gold);
+  color: #101619;
+}
+.rf-notes,
+.rf-foot,
+.rf-selection span,
+#rfTiming {
+  color: var(--muted);
+  font-size: 13px;
+}
+.rf-notes span {
+  font-family: var(--mono);
+}
+#routeFleetDialog .rf-summary {
+  justify-content: start;
+  gap: 4px;
+  margin: 14px 0 8px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+#rfTiming {
+  margin-left: auto;
+}
+.rf-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(77px, calc(10% - 5px)), 1fr));
+  gap: 6px;
+}
+#routeFleetDialog .rf-strip button {
+  padding: 4px;
+  box-shadow: inset 0 -3px transparent;
+  font-family: var(--mono);
+}
+.rf-strip small {
+  text-transform: none;
+  letter-spacing: normal;
+  display: block;
+  font: 600 13px/1.35 var(--sans);
+}
+.rf-strip [data-kind='lost'] small,
+.rf-plot .whZone {
+  color: var(--alert);
+}
+.rf-strip [data-kind='gain'] small,
+.rf-plot .whDock {
+  color: var(--teal);
+}
+#routeFleetDialog .rf-strip [aria-pressed='true'] {
+  box-shadow: inset 0 -3px var(--gold);
+  background: var(--instrument);
+}
+.rf-selection {
+  margin: 14px 0 8px;
+}
+.rf-selection strong {
+  font: 600 14px/1.4 var(--mono);
+}
+.rf-maps {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.rf-plot {
+  --trace: var(--teal);
+  min-width: 0;
+}
+.rf-plot[data-side='1'] {
+  --trace: var(--gold);
+}
+.rf-plot svg {
+  display: block;
+  width: 100%;
+  background: var(--instrument);
+  font: 600 18px var(--mono);
+  text-anchor: middle;
+  color: var(--muted);
+}
+.rf-plot text {
+  fill: currentColor;
+  paint-order: stroke;
+  stroke: var(--instrument);
+  stroke-width: 4;
+}
+/* The approach from the upper turn crosses the editor’s dock caption. */
+.rf-plot .whDock text {
+  transform: translate(53px, 150px);
+}
+.rf-plot [data-trace] {
+  stroke-width: 2.5;
+  opacity: 0.33;
+  color: var(--trace);
+}
+.rf-plot [data-active] {
+  stroke-width: 5;
+  opacity: 1;
+}
+.rf-config {
+  font: 500 13px/1.45 var(--mono);
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.rf-score {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 6px 0;
+  font-variant-numeric: tabular-nums;
+}
+.rf-score strong {
+  color: var(--trace);
+}
+.rf-score span {
+  flex: 1;
+  background: var(--wash);
+  height: 9px;
+}
+.rf-score i {
+  display: block;
+  height: 100%;
+  background: var(--trace);
+}
+#routeFleetDialog .rf-plot button {
+  width: 100%;
+  color: var(--trace);
+}
+.rf-foot {
+  margin-top: 12px;
+}
+@media (max-width: 760px) {
+  .rf-maps {
+    grid-template-columns: 1fr;
+  }
+  #routeFleetDialog {
+    scroll-padding-top: 90px;
+  }
+  #routeFleetDialog .rf-top {
+    gap: 4px;
+  }
+  .rf-top strong {
+    max-width: 14ch;
+  }
+  #routeFleetDialog .rf-strip button {
+    min-height: 48px;
+  }
+  .rf-strip {
+    grid-template-columns: repeat(auto-fit, minmax(74px, 1fr));
+  }
+  #rfTiming {
+    margin: 0;
+    width: 100%;
+  }
+}
+@media (max-width: 500px) {
+  #warehouse #routeOverview {
+    order: -1;
+    margin-left: auto;
+  }
+}
+.rf-rates {
+  display: block;
+  margin-top: 10px;
+  font-size: 16px;
+}
+.rf-checks summary {
+  cursor: pointer;
+  color: var(--teal);
+  padding: 10px 0;
+}
+.rf-misses {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.rf-misses span {
+  color: var(--muted);
+  font-size: 13px;
+}
+#routeFleetDialog .rf-strip {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 94px), 1fr));
+}

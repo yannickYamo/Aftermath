@@ -1,0 +1,144 @@
+{
+  "mode": "live worker",
+  "hazards": [
+    {
+      "kind": "push",
+      "forceN": 3,
+      "fromDeg": 90,
+      "position": null
+    }
+  ],
+  "route": [
+    [
+      0,
+      0
+    ],
+    [
+      0.29,
+      0.16
+    ],
+    [
+      0.59,
+      0.16
+    ],
+    [
+      0.88,
+      0
+    ]
+  ],
+  "training": 12,
+  "pairs": 20,
+  "verified": true,
+  "decision": {
+    "headline": "5 more deliveries finished",
+    "promote": true,
+    "totals": "Docked · 15 of 20 → 20 of 20",
+    "reason": "Test 01 · Fell → docked in 8.52 s.",
+    "verdict": "Switch to the trained controller on this path",
+    "focus": 0,
+    "regression": false,
+    "timing": "2.35 s faster on average across 15 shared finishes"
+  },
+  "outcomes": [
+    [
+      1601,
+      "Fell",
+      "Docked"
+    ],
+    [
+      1823,
+      "Docked",
+      "Docked"
+    ],
+    [
+      2017,
+      "Docked",
+      "Docked"
+    ],
+    [
+      3320,
+      "Docked",
+      "Docked"
+    ],
+    [
+      3321,
+      "Keep out",
+      "Docked"
+    ],
+    [
+      3387,
+      "Docked",
+      "Docked"
+    ],
+    [
+      3416,
+      "Docked",
+      "Docked"
+    ],
+    [
+      3479,
+      "Docked",
+      "Docked"
+    ],
+    [
+      3515,
+      "Docked",
+      "Docked"
+    ],
+    [
+      3531,
+      "Docked",
+      "Docked"
+    ],
+    [
+      3584,
+      "Docked",
+      "Docked"
+    ],
+    [
+      3631,
+      "Docked",
+      "Docked"
+    ],
+    [
+      3682,
+      "Docked",
+      "Docked"
+    ],
+    [
+      3701,
+      "Docked",
+      "Docked"
+    ],
+    [
+      3759,
+      "Timeout",
+      "Docked"
+    ],
+    [
+      3810,
+      "Fell",
+      "Docked"
+    ],
+    [
+      3828,
+      "Docked",
+      "Docked"
+    ],
+    [
+      3875,
+      "Timeout",
+      "Docked"
+    ],
+    [
+      3926,
+      "Docked",
+      "Docked"
+    ],
+    [
+      3943,
+      "Docked",
+      "Docked"
+    ]
+  ]
+}

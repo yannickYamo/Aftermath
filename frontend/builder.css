@@ -1,0 +1,583 @@
+dialog:has(#builder) {
+  --section: 'Experiment';
+  width: min(96%, 760px);
+  /* Adding a row must not recenter the dialog underneath the pointer. */
+  margin-block-start: max(8px, 3dvh);
+  scroll-padding-bottom: 68px;
+}
+#builder {
+  max-width: 720px;
+  margin: 0 auto;
+}
+#builder h2 {
+  font-size: clamp(24px, 4vw, 36px);
+  margin: 10px 0 22px;
+}
+#builder :is(.choices, #firstSettings, .exampleList) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 6px;
+}
+#builder .choices button,
+#builder label {
+  flex: 1 1 110px;
+}
+#builder label {
+  font: 550 14px/1.35 var(--sans);
+  margin-top: 12px;
+  min-width: 0;
+}
+#builder :is(select, input, .choices button) {
+  min-height: 44px;
+  padding: 6px 8px;
+  background: var(--wash);
+  color: var(--ink);
+  font: 600 14px/1.25 var(--sans);
+  border: 1px solid var(--line);
+  border-radius: 2px;
+}
+#builder :is(select, input) {
+  display: block;
+  width: 100%;
+  margin-top: 5px;
+}
+#builder .choices button[aria-pressed='true'] {
+  border-color: var(--teal);
+  color: var(--teal);
+  background: #183430;
+}
+#builder :is(#openSweep, .exampleList button) {
+  color: var(--teal);
+  min-height: 44px;
+  padding-inline: 0;
+  text-align: left;
+}
+
+#builder #plan {
+  padding-block: 16px;
+  color: var(--ink);
+  line-height: 1.4;
+}
+#builder #tryWalk {
+  color: var(--field);
+  background: var(--gold);
+  width: 100%;
+  min-height: 46px;
+  font-weight: 750;
+}
+/* Keep launch within reach while adjusting a long walk on a phone. */
+@media (min-height: 520px) {
+  #builder #oneSetup:has([data-multiple]) #tryWalk:enabled {
+    position: sticky;
+    bottom: 0;
+    z-index: 1;
+    box-shadow: 0 0 0 6px var(--paper);
+  }
+}
+#builder .exampleList {
+  border-top: 1px solid var(--line);
+  margin-top: 20px;
+  padding-top: 12px;
+  gap: 4px 22px;
+  align-items: center;
+}
+#builder .exampleList small {
+  color: var(--muted);
+}
+#builder button:not(:disabled):hover {
+  text-decoration: underline;
+}
+#builder :is(button, select):disabled {
+  opacity: 0.78;
+}
+#console #plotNotes {
+  display: flex;
+  align-items: center;
+  min-height: 30px;
+}
+#console #explore {
+  color: var(--teal);
+  font: 650 13px var(--sans);
+  min-height: 44px;
+  margin-right: auto;
+  padding: 3px 6px;
+}
+#console #explore:hover {
+  text-decoration: underline;
+}
+#evidence .pulses {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-block: 6px;
+}
+#evidence .pulses button {
+  font: 550 12px var(--mono);
+  flex: 1 1 108px;
+  color: var(--teal);
+  padding: 6px 2px;
+  min-height: 38px;
+  background: var(--wash);
+}
+@media (max-width: 540px) {
+  #builder .choices button {
+    flex-basis: 42%;
+  }
+  #builder .mixSetting label {
+    flex-basis: 42%;
+  }
+  #builder .exampleList small {
+    width: 100%;
+  }
+  #console #plotNotes {
+    column-gap: 6px;
+  }
+}
+#evidence .traceScores {
+  display: grid;
+  gap: 3px;
+  margin-bottom: 8px;
+}
+.traceScores div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--teal);
+  font: 580 13px/1.35 var(--sans);
+}
+.traceScores div + div {
+  color: var(--gold);
+}
+.traceScores div::before {
+  content: '';
+  width: 18px;
+  flex: none;
+  border-top: 2px dashed currentColor;
+}
+.traceScores div + div::before {
+  border-top-style: solid;
+}
+.traceScores b {
+  margin-left: auto;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+#console .dual [data-series='0'] > span {
+  color: var(--teal);
+}
+#console .dual [data-series='1'] > span {
+  color: var(--gold);
+}
+@media (max-width: 850px) {
+  #evidence .traceScores {
+    margin: 4px 0;
+  }
+  #evidence .traceScores div {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 850px) {
+  main:has(.traceScores) {
+    grid-template-rows: 252px minmax(264px, 1fr) auto;
+  }
+  main:has(#surfaceSettings):has(.traceScores) {
+    grid-template-rows: 292px minmax(264px, 1fr) auto;
+  }
+}
+
+#builder .experimentMode {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+#builder .experimentMode button {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  padding: 12px;
+  text-align: left;
+  font: 620 17px/1.25 var(--sans);
+  overflow-wrap: normal;
+  color: var(--ink);
+}
+#builder .experimentMode button:hover {
+  background: var(--wash);
+}
+#builder #fleetMode {
+  grid-column: 1 / -1;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding-block: 8px;
+  border-top: 1px solid var(--line);
+}
+#builder #fleetMode b {
+  font: 620 15px/1.3 var(--sans);
+}
+#builder .experimentMode span {
+  font: 460 14px/1.3 var(--sans);
+  color: var(--muted);
+}
+#builder .experimentMode [aria-pressed='true'] {
+  color: var(--gold);
+  box-shadow: inset 0 -2px;
+  background: var(--instrument);
+}
+#fleetSetup :is(summary, label) {
+  display: block;
+  min-height: 44px;
+}
+#fleetSetup summary {
+  display: list-item;
+  padding-block: 10px;
+}
+#fleetSetup :is(p, details) {
+  margin: 10px 0;
+}
+#fleetSetup .sourceNote {
+  margin: 5px 0 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+#fleetSetup button {
+  width: 100%;
+  min-height: 46px;
+  font-weight: 700;
+  color: var(--teal);
+  border: 1px solid var(--line);
+}
+#fleetSetup #tryFleet {
+  color: var(--field);
+  background: var(--gold);
+}
+#fleetLineup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+#fleetLineup span {
+  flex: 1 1 115px;
+  padding: 10px 6px;
+  text-align: center;
+  font: 600 14px/1.3 var(--sans);
+  color: var(--teal);
+  background: var(--instrument);
+}
+@media (max-width: 520px) {
+  #builder .experimentMode button {
+    padding: 10px 6px;
+    font-size: 15px;
+  }
+  #builder .experimentMode span {
+    font-size: 13px;
+  }
+  #builder :is(select, input) {
+    font-size: 16px;
+  }
+}
+
+#builder [data-fault] {
+  flex: 1 1 100%;
+  min-width: 0;
+}
+.faultControls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  background: var(--field);
+  padding: 10px;
+  margin-top: 6px;
+  min-width: 0;
+}
+.pushDial {
+  display: block;
+  width: min(100%, 190px);
+  margin-inline: auto;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+}
+.faultFields {
+  flex: 1 1 235px;
+  min-width: 0;
+}
+:is(#builder, #runDeck) .faultFields label {
+  display: block;
+  color: var(--ink);
+  font: 580 14px/1.4 var(--sans);
+  margin: 0;
+}
+.faultFields output {
+  color: var(--teal);
+  float: right;
+}
+:is(#builder, #runDeck) .faultFields input[type='range'] {
+  display: block;
+  cursor: pointer;
+  accent-color: var(--teal);
+  width: 100%;
+  min-height: 40px;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+.faultFields select {
+  width: 100%;
+  min-height: 44px;
+  background: var(--wash);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  font-size: 16px;
+  padding: 6px;
+  margin-bottom: 8px;
+}
+.faultHint {
+  display: block;
+  color: var(--muted);
+  font: 450 13px/1.35 var(--sans);
+}
+#builder #programWalk {
+  color: var(--teal);
+  min-height: 44px;
+  width: 100%;
+  margin-block: 6px;
+  border: 1px solid var(--line);
+}
+#evidence #aimFault {
+  color: var(--teal);
+  background: transparent;
+  padding: 6px 0;
+  min-height: 40px;
+}
+@media (max-width: 575px) {
+  .pushDial {
+    width: 150px;
+  }
+}
+
+/* Keep all active inputs visible while editing one set of controls. */
+#builder .choiceHelp:not([hidden]) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  line-height: 1.3;
+  color: var(--muted);
+}
+#builder .choiceHelp span {
+  margin-right: auto;
+}
+#builder .choiceHelp button {
+  min-height: 44px;
+  color: var(--teal);
+  padding: 0 5px;
+  flex-shrink: 0;
+}
+#builder #oneSetup:has([data-multiple]) h2 {
+  margin-bottom: 0;
+}
+#builder #walkSummary {
+  margin-top: 10px;
+  border-bottom: 1px solid var(--line);
+}
+#builder #selectedCount {
+  color: var(--ink);
+  font-weight: 650;
+}
+#builder .choices[data-multiple] {
+  align-items: stretch;
+}
+#builder .choices[data-multiple] button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 50px;
+  padding-inline: 6px;
+  border-color: var(--rail);
+}
+#builder .choices[data-multiple] button:hover {
+  border-color: var(--teal);
+  text-decoration: none;
+}
+#builder .choices[data-multiple] button::before {
+  content: '+';
+  display: grid;
+  place-items: center;
+  flex: 0 0 20px;
+  height: 20px;
+  font: 650 18px/1 var(--sans);
+  color: var(--teal);
+  background: var(--instrument);
+  border-radius: 2px;
+}
+#builder .choices[data-multiple] button[aria-pressed='true']::before {
+  content: '✓';
+  font-size: 15px;
+  background: var(--teal);
+  color: var(--field);
+}
+#builder [data-multiple] button[aria-pressed='true'] {
+  border-color: var(--teal);
+}
+#builder .conditionRow {
+  position: relative;
+  flex: 1 1 100%;
+  min-width: 0;
+  border-bottom: 1px solid var(--line);
+}
+#builder .conditionRow [data-remove-kind] {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: var(--muted);
+  font-size: 22px;
+}
+#builder .conditionRow [data-remove-kind]:hover {
+  color: var(--ink);
+  background: var(--wash);
+  text-decoration: none;
+}
+#builder .mixSetting {
+  margin: 0;
+}
+#builder .mixSetting summary {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 0;
+  margin-right: 44px;
+  min-height: 44px;
+  color: var(--ink);
+  font: 550 14px/1.3 var(--sans);
+}
+#builder .settingAction {
+  color: var(--teal);
+  text-align: center;
+  min-width: 48px;
+}
+#builder summary:hover .settingAction {
+  text-decoration: underline;
+}
+#builder .mixSetting[open] .settingAction span:first-child,
+#builder .mixSetting:not([open]) .settingAction span:last-child {
+  display: none;
+}
+#builder [data-setting] {
+  color: var(--muted);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+#builder .mixSetting > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  padding-bottom: 10px;
+}
+#builder .mixSetting label {
+  margin: 0;
+}
+@media (max-width: 520px) {
+  #builder .mixSetting summary {
+    grid-template-columns: 1fr auto;
+    gap: 3px 6px;
+  }
+  #builder .settingAction {
+    grid-area: 1 / 2 / 3 / 3;
+  }
+  #builder [data-setting] {
+    text-align: left;
+  }
+}
+#builder #contactNote,
+#builder #oneSetup .sourceNote,
+#evidence .keptInputs {
+  font: 470 14px/1.4 var(--sans);
+  color: var(--muted);
+  margin-block: 8px;
+}
+#builder #replaySettings label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+}
+#builder #removeOne {
+  flex: 1 1 180px;
+  margin: 0;
+}
+#builder #tryWalk:disabled {
+  background: var(--line);
+  color: var(--ink);
+}
+#evidence .mixScores {
+  width: 100%;
+  border-collapse: collapse;
+  font: 530 13px/1.3 var(--sans);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+#evidence .mixScores :is(td, th) {
+  padding: 4px 0 4px 4px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+}
+#evidence .mixScores th:first-child {
+  text-align: left;
+  color: var(--muted);
+  padding-left: 0;
+  font-weight: 470;
+}
+#evidence .mixScores:has(tr > :nth-child(3)) tr > :nth-child(2) {
+  color: var(--teal);
+}
+#evidence .mixScores tr > :last-child {
+  color: var(--gold);
+}
+#evidence .mixInputs summary {
+  min-height: 44px;
+  padding-block: 12px;
+}
+#evidence .mixInputs > div {
+  font-size: 14px;
+  padding-block: 7px;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 3px;
+}
+#evidence .mixInputs span:first-of-type {
+  color: var(--teal);
+}
+#evidence .mixInputs span:last-child {
+  grid-column: 1 / -1;
+  color: var(--muted);
+}
+#evidence #editMix {
+  color: var(--teal);
+  min-height: 44px;
+  padding-left: 0;
+}
+@media (max-width: 850px) {
+  main:has(.mixScores) {
+    grid-template-rows: 330px minmax(264px, 1fr) auto;
+  }
+}
+
+#builder #fleetFactory {
+  color: var(--teal);
+  padding: 0;
+  min-height: 44px;
+  margin-bottom: 10px;
+}

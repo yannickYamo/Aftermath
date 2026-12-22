@@ -1,0 +1,133 @@
+name: Lab
+on: [push, pull_request, workflow_dispatch]
+concurrency:
+  group: lab-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.22.0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the source tree and past revisions before installing packages
+        run: |
+          npm run source:check
+          (cd frontend/fonts && sha256sum --check SHA256SUMS)
+      - run: npm ci --ignore-scripts --no-audit
+      - run: npm run lint
+      - run: "python3 -m pip install --only-binary=:all: ruff==0.17.0"
+      - run: npm run lint:python
+
+  verify:
+    needs: static
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.22.0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci --ignore-scripts --no-audit
+      - run: npm run assets
+      - run: npm test
+      - run: npm run study && git diff --exit-code -- frontend/results.json reports/robustness.json
+      - run: npm run severity && git diff --exit-code -- reports/severity.json
+      - run: npm run balance && git diff --exit-code -- reports/balance.json
+      - run: npm run recovery:followup && git diff --exit-code -- reports/followup.json
+      - run: npm run request:check
+      - run: npm run build
+      - run: git diff --exit-code -- reports/playground.json reports/playground-long.json reports/microduck.json reports/responses.json
+      - run: python3 -B tests/response_reference.py
+      - run: node tests/worker.mjs
+      - run: npm run run:check
+      - run: npm run compound:check
+      - name: Reproduce the development steering probe and its null repeats
+        run: |
+          node experiments/steering.js > .artifacts/steering.json
+          cmp reports/steering.json .artifacts/steering.json
+          node experiments/steering.js --plot > .artifacts/steering.svg
+          cmp docs/steering.svg .artifacts/steering.svg
+      - name: Verify directed pushes and per-group sensor delays
+        run: |
+          node experiments/fault-examples.js > .artifacts/fault-examples.csv
+          cmp reports/fault-examples.csv .artifacts/fault-examples.csv
+      - name: Check all single removals in the four- and five-condition walks
+        run: |
+          node experiments/combined-walks.js > .artifacts/combined-walks.json
+          cmp reports/combined-walks.json .artifacts/combined-walks.json
+      - run: npm run release:check
+      - run: npm run incident:check
+      - run: npm run fleet:check
+      - run: npm run warehouse:check
+      - name: Reproduce training budgets and test their frozen winners under four hazards
+        run: npm run warehouse:screen
+      - run: node tests/servo-trace.mjs
+      - name: Verify factory handoff and motor inspection in the packaged lab
+        run: |
+          node tests/warehouse-display.mjs
+          node tests/loop-scope.mjs
+          node tests/live-dom.mjs --warehouse
+          node tests/live-dom.mjs --factory-fleet --from-ten
+          npm run fallback
+      - run: npm run rule-fleet:check
+      - name: Reproduce the IMU rule through the developer CLI
+        run: |
+          npm run --silent policy -- sample .artifacts/rule.onnx
+          npm run --silent policy -- replay .artifacts/rule.onnx reports/policy-lab-rule.json > .artifacts/replayed-policy.json
+          npm run --silent policy -- sample .artifacts/early.onnx 1 4 0.12
+          npm run --silent policy -- replay .artifacts/early.onnx reports/policy-lab-cautious.json > .artifacts/replayed-early.json
+      - run: node tests/archive.mjs
+      - name: Verify the exact runtime inventory and compressed bytes
+        shell: bash
+        run: |
+          npm run --silent delivery:check | tee .artifacts/delivery.json
+          jq -er '.manifest_sha256' .artifacts/delivery.json > .artifacts/expected-digest
+      - run: npm run timing:check
+      - run: python3 -B -m unittest discover -s tests -p test_serve.py
+      - run: npm run claims && node experiments/drift.js --check && npm run runtime:check && npm run contacts
+      - name: Verify recorded signals and CPU policy arithmetic
+        run: |
+          python3 -m venv .artifacts/parity
+          .artifacts/parity/bin/python -m pip install --only-binary=:all: numpy==2.5.4 onnxruntime==1.31.1
+          .artifacts/parity/bin/python -B -m backend.check_tests
+          .artifacts/parity/bin/python -B backend/parity.py --ort
+          .artifacts/parity/bin/python -B experiments/policy-lab/verify_onnx.py
+          .artifacts/parity/bin/python -B backend/verify_request.py --ort
+      - run: node node_modules/playwright-core/cli.js install --with-deps chromium
+      - run: npm run browser:both
+      - run: npm run readiness -- --software
+      - run: docker build -t aftermath:check .
+      - name: Verify non-root container health and match the tested build
+        shell: bash
+        run: |
+          container=$(docker run -d --health-interval=2s --health-retries=5 aftermath:check)
+          trap 'docker rm -f "$container"' EXIT
+          for attempt in $(seq 1 15); do
+            if [ "$(docker inspect -f '{{.State.Health.Status}}' "$container")" = healthy ]; then
+              docker exec "$container" python -c "import os; assert os.geteuid() != 0"
+              # Compare the independent image build to what passed the browser tests.
+              docker exec "$container" sha256sum /app/manifest.json | cut -d ' ' -f 1 > .artifacts/image-digest
+              cmp .artifacts/expected-digest .artifacts/image-digest
+              echo "Private build verified at $GITHUB_SHA with manifest SHA-256 $(cat .artifacts/image-digest)" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 2
+          done
+          docker logs "$container"
+          exit 1

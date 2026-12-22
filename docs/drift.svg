@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 282" width="960" height="564" role="img" aria-label="At 70% sensor lag alone, Current completes 41.5% and Update 38.5%" font-size="15" font-family="system-ui, sans-serif" fill="#122e30">
+  <rect width="480" height="282" fill="#fffef9"/>
+  <text x="48" y="58">Walks completed</text><path d="M48 222h412" stroke="#cedbd4"/>
+    <text x="40" y="227" text-anchor="end">20%</text><path d="M48 177h412" stroke="#cedbd4"/>
+    <text x="40" y="182" text-anchor="end">35%</text><path d="M48 132h412" stroke="#cedbd4"/>
+    <text x="40" y="137" text-anchor="end">50%</text><path d="M48 87h412" stroke="#cedbd4"/>
+    <text x="40" y="92" text-anchor="end">65%</text><text x="48" y="245" text-anchor="middle">0%</text><text x="151" y="245" text-anchor="middle">25%</text><text x="254" y="245" text-anchor="middle">50%</text><text x="357" y="245" text-anchor="middle">75%</text><text x="460" y="245" text-anchor="middle">100%</text>
+  <path d="M151 66V222" stroke="#677c76" stroke-dasharray="3 5"/>
+  <path d="M336.4 66V222" stroke="#ffcb30" stroke-width="6"/>
+  <g stroke="#006f68" stroke-width="3.5" fill="none" >
+      <path d="M48 20h32 M48 111.99999999L460 177"/></g>
+      <text x="88" y="26" fill="#006f68" font-size="18" font-weight="bold">Current  41.5%</text>
+      <g transform="translate(336.4 157.5)" fill="#006f68" stroke="#fffef9" stroke-width="2"><circle r="6"/></g><g stroke="#955000" stroke-width="3.5" fill="none" stroke-dasharray="8 5">
+      <path d="M277 20h32 M48 72.00000000000003L460 207"/></g>
+      <text x="317" y="26" fill="#955000" font-size="18" font-weight="bold">Update  38.5%</text>
+      <g transform="translate(336.4 166.5)" fill="#955000" stroke="#fffef9" stroke-width="2"><path d="M0 -7L7 0 0 7 -7 0Z"/></g>
+  <text x="254" y="274" text-anchor="middle">Share with sensor lag alone</text></svg>

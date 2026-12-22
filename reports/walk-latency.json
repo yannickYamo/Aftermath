@@ -1,0 +1,134 @@
+{
+  "scope": "Node worker. Pose available at tick 55, verified result, rechecked session replay. No browser drawing.",
+  "worker": "c9a1ddf09a5b63d74bf386a15532de94c759a5b661c6c11a844cfcb36de41e18",
+  "node": "v22.22.0",
+  "parallel": true,
+  "startupMs": 7578,
+  "samples": [
+    {
+      "round": 0,
+      "key": "push",
+      "poseMs": 93,
+      "resultMs": 1017,
+      "repeatMs": 46
+    },
+    {
+      "round": 0,
+      "key": "slip",
+      "poseMs": 53,
+      "resultMs": 614,
+      "repeatMs": 41
+    },
+    {
+      "round": 0,
+      "key": "delay",
+      "poseMs": 83,
+      "resultMs": 878,
+      "repeatMs": 41
+    },
+    {
+      "round": 0,
+      "key": "sticky",
+      "poseMs": 96,
+      "resultMs": 455,
+      "repeatMs": 25
+    },
+    {
+      "round": 0,
+      "key": "platform",
+      "poseMs": 65,
+      "resultMs": 378,
+      "repeatMs": 23
+    },
+    {
+      "round": 1,
+      "key": "push",
+      "poseMs": 90,
+      "resultMs": 879,
+      "repeatMs": 35
+    },
+    {
+      "round": 1,
+      "key": "slip",
+      "poseMs": 96,
+      "resultMs": 1137,
+      "repeatMs": 44
+    },
+    {
+      "round": 1,
+      "key": "delay",
+      "poseMs": 94,
+      "resultMs": 732,
+      "repeatMs": 40
+    },
+    {
+      "round": 1,
+      "key": "sticky",
+      "poseMs": 60,
+      "resultMs": 268,
+      "repeatMs": 18
+    },
+    {
+      "round": 1,
+      "key": "platform",
+      "poseMs": 65,
+      "resultMs": 369,
+      "repeatMs": 22
+    },
+    {
+      "round": 2,
+      "key": "push",
+      "poseMs": 50,
+      "resultMs": 558,
+      "repeatMs": 42
+    },
+    {
+      "round": 2,
+      "key": "slip",
+      "poseMs": 48,
+      "resultMs": 611,
+      "repeatMs": 44
+    },
+    {
+      "round": 2,
+      "key": "delay",
+      "poseMs": 50,
+      "resultMs": 739,
+      "repeatMs": 42
+    },
+    {
+      "round": 2,
+      "key": "sticky",
+      "poseMs": 69,
+      "resultMs": 384,
+      "repeatMs": 19
+    },
+    {
+      "round": 2,
+      "key": "platform",
+      "poseMs": 52,
+      "resultMs": 239,
+      "repeatMs": 21
+    }
+  ],
+  "warm": {
+    "poseMs": {
+      "n": 10,
+      "p50": 60,
+      "p95": 96,
+      "p99": 96
+    },
+    "resultMs": {
+      "n": 10,
+      "p50": 558,
+      "p95": 1137,
+      "p99": 1137
+    },
+    "repeatMs": {
+      "n": 10,
+      "p50": 35,
+      "p95": 44,
+      "p99": 44
+    }
+  }
+}

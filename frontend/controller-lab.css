@@ -1,0 +1,94 @@
+dialog:has(.controller-lab) {
+  width: min(95%, 720px);
+  scroll-padding-top: 54px;
+}
+.controller-lab {
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.controller-lab p, .controller-lab figcaption {
+  color: var(--muted);
+  font-size: 14px;
+}
+.controller-lab h2 { max-width: 21ch; }
+.controller-lab #labBack, .controller-lab #labSave {
+  padding-left: 0;
+  color: var(--teal);
+}
+.lab-design {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  border-block: 1px solid var(--line);
+  margin: 18px 0 10px;
+  padding: 16px 0 4px;
+}
+.lab-design label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 650;
+}
+.lab-design label span, .controller-lab [data-time] {
+  font: 650 14px var(--mono);
+  color: var(--teal);
+}
+.lab-design input {
+  width: 100%;
+  min-height: 40px;
+  margin: 0;
+  cursor: pointer;
+}
+.lab-design figure { margin: 3px 0 12px; }
+.lab-design svg {
+  display: block;
+  width: 100%;
+  max-height: 120px;
+  font: 12px var(--mono);
+  fill: var(--ink);
+}
+.lab-design strong { color: #884c00; }
+.lab-actions, .controller-lab .ruler, .lab-values {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.lab-actions { margin-top: 12px; }
+.lab-actions select {
+  background: var(--wash);
+  border: 0;
+  border-radius: 10px;
+  min-height: 44px;
+  padding: 0 6px;
+  max-width: 100%;
+}
+#labRun { color: var(--paper); background: var(--ink); }
+.controller-lab table { border-collapse: collapse; }
+.controller-lab :is(td, th) {
+  padding: 6px 2px;
+  border-block-end: 1px solid var(--line);
+}
+.controller-lab :is(td, th):not(:first-child) { text-align: right; }
+.controller-lab .track { margin-top: 14px; }
+.controller-lab .ruler { justify-content: space-between; }
+.lab-values {
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-size: 13px;
+}
+.lab-values span:first-child { color: var(--base); }
+.lab-values span:last-child { color: #884c00; }
+.lab-values span::before {
+  content: '';
+  display: inline-block;
+  width: 15px;
+  border-top: 2px solid;
+  margin: 0 4px 4px 0;
+}
+.lab-values span:first-child::before { border-top-style: dashed; }
+@media (max-width: 610px) {
+  .lab-design { grid-template-columns: 1fr; gap: 6px; }
+  .controller-lab table { font-size: 13px; }
+  .controller-lab .track { padding-inline: 6px; }
+}

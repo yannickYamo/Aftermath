@@ -1,0 +1,411 @@
+{
+  "duration": 12,
+  "clean": {
+    "traceHash": "1cb5a6e58d601ba1f49d5d707e9cb5afebb3c49a22c7788992cb35effcc9e863",
+    "motion": {
+      "requestedM": 2.4,
+      "forwardM": 1.3285973789849437,
+      "progressRatio": 0.5535822412437266,
+      "pathM": 1.9764547284474148,
+      "velocityRmseMps": 0.09405596242184923,
+      "falls": 0,
+      "fallsPerM": 0,
+      "lossTick": null,
+      "fallTick": null,
+      "stableTick": null,
+      "stabilizationS": null,
+      "fallRecoveryTick": null,
+      "fallRecoveryS": null
+    }
+  },
+  "trials": [
+    {
+      "key": "push-2",
+      "first": 101,
+      "pushTicks": [
+        100,
+        400
+      ],
+      "peakGapTick": 414,
+      "peakGapRad": 0.08645200448366805,
+      "sixSecond": {
+        "completed": true,
+        "lateralM": -0.009479650983385343
+      },
+      "lateralM": -0.09702791763431332,
+      "original": "36725d88fcefeb771bf4155c6d8964147393fded5cb13e831cd5f7d263dac932",
+      "control": "36725d88fcefeb771bf4155c6d8964147393fded5cb13e831cd5f7d263dac932",
+      "alternative": "a1b0d7a4ce62b9259d1494923525954a95127d9171472b3b9396551d3134ddaf",
+      "completed": true,
+      "cleanCompleted": true,
+      "motion": {
+        "requestedM": 2.4,
+        "forwardM": 1.3013433103479959,
+        "progressRatio": 0.542226379311665,
+        "pathM": 1.9936670554923324,
+        "velocityRmseMps": 0.09822921390022422,
+        "falls": 0,
+        "fallsPerM": 0,
+        "lossTick": null,
+        "fallTick": null,
+        "stableTick": null,
+        "stabilizationS": null,
+        "fallRecoveryTick": null,
+        "fallRecoveryS": null
+      }
+    },
+    {
+      "key": "push-4",
+      "first": 101,
+      "pushTicks": [
+        100,
+        400
+      ],
+      "peakGapTick": 412,
+      "peakGapRad": 0.25696646670986717,
+      "sixSecond": {
+        "completed": true,
+        "lateralM": -0.10397501313241207
+      },
+      "lateralM": -0.31305813234841484,
+      "original": "b9a3a3fb719e2222e5bad11818c3d426c7d41b503e8bb9c4b958c269fdd725f7",
+      "control": "b9a3a3fb719e2222e5bad11818c3d426c7d41b503e8bb9c4b958c269fdd725f7",
+      "alternative": "af67b21b9144d8d4ccd79c0999de8e2dc9a24711c45a56edf5e9310971195795",
+      "completed": false,
+      "cleanCompleted": true,
+      "motion": {
+        "requestedM": 2.4,
+        "forwardM": 0.38334409332436203,
+        "progressRatio": 0.15972670555181753,
+        "pathM": 2.0220760617519846,
+        "velocityRmseMps": 0.20157056173972993,
+        "falls": 0,
+        "fallsPerM": 0,
+        "lossTick": null,
+        "fallTick": null,
+        "stableTick": null,
+        "stabilizationS": null,
+        "fallRecoveryTick": null,
+        "fallRecoveryS": null
+      }
+    },
+    {
+      "key": "push-6",
+      "first": 101,
+      "pushTicks": [
+        100,
+        400
+      ],
+      "peakGapTick": 429,
+      "peakGapRad": 1.7195355657889242,
+      "sixSecond": {
+        "completed": false,
+        "lateralM": 0.22423599544307257
+      },
+      "lateralM": 0.7226721437303257,
+      "original": "0824930e9c9cd85df2e59371036dc1443694cf5eb34b931569669aaba7129492",
+      "control": "0824930e9c9cd85df2e59371036dc1443694cf5eb34b931569669aaba7129492",
+      "alternative": "155c796c82eb061aeacc2dd5d22a49656211f909b47c42116eec7879f5518cbf",
+      "completed": false,
+      "cleanCompleted": true,
+      "motion": {
+        "requestedM": 2.4,
+        "forwardM": -0.40062549220640103,
+        "progressRatio": -0.16692728841933377,
+        "pathM": 2.6628792397247305,
+        "velocityRmseMps": 0.27415709602879407,
+        "falls": 1,
+        "fallsPerM": 0.37553336444328317,
+        "lossTick": 117,
+        "fallTick": 131,
+        "stableTick": null,
+        "stabilizationS": null,
+        "fallRecoveryTick": null,
+        "fallRecoveryS": null
+      }
+    },
+    {
+      "key": "push",
+      "first": 101,
+      "pushTicks": [
+        100,
+        400
+      ],
+      "peakGapTick": 112,
+      "peakGapRad": 0.43414810661826586,
+      "sixSecond": {
+        "completed": false,
+        "lateralM": 0.2458590795289239
+      },
+      "lateralM": -0.028618961104140816,
+      "original": "c1e6c597d425572249fb72602ff5de1222069b2eb430d1867da35e58919c6b3a",
+      "control": "c1e6c597d425572249fb72602ff5de1222069b2eb430d1867da35e58919c6b3a",
+      "alternative": "e5d138e17b8f005bbb2d2d713de65cea781054be4066a4cd201cf259692e4d42",
+      "completed": false,
+      "cleanCompleted": true,
+      "motion": {
+        "requestedM": 2.4,
+        "forwardM": -0.01535705686057073,
+        "progressRatio": -0.006398773691904471,
+        "pathM": 2.3414530435564607,
+        "velocityRmseMps": 0.24182480073847779,
+        "falls": 0,
+        "fallsPerM": 0,
+        "lossTick": 110,
+        "fallTick": null,
+        "stableTick": 440,
+        "stabilizationS": 6.6,
+        "fallRecoveryTick": null,
+        "fallRecoveryS": null
+      }
+    },
+    {
+      "key": "slip-0.8",
+      "first": 101,
+      "peakGapTick": 492,
+      "peakGapRad": 0.044612819604672886,
+      "sixSecond": {
+        "completed": true,
+        "lateralM": 0.023215328204646488
+      },
+      "lateralM": 0.03103194894234518,
+      "original": "86d966f6af17dc9bb0117c59894a90d790fac59ff7d7db1fcc6100dab8c2a12d",
+      "control": "86d966f6af17dc9bb0117c59894a90d790fac59ff7d7db1fcc6100dab8c2a12d",
+      "alternative": "3d645d99f0259bd5fe748aa9497a62416702a2048569d8dda84704fbca7f5af8",
+      "completed": true,
+      "cleanCompleted": true,
+      "motion": {
+        "requestedM": 2.4,
+        "forwardM": 1.325244661276255,
+        "progressRatio": 0.5521852755317729,
+        "pathM": 1.9781870359227713,
+        "velocityRmseMps": 0.09399526017611035,
+        "falls": 0,
+        "fallsPerM": 0,
+        "lossTick": null,
+        "fallTick": null,
+        "stableTick": null,
+        "stabilizationS": null,
+        "fallRecoveryTick": null,
+        "fallRecoveryS": null
+      }
+    },
+    {
+      "key": "slip-0.4",
+      "first": 101,
+      "peakGapTick": 572,
+      "peakGapRad": 0.04721317596573139,
+      "sixSecond": {
+        "completed": true,
+        "lateralM": 0.07593495269961074
+      },
+      "lateralM": 0.23481722299243574,
+      "original": "d6f57ba7894440808a96769a59ad5e079c50a7200b571be8a22454a8900c9ae9",
+      "control": "d6f57ba7894440808a96769a59ad5e079c50a7200b571be8a22454a8900c9ae9",
+      "alternative": "07c1b98120dfe20fbd1c21c3f3b885926e66ba2ca881b58ad7359d35b0851b55",
+      "completed": false,
+      "cleanCompleted": true,
+      "motion": {
+        "requestedM": 2.4,
+        "forwardM": 1.3412452666973147,
+        "progressRatio": 0.5588521944572145,
+        "pathM": 1.9878382133893153,
+        "velocityRmseMps": 0.0950023698049293,
+        "falls": 0,
+        "fallsPerM": 0,
+        "lossTick": null,
+        "fallTick": null,
+        "stableTick": null,
+        "stabilizationS": null,
+        "fallRecoveryTick": null,
+        "fallRecoveryS": null
+      }
+    },
+    {
+      "key": "slip-0.2",
+      "first": 101,
+      "peakGapTick": 435,
+      "peakGapRad": 0.14094128130555686,
+      "sixSecond": {
+        "completed": false,
+        "lateralM": -0.23267459464919654
+      },
+      "lateralM": -0.8723772597280107,
+      "original": "bb8f8bd1c981814eeb92a3632366abd3bb69aa3d34f4484b650cb73b88e63f82",
+      "control": "bb8f8bd1c981814eeb92a3632366abd3bb69aa3d34f4484b650cb73b88e63f82",
+      "alternative": "6a4b570cc2367bd7f7f278c460899eb330c1779cc50ad3275b4c964b295fb24c",
+      "completed": false,
+      "cleanCompleted": true,
+      "motion": {
+        "requestedM": 2.4,
+        "forwardM": 0.25551011893145104,
+        "progressRatio": 0.10646254955477127,
+        "pathM": 1.4459613767764075,
+        "velocityRmseMps": 0.1939990819294462,
+        "falls": 0,
+        "fallsPerM": 0,
+        "lossTick": null,
+        "fallTick": null,
+        "stableTick": null,
+        "stabilizationS": null,
+        "fallRecoveryTick": null,
+        "fallRecoveryS": null
+      }
+    },
+    {
+      "key": "slip",
+      "first": 101,
+      "peakGapTick": 535,
+      "peakGapRad": 2.685956762629386,
+      "sixSecond": {
+        "completed": false,
+        "lateralM": -0.41118399859964083
+      },
+      "lateralM": -0.2068364860979178,
+      "original": "d578ed84d873eca41ab322b326cf67746e78c023e4db553e8167ebac15577a83",
+      "control": "d578ed84d873eca41ab322b326cf67746e78c023e4db553e8167ebac15577a83",
+      "alternative": "1cb5a6e58d601ba1f49d5d707e9cb5afebb3c49a22c7788992cb35effcc9e863",
+      "completed": false,
+      "cleanCompleted": true,
+      "motion": {
+        "requestedM": 2.4,
+        "forwardM": 0.1597817505219573,
+        "progressRatio": 0.06657572938414888,
+        "pathM": 2.9314599323572774,
+        "velocityRmseMps": 0.2871395182839603,
+        "falls": 1,
+        "fallsPerM": 0.34112695485347094,
+        "lossTick": 137,
+        "fallTick": 215,
+        "stableTick": null,
+        "stabilizationS": null,
+        "fallRecoveryTick": null,
+        "fallRecoveryS": null
+      }
+    },
+    {
+      "key": "delay-2",
+      "first": 102,
+      "peakGapTick": 474,
+      "peakGapRad": 0.08973330857696028,
+      "sixSecond": {
+        "completed": false,
+        "lateralM": 0.2819408085377429
+      },
+      "lateralM": 0.7973814525661831,
+      "original": "3e69067ba5330a0a874998faab3a2910f1ba263156298e3ff57373a04f5ddf15",
+      "control": "3e69067ba5330a0a874998faab3a2910f1ba263156298e3ff57373a04f5ddf15",
+      "alternative": "79a6cce368b2fa28e47b4d79cd1a76a24e4d5d4312119fa20bbbb397ed49a1d8",
+      "completed": false,
+      "cleanCompleted": true,
+      "motion": {
+        "requestedM": 2.4,
+        "forwardM": 0.23121598999420848,
+        "progressRatio": 0.0963399958309202,
+        "pathM": 2.3020799719351666,
+        "velocityRmseMps": 0.23971274416596552,
+        "falls": 0,
+        "fallsPerM": 0,
+        "lossTick": null,
+        "fallTick": null,
+        "stableTick": null,
+        "stabilizationS": null,
+        "fallRecoveryTick": null,
+        "fallRecoveryS": null
+      }
+    },
+    {
+      "key": "delay-4",
+      "first": 102,
+      "peakGapTick": 156,
+      "peakGapRad": 1.9925286004553067,
+      "sixSecond": {
+        "completed": false,
+        "lateralM": -0.1572081620402701
+      },
+      "lateralM": 0.4735426733251409,
+      "original": "484a376dae827c794c05399ad11255a09cd1d715f7e0c9507091a92679bb0f1b",
+      "control": "484a376dae827c794c05399ad11255a09cd1d715f7e0c9507091a92679bb0f1b",
+      "alternative": "78f80817dc4e3742988a4d166848ab5a4d23b243a043705b587e68099edff28a",
+      "completed": false,
+      "cleanCompleted": true,
+      "motion": {
+        "requestedM": 2.4,
+        "forwardM": 0.8498630555211767,
+        "progressRatio": 0.35410960646715695,
+        "pathM": 3.676569712162758,
+        "velocityRmseMps": 0.26048066472806297,
+        "falls": 1,
+        "fallsPerM": 0.27199266661307114,
+        "lossTick": 128,
+        "fallTick": 139,
+        "stableTick": null,
+        "stabilizationS": null,
+        "fallRecoveryTick": null,
+        "fallRecoveryS": null
+      }
+    },
+    {
+      "key": "delay-6",
+      "first": 102,
+      "peakGapTick": 565,
+      "peakGapRad": 2.9443481884412126,
+      "sixSecond": {
+        "completed": false,
+        "lateralM": 0.14113789408215083
+      },
+      "lateralM": 0.01826805668074922,
+      "original": "2a07f6bf3576b218e9976009f8a1a70e093d82d643f894b0a328a337a6740675",
+      "control": "2a07f6bf3576b218e9976009f8a1a70e093d82d643f894b0a328a337a6740675",
+      "alternative": "6dc6caab3a25ebfbc6cfe35430221e334385ff85fc515dc1aaff0dfd9dd46c83",
+      "completed": false,
+      "cleanCompleted": true,
+      "motion": {
+        "requestedM": 2.4,
+        "forwardM": -0.20481197222101652,
+        "progressRatio": -0.08533832175875689,
+        "pathM": 3.4750797657224806,
+        "velocityRmseMps": 0.33798120530148074,
+        "falls": 1,
+        "fallsPerM": 0.2877631788092486,
+        "lossTick": 123,
+        "fallTick": 129,
+        "stableTick": null,
+        "stabilizationS": null,
+        "fallRecoveryTick": null,
+        "fallRecoveryS": null
+      }
+    },
+    {
+      "key": "delay",
+      "first": 102,
+      "peakGapTick": 170,
+      "peakGapRad": 2.2440389301541837,
+      "sixSecond": {
+        "completed": false,
+        "lateralM": -0.1304221639696711
+      },
+      "lateralM": 0.5418983117604559,
+      "original": "02944561d16ca0e0318326942853b00276c32e1e9604dc5a663f29ddd5be43f8",
+      "control": "02944561d16ca0e0318326942853b00276c32e1e9604dc5a663f29ddd5be43f8",
+      "alternative": "1cb5a6e58d601ba1f49d5d707e9cb5afebb3c49a22c7788992cb35effcc9e863",
+      "completed": false,
+      "cleanCompleted": true,
+      "motion": {
+        "requestedM": 2.4,
+        "forwardM": 0.34112856235768957,
+        "progressRatio": 0.14213690098237067,
+        "pathM": 3.492726981054662,
+        "velocityRmseMps": 0.2798250391512597,
+        "falls": 1,
+        "fallsPerM": 0.28630923786033813,
+        "lossTick": 116,
+        "fallTick": 129,
+        "stableTick": null,
+        "stabilizationS": null,
+        "fallRecoveryTick": null,
+        "fallRecoveryS": null
+      }
+    }
+  ]
+}

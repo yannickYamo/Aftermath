@@ -1,0 +1,14 @@
+{
+  "mujoco.js": [
+    "https://raw.githubusercontent.com/craigm26/duckbench/f0d50359d8dbcc766996be3373422bd2d21eaf48/site/vendor/mujoco.js",
+    "e583772f6b17400becf9d48622245fd06c29e52ec0135df7ba4db31646720c2e"
+  ],
+  "mujoco.wasm": [
+    "https://raw.githubusercontent.com/craigm26/duckbench/f0d50359d8dbcc766996be3373422bd2d21eaf48/site/vendor/mujoco.wasm",
+    "ca22a3c3338c13bcfdbf8d9d19ebe698ac9bcab51af7cbab3d9cf57636998ea1"
+  ],
+  "velstand.onnx": [
+    "https://raw.githubusercontent.com/kissqy/Microduck-kissqy/f8a936a0ca6c0ebe734022466b82b7d456900658/microduck-hd1910/firmware/verification/official-reference/hf-policies-current-velstand.onnx",
+    "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a"
+  ]
+}

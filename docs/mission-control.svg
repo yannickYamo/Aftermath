@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="t d" font-family="DejaVu Sans Mono,monospace">
+<title id="t">Automatic rollback · Combined at 1.38 s</title>
+<desc id="d">Simulated top view. Current finished 7 and Update finished 11 of 20. Mission 8. Current Finished. Update Missed.</desc>
+<rect width="1200" height="680" fill="#101619"/>
+<g transform="translate(38 23)"><g fill="#ffce45">
+    <path d="M0 35 17 5h9L9 35Z"/>
+    <path d="M14 35 31 5h9L23 35Z"/>
+    <path fill="#78dbcb" d="m32 25 5-9 11 19H38Z"/>
+  </g></g>
+<text x="104" y="48" font-size="18" fill="#f2f1e8" font-family="DejaVu Sans,sans-serif" font-weight="bold">AFTERMATH   /   MISSION CONTROL</text>
+<text x="830" y="47" font-size="16" fill="#78dbcb">MICRODUCK     /     SIMULATION</text>
+<path d="M40 78L1160 78" stroke="#405054" stroke-width="1"/>
+<text x="42" y="129" font-size="38" fill="#f2f1e8" font-family="DejaVu Sans,sans-serif" font-weight="bold">Automatic rollback</text>
+<text x="830" y="120" font-size="18" fill="#ffce45">20 OF 80 MISSIONS (25%)</text>
+<rect x="40" y="155" width="754" height="428" fill="#161f22"/>
+<rect x="474.79" y="192.32" width="319.21" height="347.35999999999996" fill="#203a33"/>
+<path d="M84 155L84 583" stroke="#334144" stroke-width="1"/><path d="M170.84 155L170.84 583" stroke="#334144" stroke-width="1"/><path d="M257.68 155L257.68 583" stroke="#334144" stroke-width="1"/><path d="M344.53 155L344.53 583" stroke="#334144" stroke-width="1"/><path d="M431.37 155L431.37 583" stroke="#334144" stroke-width="1"/><path d="M518.21 155L518.21 583" stroke="#334144" stroke-width="1"/><path d="M605.05 155L605.05 583" stroke="#334144" stroke-width="1"/><path d="M691.89 155L691.89 583" stroke="#334144" stroke-width="1"/><path d="M778.74 155L778.74 583" stroke="#334144" stroke-width="1"/>
+<path d="M40 539.68L794 539.68" stroke="#334144" stroke-width="1"/><path d="M40 452.84L794 452.84" stroke="#334144" stroke-width="1"/><path d="M40 366L794 366" stroke="#334144" stroke-width="1"/><path d="M40 279.16L794 279.16" stroke="#334144" stroke-width="1"/><path d="M40 192.32L794 192.32" stroke="#334144" stroke-width="1"/>
+<path d="M40 366L794 366" stroke="#65797b" stroke-width="1"/>
+<path d="M794 192.32H474.79V539.68H794" fill="none" stroke="#9ac6ad" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="484.79" y="216.32" font-size="14" fill="#c1deca">FINISH ZONE</text>
+<text x="57" y="181" font-size="14" fill="#abb9b9">TOP VIEW   /   FORWARD →</text>
+<path d="M60 555L146.84 555" stroke="#abb9b9" stroke-width="3"/>
+<text x="60" y="543" font-size="14" fill="#abb9b9">10 cm</text>
+<polyline points="84,366 87.47,366 92.68,364.26 95.29,365.13 103.11,378.16 109.18,373.82 117.87,358.18 130.89,358.18 141.32,372.08 149.13,370.34 156.95,354.71 169.11,353.84 180.39,367.74 188.21,366 196.03,349.5 202.97,336.47 198.63,333 189.95,341.68 189.08,350.37 206.45,346.89 219.47,343.42 216.87,359.05 222.08,369.47 239.45,360.79 256.82,355.58 257.68,368.61 256.82,383.37 268.11,382.5 289.82,376.42 294.16,386.84 293.29,405.08 301.97,405.95 324.55,396.39 333.24,404.21 329.76,423.32 334.11,425.05 355.82,415.5 368.84,418.11 368.84,436.34 370.58,446.76 387.95,439.82 404.45,437.21 404.45,451.97 405.32,465 420.08,458.05 440.05,452.84 443.53,466.74 444.39,481.5 455.68,478.03 478.26,470.21 485.21,481.5 485.21,499.74 492.16,498.87 515.61,489.32 526.03,495.39 526.89,516.24 532.11,520.58 552.08,507.55 565.97,507.55 568.58,524.92 572.05,534.47" fill="none" stroke="#78dbcb" stroke-width="4" stroke-dasharray="9 5" stroke-linejoin="round"/>
+      <g transform="translate(572.29 534.9)" fill="#78dbcb" stroke="#101619" stroke-width="2"><rect x="-6" y="-6" width="12" height="12"/></g><polyline points="84,366 87.47,366 92.68,364.26 94.42,365.13 102.24,378.16 109.18,373.82 117,357.32 130.03,358.18 139.58,372.95 146.53,370.34 155.21,354.71 166.5,356.45 176.05,369.47 183.87,365.13 192.55,349.5 199.5,339.08 196.03,341.68 195.16,354.71 206.45,363.39 229.89,355.58 240.32,353.84 235.11,366.87 237.71,376.42 256.82,371.21 272.45,372.95 271.58,391.18 274.18,400.74 289.82,393.79 309.79,392.05 312.39,408.55 314.13,424.18 324.55,420.71 346.26,416.37 351.47,429.39 350.61,447.63 360.16,446.76 382.74,442.42 390.55,453.71 389.68,471.08 400.97,466.74 422.68,458.05 431.37,467.61 432.24,489.32 436.58,491.92 455.68,481.5 465.24,486.71 466.97,507.55 474.79,511.89 495.63,500.61 508.66,503.21 509.53,523.18 511.26,531 526.89,524.05 544.26,519.71 548.61,533.61 551.21,548.37 562.5,543.16 580.74,535.34 585.08,547.5 586.82,564 596.37,560.53" fill="none" stroke="#ffce45" stroke-width="4"  stroke-linejoin="round"/>
+      <g transform="translate(596.29 560.76)" fill="#ffce45" stroke="#101619" stroke-width="2"><circle r="7"/></g>
+<text x="830" y="180" font-size="15" fill="#abb9b9">COMPLETIONS   /   MODERATE</text>
+<text x="830" y="232" font-size="46" fill="#f2f1e8" font-family="DejaVu Sans,sans-serif" font-weight="bold">7 → 11</text>
+<text x="830" y="268" font-size="18" fill="#f2f1e8">5 gained   /   1 lost</text>
+<path d="M830 302L1160 302" stroke="#405054" stroke-width="1"/>
+<text x="830" y="338" font-size="16" fill="#abb9b9">MISSION 08   /   LOST MISSION</text>
+<text x="830" y="378" font-size="24" fill="#f2f1e8" font-family="DejaVu Sans,sans-serif" font-weight="bold">Combined · 1.38 s</text>
+<text x="830" y="425" font-size="15" fill="#abb9b9">OFF CENTER AT 6 s</text>
+<text x="830" y="463" font-size="17" fill="#78dbcb">■ Current 19.4 cm · Finished</text><text x="830" y="499" font-size="17" fill="#ffce45">● Update  22.4 cm · Missed</text>
+<text x="830" y="563" font-size="16" fill="#abb9b9">LIMIT   /   UNDER 20 cm</text>
+<path d="M40 611L1160 611" stroke="#405054" stroke-width="1"/>
+<text x="42" y="650" font-size="16" fill="#abb9b9">Paired from reset · 10 Hz map · 50 Hz scores</text>
+<text x="763" y="650" font-size="15" fill="#abb9b9">SHA-256   a9ad38af91b4 / 1d08e3fd74be</text>
+</svg>

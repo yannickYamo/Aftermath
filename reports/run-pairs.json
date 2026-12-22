@@ -1,0 +1,208 @@
+{
+  "scope": "One simulated onset per condition. 50 Hz, 2.00 s onset, 4.00 s follow-up. No statistical or hardware inference.",
+  "pairs": [
+    {
+      "event": {
+        "kind": "push",
+        "forceN": 8,
+        "at": 100
+      },
+      "end": 300,
+      "fell": false,
+      "fallTick": null,
+      "peakDeg": 26.642338800756146,
+      "lateralCm": 24.58590795289239,
+      "forwardCm": 1.5912623232766063,
+      "traceHash": "7a6bd8d25f4174d5fbf2016f90aac3f3a84c28adf059f99e05d3aca9aeba9b5f",
+      "first": 101,
+      "controlHash": "7a6bd8d25f4174d5fbf2016f90aac3f3a84c28adf059f99e05d3aca9aeba9b5f",
+      "without": {
+        "end": 300,
+        "fell": false,
+        "fallTick": null,
+        "peakDeg": 3.001497431355548,
+        "lateralCm": 1.575919727601522,
+        "forwardCm": 65.06982827067331,
+        "traceHash": "039fb078ad86d685ea06d1f6d1184ab68c67ae42d22ba9c8b4412bf867f32850"
+      }
+    },
+    {
+      "event": {
+        "kind": "slip",
+        "friction": 0.05,
+        "at": 100
+      },
+      "end": 300,
+      "fell": true,
+      "fallTick": 215,
+      "peakDeg": 151.6395865992782,
+      "lateralCm": 41.118399859964086,
+      "forwardCm": -36.1523399656147,
+      "traceHash": "fc5ed652365eada53e6c196bab5834864804101bcbaa7f7401c61fbd02d88e7b",
+      "first": 101,
+      "controlHash": "fc5ed652365eada53e6c196bab5834864804101bcbaa7f7401c61fbd02d88e7b",
+      "without": {
+        "end": 300,
+        "fell": false,
+        "fallTick": null,
+        "peakDeg": 3.001497431355548,
+        "lateralCm": 1.575919727601522,
+        "forwardCm": 65.06982827067331,
+        "traceHash": "54cc0afb1bf769720ccb0b891f164eef763f90ec9d3bcaa0769d3c1049100929"
+      }
+    },
+    {
+      "event": {
+        "kind": "sticky",
+        "adhesionN": 0.5,
+        "at": 100
+      },
+      "end": 300,
+      "fell": false,
+      "fallTick": null,
+      "peakDeg": 3.1812963685637694,
+      "lateralCm": 2.229099219086765,
+      "forwardCm": 64.72642093544562,
+      "traceHash": "fececb948ec0ecfda0029a6df15ce83012473cd6c192bc5aa81a6a3bc5ea3de6",
+      "first": 101,
+      "controlHash": "fececb948ec0ecfda0029a6df15ce83012473cd6c192bc5aa81a6a3bc5ea3de6",
+      "without": {
+        "end": 300,
+        "fell": false,
+        "fallTick": null,
+        "peakDeg": 3.001497431355548,
+        "lateralCm": 1.575919727601522,
+        "forwardCm": 65.06982827067331,
+        "traceHash": "53a0022641f952d7e0c66bb10cdf3e0d9eb7a32ba39283fc36b0f349d6514be6"
+      }
+    },
+    {
+      "event": {
+        "kind": "sticky",
+        "adhesionN": 4,
+        "at": 100
+      },
+      "end": 300,
+      "fell": false,
+      "fallTick": null,
+      "peakDeg": 2.830587581746478,
+      "lateralCm": 21.40174240111491,
+      "forwardCm": 64.69705248351019,
+      "traceHash": "09aea9cd265f2d60ec7fd5b4cf37a26b9f8d9dd85d9d0718b0916f3f43dbc662",
+      "first": 101,
+      "controlHash": "09aea9cd265f2d60ec7fd5b4cf37a26b9f8d9dd85d9d0718b0916f3f43dbc662",
+      "without": {
+        "end": 300,
+        "fell": false,
+        "fallTick": null,
+        "peakDeg": 3.001497431355548,
+        "lateralCm": 1.575919727601522,
+        "forwardCm": 65.06982827067331,
+        "traceHash": "884f8e92c54ef49bd6642eda34bba14135fbe7253957552eea402f2b2273246f"
+      }
+    },
+    {
+      "event": {
+        "kind": "sticky",
+        "adhesionN": 8,
+        "at": 100
+      },
+      "end": 300,
+      "fell": true,
+      "fallTick": 266,
+      "peakDeg": 154.3699933778084,
+      "lateralCm": 29.445081618321662,
+      "forwardCm": 60.85898776959772,
+      "traceHash": "26f1b4732adfe1611077d92689b79aeb64d9c3e9ecef102b26b334ca385458cd",
+      "first": 101,
+      "controlHash": "26f1b4732adfe1611077d92689b79aeb64d9c3e9ecef102b26b334ca385458cd",
+      "without": {
+        "end": 300,
+        "fell": false,
+        "fallTick": null,
+        "peakDeg": 3.001497431355548,
+        "lateralCm": 1.575919727601522,
+        "forwardCm": 65.06982827067331,
+        "traceHash": "d26f48d86de5080a69da026ef326326841547434232b62420d941211ed8aa9b2"
+      }
+    },
+    {
+      "event": {
+        "kind": "platform",
+        "yMm": 40,
+        "zMm": 15,
+        "at": 100
+      },
+      "end": 300,
+      "fell": false,
+      "fallTick": null,
+      "peakDeg": 3.781801721522688,
+      "lateralCm": 6.396429430867127,
+      "forwardCm": 62.29591708135304,
+      "traceHash": "2e3e957b3eaa3beed834df42d9828dffaa9c9e93dc7af43531cf8004361f2872",
+      "first": 101,
+      "controlHash": "2e3e957b3eaa3beed834df42d9828dffaa9c9e93dc7af43531cf8004361f2872",
+      "without": {
+        "end": 300,
+        "fell": false,
+        "fallTick": null,
+        "peakDeg": 3.001497431355548,
+        "lateralCm": 1.575919727601522,
+        "forwardCm": 65.06982827067331,
+        "traceHash": "7134f2fce5afa38f4853c6ee6a4fc4939e7a415c00a72d2585efed5517f6eda3"
+      }
+    },
+    {
+      "event": {
+        "kind": "platform",
+        "yMm": -60,
+        "zMm": 0,
+        "at": 100
+      },
+      "end": 300,
+      "fell": false,
+      "fallTick": null,
+      "peakDeg": 8.480644031861399,
+      "lateralCm": 8.14345595807384,
+      "forwardCm": 67.10324271862089,
+      "traceHash": "f92182cf96f15a20bd1f95b478a573a7f8c10da7e736feaa9a50db698e8926af",
+      "first": 101,
+      "controlHash": "f92182cf96f15a20bd1f95b478a573a7f8c10da7e736feaa9a50db698e8926af",
+      "without": {
+        "end": 300,
+        "fell": false,
+        "fallTick": null,
+        "peakDeg": 3.001497431355548,
+        "lateralCm": 1.575919727601522,
+        "forwardCm": 65.06982827067331,
+        "traceHash": "2955cdc135257cdc6a8ec27d76f5ee64a79b88dc7c09006283cce25445c0c05d"
+      }
+    },
+    {
+      "event": {
+        "kind": "platform",
+        "yMm": 0,
+        "zMm": -30,
+        "at": 100
+      },
+      "end": 300,
+      "fell": false,
+      "fallTick": null,
+      "peakDeg": 3.114497432219607,
+      "lateralCm": 5.800364296264531,
+      "forwardCm": 64.6769507508725,
+      "traceHash": "ec0689cdbae46e103f8772ed006cd703353db993bf2a2641758f7ad10b551ef7",
+      "first": 101,
+      "controlHash": "ec0689cdbae46e103f8772ed006cd703353db993bf2a2641758f7ad10b551ef7",
+      "without": {
+        "end": 300,
+        "fell": false,
+        "fallTick": null,
+        "peakDeg": 3.001497431355548,
+        "lateralCm": 1.575919727601522,
+        "forwardCm": 65.06982827067331,
+        "traceHash": "3348419e534e37c90e3ce83173f2ed112d5ba922d4b412878a12be13bca0aeaf"
+      }
+    }
+  ]
+}

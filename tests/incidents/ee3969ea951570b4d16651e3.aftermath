@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "runtime": {
+    "robot": "1e79c29c97d8b38aee9eefde77a545860ba7658e",
+    "physics": "ca22a3c3338c13bcfdbf8d9d19ebe698ac9bcab51af7cbab3d9cf57636998ea1",
+    "policy": "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a",
+    "hz": 50
+  },
+  "recipe": {
+    "kind": "compound",
+    "input": {
+      "events": [
+        {
+          "kind": "push",
+          "forceN": 8
+        },
+        {
+          "kind": "sticky",
+          "adhesionN": 4
+        },
+        {
+          "kind": "slip",
+          "friction": 0.05
+        },
+        {
+          "kind": "delay",
+          "lagTicks": 8
+        }
+      ],
+      "remove": "push"
+    },
+    "branch": true
+  },
+  "evidence": {
+    "original": {
+      "hash": "74f64c96c8cfb3112413d7349cedc52ba9116bbf34d2fe3fb983f71461b03ab2",
+      "fall": 129,
+      "forwardM": 0.7656938420779406,
+      "lateralM": 0.5891269265958146,
+      "completed": false
+    },
+    "repeat": "74f64c96c8cfb3112413d7349cedc52ba9116bbf34d2fe3fb983f71461b03ab2",
+    "without": {
+      "hash": "41b84072394c83fdb8209c28c526c141e968b6ac248ddb2d93d3fdb95a3f07c2",
+      "fall": 145,
+      "forwardM": 0.6276171868142916,
+      "lateralM": -0.23982220999168596,
+      "completed": false
+    },
+    "first": 101
+  }
+}

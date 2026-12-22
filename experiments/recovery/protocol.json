@@ -1,0 +1,89 @@
+{
+  "version": 2,
+  "scheduleSeed": 40691,
+  "searchSeed": 59051,
+  "bootstrapSeed": 13373,
+  "train": [
+    78,
+    92,
+    114,
+    82
+  ],
+  "validation": [
+    118,
+    126,
+    88,
+    72,
+    77
+  ],
+  "locked": [
+    98,
+    132,
+    73,
+    106,
+    74,
+    67,
+    124,
+    129,
+    93,
+    116,
+    69,
+    130,
+    137,
+    135,
+    95,
+    120,
+    85,
+    89,
+    119,
+    131
+  ],
+  "conditions": {
+    "clean": {},
+    "push": {
+      "forceN": 3
+    },
+    "slip": {
+      "friction": 0.25
+    },
+    "delay": {
+      "lagTicks": 2
+    },
+    "combined": {
+      "forceN": 2,
+      "friction": 0.5,
+      "lagTicks": 1
+    }
+  },
+  "controls": {
+    "base": null,
+    "rule": [
+      1.15,
+      2,
+      0.04
+    ],
+    "prior": [
+      1.1441164031159132,
+      0.5562254318967461,
+      0.09243899468332528
+    ]
+  },
+  "bounds": [
+    [
+      1,
+      1.35
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      0.12
+    ]
+  ],
+  "initial": 8,
+  "elite": 3,
+  "refine": 6,
+  "finalists": 3
+}

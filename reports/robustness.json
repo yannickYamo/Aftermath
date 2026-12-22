@@ -1,0 +1,2792 @@
+{
+  "weights": [
+    1.1441164031159132,
+    0.5562254318967461,
+    0.09243899468332528
+  ],
+  "rule": [
+    1.15,
+    2,
+    0.04
+  ],
+  "recommendation": "Hold",
+  "cells": [
+    {
+      "scenario": "clean",
+      "policy": "base",
+      "n": 1,
+      "success": 1,
+      "at": 100,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.6506982827067331,
+      "low": 0,
+      "high": 1
+    },
+    {
+      "scenario": "clean",
+      "policy": "rule",
+      "n": 1,
+      "success": 1,
+      "at": 100,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.6506982827067331,
+      "low": 0,
+      "high": 1
+    },
+    {
+      "scenario": "clean",
+      "policy": "learned",
+      "n": 1,
+      "success": 1,
+      "at": 100,
+      "wins": 0,
+      "losses": 0,
+      "falls": 0,
+      "meanX": 0.6465612537756261,
+      "low": 0,
+      "high": 1
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "n": 20,
+      "success": 0,
+      "at": 136,
+      "wins": 0,
+      "losses": 0,
+      "falls": 11,
+      "meanX": 0.13492613820472907,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "n": 20,
+      "success": 0,
+      "at": 138,
+      "wins": 0,
+      "losses": 0,
+      "falls": 9,
+      "meanX": 0.0947749565146,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "n": 20,
+      "success": 0,
+      "at": 96,
+      "wins": 0,
+      "losses": 0,
+      "falls": 10,
+      "meanX": 0.15736596423682042,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "n": 20,
+      "success": 1,
+      "at": 133,
+      "wins": 0,
+      "losses": 0,
+      "falls": 16,
+      "meanX": 0.11494531377798112,
+      "low": 0.008881219432873143,
+      "high": 0.23613589351256678
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "n": 20,
+      "success": 1,
+      "at": 80,
+      "wins": 1,
+      "losses": 1,
+      "falls": 10,
+      "meanX": 0.014641886377333737,
+      "low": 0.008881219432873143,
+      "high": 0.23613589351256678
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "n": 20,
+      "success": 0,
+      "at": 96,
+      "wins": 0,
+      "losses": 1,
+      "falls": 11,
+      "meanX": 0.15150019217211225,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "n": 20,
+      "success": 0,
+      "at": 99,
+      "wins": 0,
+      "losses": 0,
+      "falls": 19,
+      "meanX": 0.44865735429219306,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "n": 20,
+      "success": 0,
+      "at": 91,
+      "wins": 0,
+      "losses": 0,
+      "falls": 20,
+      "meanX": 0.45447174376893223,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "n": 20,
+      "success": 0,
+      "at": 112,
+      "wins": 0,
+      "losses": 0,
+      "falls": 19,
+      "meanX": 0.3631104840011594,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "n": 20,
+      "success": 0,
+      "at": 87,
+      "wins": 0,
+      "losses": 0,
+      "falls": 20,
+      "meanX": 0.2676331148185812,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "n": 20,
+      "success": 0,
+      "at": 110,
+      "wins": 0,
+      "losses": 0,
+      "falls": 20,
+      "meanX": 0.18927575053555404,
+      "low": 0,
+      "high": 0.1611301254949332
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "n": 20,
+      "success": 0,
+      "at": 96,
+      "wins": 0,
+      "losses": 0,
+      "falls": 20,
+      "meanX": 0.2849296201171606,
+      "low": 0,
+      "high": 0.1611301254949332
+    }
+  ],
+  "totals": [
+    {
+      "policy": "base",
+      "n": 81,
+      "success": 2,
+      "worst": 0
+    },
+    {
+      "policy": "rule",
+      "n": 81,
+      "success": 2,
+      "worst": 0
+    },
+    {
+      "policy": "learned",
+      "n": 81,
+      "success": 1,
+      "worst": 0
+    }
+  ],
+  "hashes": {
+    "frontend/runtime.js": "7d6cfe0d282a1a16afdb121b0f9d51a7f198ee5638dad3c58a5ed1276f95b959",
+    "frontend/contract.js": "553dc5d775578e00e53451644914df1d325108ebde8decbfe3950a30d0a9b6e9",
+    "frontend/replay.js": "6870981fcbd8415331faba5a934971c750a3d1f8d2c0668af11744889d820413",
+    "frontend/velstand.js": "a6de2da1733b3de036a434b031189f55c0104cf5a27ab18fb6d10a927c5cd6b1",
+    "backend/assets.lock.json": "0448fa178c58679c19669c195713615f7e2f60b3aa79b71cee12597907815623",
+    "backend/runtime.lock.json": "7cafa91988d4342558bb08ae9fce4d5af45ba679b9ac0e915a654a03f5ffea48",
+    "experiments/local.js": "75450cfe9996a9629a9ab59c177ee7bcbd9b3d97f00e57e9d9d57ad0a65d22bb",
+    "experiments/evaluate.js": "d1bd46b706618fcc4cc526f09af80139edc0cba299bc6da89d310ab92c2154d8"
+  },
+  "node": "v22.22.0",
+  "searchSeed": 16813,
+  "scheduleSeed": 8279,
+  "split": {
+    "train": [
+      121,
+      111
+    ],
+    "validation": [
+      102,
+      125
+    ],
+    "locked": [
+      91,
+      140,
+      87,
+      90,
+      133,
+      109,
+      107,
+      80,
+      71,
+      104,
+      136,
+      138,
+      94,
+      83,
+      110,
+      96,
+      112,
+      128,
+      79,
+      99
+    ]
+  },
+  "train": [
+    {
+      "weights": [
+        1.1441164031159132,
+        0.5562254318967461,
+        0.09243899468332528
+      ],
+      "reward": 0.010504467028548736
+    },
+    {
+      "weights": [
+        1.1745459320954978,
+        3.3792220054194333,
+        0.10358528019860387
+      ],
+      "reward": -0.0077720565362291594
+    },
+    {
+      "weights": [
+        1.1148835469270124,
+        0.29025436453521253,
+        0.10771199597977102
+      ],
+      "reward": -0.09376041783771806
+    },
+    {
+      "weights": [
+        1.110804887348786,
+        3.8791283981874587,
+        0.06423794612288475
+      ],
+      "reward": -0.10328783667942566
+    },
+    {
+      "weights": [
+        1.1389958787010983,
+        1.3442044991999864,
+        0.058149082465097306
+      ],
+      "reward": -0.12609059018811644
+    },
+    {
+      "weights": [
+        1.2921268446138128,
+        2.9580159828066828,
+        0.10494159554131328
+      ],
+      "reward": -0.21579215463043447
+    },
+    {
+      "weights": [
+        1.225596079044044,
+        1.323882389627397,
+        0.09836599303409457
+      ],
+      "reward": -0.2208939884098395
+    },
+    {
+      "weights": [
+        1.0072080825222656,
+        2.9250768803060057,
+        0.10615389735437929
+      ],
+      "reward": -0.30334826412843985
+    }
+  ],
+  "validation": [
+    {
+      "weights": [
+        1.1441164031159132,
+        0.5562254318967461,
+        0.09243899468332528
+      ],
+      "reward": -0.07350647647013882
+    },
+    {
+      "weights": [
+        1.1745459320954978,
+        3.3792220054194333,
+        0.10358528019860387
+      ],
+      "reward": -0.29063784201224524
+    }
+  ],
+  "trials": [
+    {
+      "scenario": "clean",
+      "policy": "base",
+      "at": 100,
+      "x": 0.6506982827067331,
+      "y": 0.01575919727601522,
+      "fallAt": null,
+      "success": true,
+      "reward": 0.6130942902120958
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 91,
+      "x": -0.389560999272057,
+      "y": 0.3551403224255046,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.6290848748578479
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 140,
+      "x": 0.23823640126614423,
+      "y": 0.10446404235019456,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.13916064639923736
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 87,
+      "x": 0.22147284214091484,
+      "y": 0.395154211425752,
+      "fallAt": 107,
+      "success": false,
+      "reward": -0.1902887145954958
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 90,
+      "x": 0.4074292331741065,
+      "y": 0.421308541737847,
+      "fallAt": 123,
+      "success": false,
+      "reward": 0.051051139205388035
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 133,
+      "x": 0.2636433087871135,
+      "y": 0.053820110564103456,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.1796850554830216
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 109,
+      "x": 0.25376878158957206,
+      "y": 0.7905007617409279,
+      "fallAt": 136,
+      "success": false,
+      "reward": -0.3288474159625666
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 107,
+      "x": 0.25355160386256215,
+      "y": 0.629703504284017,
+      "fallAt": 128,
+      "success": false,
+      "reward": -0.3728883390875131
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 80,
+      "x": -0.06320455020989206,
+      "y": 0.0582285496286885,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.13868986002822392
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 71,
+      "x": 0.4600067322915142,
+      "y": 0.40995794155155474,
+      "fallAt": 97,
+      "success": false,
+      "reward": 0.00020843711472318116
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 104,
+      "x": 0.1997182592057309,
+      "y": 0.310257123105323,
+      "fallAt": 132,
+      "success": false,
+      "reward": -0.1629966875467676
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 136,
+      "x": 0.19298434132526707,
+      "y": 0.2094390350640801,
+      "fallAt": 162,
+      "success": false,
+      "reward": -0.042686107747543875
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 138,
+      "x": 0.13917426331355492,
+      "y": 0.25486839120756033,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.040406626997228
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 94,
+      "x": 0.10073108419717022,
+      "y": -0.049344825967833995,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.021138277344183956
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 83,
+      "x": 0.09929141611828832,
+      "y": -0.06792980584538535,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.01832562037565874
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 110,
+      "x": -0.05568663932972678,
+      "y": 0.2841255043790011,
+      "fallAt": 159,
+      "success": false,
+      "reward": -0.8003977493633577
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 96,
+      "x": 0.26347943030063464,
+      "y": 0.3067527839328285,
+      "fallAt": 127,
+      "success": false,
+      "reward": -0.4476852341135744
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 112,
+      "x": -0.29537520953051116,
+      "y": 0.2638036804060889,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.4749285109495275
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 128,
+      "x": 0.4060543365800803,
+      "y": 0.6431462921887335,
+      "fallAt": 153,
+      "success": false,
+      "reward": -0.11689232027297553
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 79,
+      "x": -0.1209024014295272,
+      "y": 0.36610700922721195,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.3621121188078599
+    },
+    {
+      "scenario": "push",
+      "policy": "base",
+      "at": 99,
+      "x": 0.12371052971364137,
+      "y": 0.13874817757226177,
+      "fallAt": 124,
+      "success": false,
+      "reward": -0.2047605570491366
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 91,
+      "x": -0.02985141026875591,
+      "y": -0.0012470102712828213,
+      "fallAt": 173,
+      "success": false,
+      "reward": -0.8302773627011467
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 140,
+      "x": -0.005031876454850929,
+      "y": 0.27194630373779693,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.3397439307771264
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 87,
+      "x": -0.485116306314916,
+      "y": 0.3109550870914915,
+      "fallAt": 153,
+      "success": false,
+      "reward": -1.2618827046380723
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 90,
+      "x": -0.1609255888004247,
+      "y": 0.252456384785409,
+      "fallAt": 251,
+      "success": false,
+      "reward": -0.5646548752636359
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 133,
+      "x": 0.11137496236928962,
+      "y": 0.24129622793982758,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.28365496687539316
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 109,
+      "x": 0.033841150887656435,
+      "y": 0.35568711062922337,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.3951272043537153
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 107,
+      "x": 0.1810549949963343,
+      "y": 0.48306671884914937,
+      "fallAt": 265,
+      "success": false,
+      "reward": -0.3542276852085841
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 80,
+      "x": 0.3482619069545584,
+      "y": 0.33091190547810506,
+      "fallAt": 262,
+      "success": false,
+      "reward": -0.334831064545035
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 71,
+      "x": 0.5032776465881855,
+      "y": 0.4770736884602226,
+      "fallAt": 255,
+      "success": false,
+      "reward": -0.18445629752366915
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 104,
+      "x": -0.08634061179070966,
+      "y": 0.006191101980722509,
+      "fallAt": 199,
+      "success": false,
+      "reward": -0.48520066803409373
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 136,
+      "x": 0.22807780715908796,
+      "y": -0.6785063074341512,
+      "fallAt": 182,
+      "success": false,
+      "reward": -0.8141779860549482
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 138,
+      "x": 0.45055669816359506,
+      "y": -0.11864577040824395,
+      "fallAt": null,
+      "success": true,
+      "reward": 0.2994281392787546
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 94,
+      "x": 0.3859581752917586,
+      "y": -0.4493325487734446,
+      "fallAt": 242,
+      "success": false,
+      "reward": -0.39674106801971687
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 83,
+      "x": -0.33234342095920827,
+      "y": -0.21300263237975206,
+      "fallAt": 156,
+      "success": false,
+      "reward": -0.955010966161363
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 110,
+      "x": -0.23509827940159594,
+      "y": 0.14168914906750676,
+      "fallAt": 163,
+      "success": false,
+      "reward": -0.8179896680330623
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 96,
+      "x": 0.34596346631421115,
+      "y": -0.19224420262042985,
+      "fallAt": 177,
+      "success": false,
+      "reward": -0.40599912658398774
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 112,
+      "x": 0.8676069301456513,
+      "y": 0.5410745510935043,
+      "fallAt": 184,
+      "success": false,
+      "reward": -0.030190026392553748
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 128,
+      "x": 0.21125073012441314,
+      "y": 0.28672995852675864,
+      "fallAt": 183,
+      "success": false,
+      "reward": -0.27163301147235525
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 79,
+      "x": -0.506435657719873,
+      "y": -0.4884306192182997,
+      "fallAt": 125,
+      "success": false,
+      "reward": -1.64980020388973
+    },
+    {
+      "scenario": "slip",
+      "policy": "base",
+      "at": 99,
+      "x": 0.47282495827521515,
+      "y": -0.9719198023431965,
+      "fallAt": 163,
+      "success": false,
+      "reward": -0.7190402865160261
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 91,
+      "x": 0.24060631671123478,
+      "y": 0.19677878910019958,
+      "fallAt": 120,
+      "success": false,
+      "reward": -0.4890410341426099
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 140,
+      "x": 0.4507234798911825,
+      "y": 0.2715037564548112,
+      "fallAt": 208,
+      "success": false,
+      "reward": -0.2484517670487838
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 87,
+      "x": 0.6176534649706029,
+      "y": 0.07017029973917688,
+      "fallAt": 157,
+      "success": false,
+      "reward": -0.4570218282649726
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 90,
+      "x": 0.5430231220952774,
+      "y": 0.10632084912236307,
+      "fallAt": 158,
+      "success": false,
+      "reward": -0.3010840381781047
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 133,
+      "x": 0.17966351233011704,
+      "y": -0.1538330288884625,
+      "fallAt": 160,
+      "success": false,
+      "reward": -0.48491401047190186
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 109,
+      "x": 0.3506054178206201,
+      "y": -0.2517011079324307,
+      "fallAt": 171,
+      "success": false,
+      "reward": -0.55178696610516
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 107,
+      "x": 0.7180798415982698,
+      "y": 0.1920101747074284,
+      "fallAt": 142,
+      "success": false,
+      "reward": -0.2572845260975555
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 80,
+      "x": 0.05543528367480471,
+      "y": 0.18137924183881524,
+      "fallAt": 117,
+      "success": false,
+      "reward": -0.8650061852176176
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 71,
+      "x": 0.27366338723802647,
+      "y": -0.12824658202353167,
+      "fallAt": 133,
+      "success": false,
+      "reward": -0.42975194723891524
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 104,
+      "x": 0.6066828865346101,
+      "y": 0.15006680449992832,
+      "fallAt": 158,
+      "success": false,
+      "reward": -0.21339268066056594
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 136,
+      "x": 0.47542120108422803,
+      "y": 0.021916444699218416,
+      "fallAt": 205,
+      "success": false,
+      "reward": -0.04300495574608565
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 138,
+      "x": 0.2760470133381153,
+      "y": -0.21192744223322865,
+      "fallAt": 167,
+      "success": false,
+      "reward": -0.5456806093649238
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 94,
+      "x": 0.1463592595277172,
+      "y": -0.5757567801428704,
+      "fallAt": 122,
+      "success": false,
+      "reward": -0.7447710698572245
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 83,
+      "x": 0.887112727927874,
+      "y": -0.41755809334224553,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.25145953103919755
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 110,
+      "x": 0.7812013340114639,
+      "y": 0.08405172655276515,
+      "fallAt": 164,
+      "success": false,
+      "reward": 0.1589027356031517
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 96,
+      "x": 0.8935659143675032,
+      "y": 0.21209156950108668,
+      "fallAt": 147,
+      "success": false,
+      "reward": 0.17141185469825726
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 112,
+      "x": 0.3547681202528054,
+      "y": 0.435057830610484,
+      "fallAt": 141,
+      "success": false,
+      "reward": -0.7598960455339661
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 128,
+      "x": 0.6706486126301607,
+      "y": -0.04875249284993033,
+      "fallAt": 160,
+      "success": false,
+      "reward": 0.1134395804828221
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 79,
+      "x": 0.028277119432812053,
+      "y": 0.03334954639808658,
+      "fallAt": 115,
+      "success": false,
+      "reward": -0.6353945676834782
+    },
+    {
+      "scenario": "delay",
+      "policy": "base",
+      "at": 99,
+      "x": 0.4236090704064378,
+      "y": -0.13934183173372863,
+      "fallAt": 132,
+      "success": false,
+      "reward": -0.2871278945089161
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 91,
+      "x": 0.2791998382813403,
+      "y": 0.7406206973367352,
+      "fallAt": 113,
+      "success": false,
+      "reward": -0.7115149698461698
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 140,
+      "x": 0.46403449151331694,
+      "y": 0.0788008863811605,
+      "fallAt": 172,
+      "success": false,
+      "reward": -0.1674174781355101
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 87,
+      "x": 0.2622179234804841,
+      "y": 0.11818726705438248,
+      "fallAt": 104,
+      "success": false,
+      "reward": -0.5405971120592657
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 90,
+      "x": -0.05220607569257208,
+      "y": 0.7170890826939615,
+      "fallAt": 115,
+      "success": false,
+      "reward": -1.0686361498534318
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 133,
+      "x": 0.4541380614579214,
+      "y": 0.4586686102304028,
+      "fallAt": 157,
+      "success": false,
+      "reward": -0.4297077219347759
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 109,
+      "x": 0.016666380333943596,
+      "y": 0.6611001585452921,
+      "fallAt": 134,
+      "success": false,
+      "reward": -1.2742684289280084
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 107,
+      "x": 0.1567992534509994,
+      "y": 0.9019689794053045,
+      "fallAt": 135,
+      "success": false,
+      "reward": -0.9319464895806573
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 80,
+      "x": 0.5389180587693262,
+      "y": 0.055520909177740746,
+      "fallAt": 111,
+      "success": false,
+      "reward": -0.3154412089910904
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 71,
+      "x": 0.1872201458207038,
+      "y": 0.7545895552034821,
+      "fallAt": 94,
+      "success": false,
+      "reward": -0.9612661430606007
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 104,
+      "x": 0.32611350120935334,
+      "y": 0.5753970155823509,
+      "fallAt": 136,
+      "success": false,
+      "reward": -0.6729509690455888
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 136,
+      "x": 0.41809206435467594,
+      "y": 0.11974460706029402,
+      "fallAt": 151,
+      "success": false,
+      "reward": -0.20358495809924898
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 138,
+      "x": 0.6058171086998786,
+      "y": 0.45078731116486553,
+      "fallAt": 167,
+      "success": false,
+      "reward": -0.2144294777970629
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 94,
+      "x": 0.355697625626999,
+      "y": 0.40882772917143245,
+      "fallAt": 117,
+      "success": false,
+      "reward": -0.5060028421478917
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 83,
+      "x": 0.0988952385935447,
+      "y": 0.733358831236787,
+      "fallAt": 113,
+      "success": false,
+      "reward": -1.05881929750328
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 110,
+      "x": 0.07344442434289619,
+      "y": 0.7687179026542278,
+      "fallAt": 132,
+      "success": false,
+      "reward": -0.9802912751167538
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 96,
+      "x": 0.22011969116733693,
+      "y": 0.8140238716662471,
+      "fallAt": 110,
+      "success": false,
+      "reward": -1.0447314344672778
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 112,
+      "x": 0.29078416471191987,
+      "y": 0.5572774605559664,
+      "fallAt": 134,
+      "success": false,
+      "reward": -0.5706836680966535
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 128,
+      "x": -0.2203701599424263,
+      "y": 0.8255166837760873,
+      "fallAt": 153,
+      "success": false,
+      "reward": -1.2633576549150076
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 79,
+      "x": 0.23425912267492746,
+      "y": -0.09522117003572027,
+      "fallAt": 105,
+      "success": false,
+      "reward": -0.7484492449599552
+    },
+    {
+      "scenario": "combined",
+      "policy": "base",
+      "at": 99,
+      "x": 0.6428214375170541,
+      "y": 0.5202882593941263,
+      "fallAt": 131,
+      "success": false,
+      "reward": -0.4639877179223242
+    },
+    {
+      "scenario": "clean",
+      "policy": "rule",
+      "at": 100,
+      "x": 0.6506982827067331,
+      "y": 0.01575919727601522,
+      "fallAt": null,
+      "success": true,
+      "reward": 0.6130942902120958
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 91,
+      "x": -0.4858775658446518,
+      "y": 0.3788087836447546,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.7488229807268357
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 140,
+      "x": 0.22766528073337053,
+      "y": 0.08880008392550509,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.13512284459858437
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 87,
+      "x": 0.21039212898946621,
+      "y": 0.3652378425587728,
+      "fallAt": 106,
+      "success": false,
+      "reward": -0.17503797134619942
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 90,
+      "x": -0.07859453601701101,
+      "y": 0.6349974597062168,
+      "fallAt": 124,
+      "success": false,
+      "reward": -0.5723576372630792
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 133,
+      "x": 0.2691820469692665,
+      "y": 0.05436275929938622,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.18719073630395683
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 109,
+      "x": 0.2599050361715747,
+      "y": 0.7424729303888913,
+      "fallAt": 136,
+      "success": false,
+      "reward": -0.3009849693075424
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 107,
+      "x": 0.261704580293196,
+      "y": 0.34871126960565546,
+      "fallAt": 128,
+      "success": false,
+      "reward": -0.14403488240512038
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 80,
+      "x": -0.0037149418574220342,
+      "y": -0.02165907926194571,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.059637693446628046
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 71,
+      "x": 0.3507408230085406,
+      "y": 0.5108874917872303,
+      "fallAt": 95,
+      "success": false,
+      "reward": -0.2563242440664567
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 104,
+      "x": 0.20974771091677327,
+      "y": 0.1641492673215757,
+      "fallAt": 129,
+      "success": false,
+      "reward": -0.10420297472116899
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 136,
+      "x": 0.378560684413264,
+      "y": 0.28891592781981,
+      "fallAt": 164,
+      "success": false,
+      "reward": -0.027096993890426635
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 138,
+      "x": 0.14110209607268298,
+      "y": 0.24853359143986772,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.031074989894596276
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 94,
+      "x": 0.11234481350714935,
+      "y": 0.009052788271580417,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.051399131396007366
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 83,
+      "x": 0.0023087781812150794,
+      "y": -0.035549251404262704,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.06322581896249485
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 110,
+      "x": -0.3114476197588789,
+      "y": 0.5897629522781244,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.6710632659170918
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 96,
+      "x": 0.10867840251586261,
+      "y": 0.43199342205314867,
+      "fallAt": 127,
+      "success": false,
+      "reward": -0.6524829270413737
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 112,
+      "x": -0.2539639209520288,
+      "y": 0.22134241771922025,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.4133566950369088
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 128,
+      "x": 0.4463106939768697,
+      "y": 0.5819958032196038,
+      "fallAt": 154,
+      "success": false,
+      "reward": -0.025788084891633145
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 79,
+      "x": -0.1024440185262793,
+      "y": 0.35779487979094754,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.33511879309980463
+    },
+    {
+      "scenario": "push",
+      "policy": "rule",
+      "at": 99,
+      "x": 0.15289865749903997,
+      "y": 0.14681138349281161,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.019431757365573205
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 91,
+      "x": 0.5640049757617395,
+      "y": 0.10858777696247955,
+      "fallAt": 231,
+      "success": false,
+      "reward": 0.11976124467065069
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 140,
+      "x": 0.3821852827928379,
+      "y": 0.35818977483172265,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.040402921729414676
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 87,
+      "x": -0.05020074890646747,
+      "y": 0.620266365855035,
+      "fallAt": 266,
+      "success": false,
+      "reward": -0.7391187158969084
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 90,
+      "x": 0.08340331441909288,
+      "y": 0.12076509256428973,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.08470480592509971
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 133,
+      "x": 0.406400176608994,
+      "y": -0.7932048453071892,
+      "fallAt": 204,
+      "success": false,
+      "reward": -0.47565083445041334
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 109,
+      "x": -0.15309532236977952,
+      "y": 0.031717775608895986,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.45481851477158786
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 107,
+      "x": 0.06062343751981122,
+      "y": 0.18610419988205373,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.11873356992182227
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 80,
+      "x": 0.012079283150244698,
+      "y": 0.2077583748123342,
+      "fallAt": 271,
+      "success": false,
+      "reward": -0.3896614147325419
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 71,
+      "x": -0.3775375573402539,
+      "y": 0.1855413733705518,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.8423863328498362
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 104,
+      "x": -0.1359511164929315,
+      "y": 0.198507053009585,
+      "fallAt": 263,
+      "success": false,
+      "reward": -0.47644647980848787
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 136,
+      "x": 0.27761055750988,
+      "y": -0.03922944401483173,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.02165251090231768
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 138,
+      "x": 0.21359961968721444,
+      "y": 0.045240135334055104,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.03550395085586441
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 94,
+      "x": -0.18068506738817985,
+      "y": -0.2572189069079281,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.6600676708812905
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 83,
+      "x": -0.6905050248374933,
+      "y": -0.09497620004127147,
+      "fallAt": 153,
+      "success": false,
+      "reward": -1.2911876793351138
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 110,
+      "x": 0.02732402617145237,
+      "y": 0.13426340674574797,
+      "fallAt": 278,
+      "success": false,
+      "reward": -0.3591396392154892
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 96,
+      "x": 0.3904843770317048,
+      "y": -0.0617013134223951,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.020489449284250283
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 112,
+      "x": -0.2650135999109576,
+      "y": 0.4802168927264465,
+      "fallAt": 244,
+      "success": false,
+      "reward": -0.7704079561630685
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 128,
+      "x": -0.35866652896545614,
+      "y": 0.0963690696411596,
+      "fallAt": 181,
+      "success": false,
+      "reward": -0.9615734810124169
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 79,
+      "x": 0.5764340454824225,
+      "y": 0.1646745808989799,
+      "fallAt": null,
+      "success": true,
+      "reward": 0.1980999402738451
+    },
+    {
+      "scenario": "slip",
+      "policy": "rule",
+      "at": 99,
+      "x": -0.48965640237720026,
+      "y": 0.18970825432358854,
+      "fallAt": 147,
+      "success": false,
+      "reward": -1.413335566284736
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 91,
+      "x": 0.467106750109754,
+      "y": 0.21879556969846828,
+      "fallAt": 120,
+      "success": false,
+      "reward": -0.27373105389202057
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 140,
+      "x": 0.6972913631237669,
+      "y": 0.27745733469070377,
+      "fallAt": 269,
+      "success": false,
+      "reward": 0.09974913214667475
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 87,
+      "x": 0.825393487623528,
+      "y": 0.22859226856903844,
+      "fallAt": 164,
+      "success": false,
+      "reward": -0.23308328242159726
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 90,
+      "x": 0.649454200448399,
+      "y": -0.43358462465986986,
+      "fallAt": 130,
+      "success": false,
+      "reward": -0.4234825182952646
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 133,
+      "x": 0.5483882451479422,
+      "y": 0.45060604842997676,
+      "fallAt": 160,
+      "success": false,
+      "reward": -0.18049064107115798
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 109,
+      "x": 0.6182499152628134,
+      "y": -0.44524151641192516,
+      "fallAt": 149,
+      "success": false,
+      "reward": -0.3179991470578918
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 107,
+      "x": 0.47477914677785077,
+      "y": -0.007955810794157903,
+      "fallAt": 143,
+      "success": false,
+      "reward": -0.24373365550201787
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 80,
+      "x": 0.6517163027234479,
+      "y": -0.12529577875940978,
+      "fallAt": 120,
+      "success": false,
+      "reward": -0.3305150526260434
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 71,
+      "x": 0.22132373736459804,
+      "y": 0.06848901426031072,
+      "fallAt": 146,
+      "success": false,
+      "reward": -0.6312615916141471
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 104,
+      "x": 0.3244430432889272,
+      "y": -0.2662553892186569,
+      "fallAt": 132,
+      "success": false,
+      "reward": -0.39913045447128404
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 136,
+      "x": 0.38326779983616904,
+      "y": -0.22021866110298524,
+      "fallAt": 205,
+      "success": false,
+      "reward": -0.15744432330431352
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 138,
+      "x": 0.145271533709742,
+      "y": -0.13615127098928795,
+      "fallAt": 167,
+      "success": false,
+      "reward": -0.5954587471039352
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 94,
+      "x": 0.2153219718318636,
+      "y": 0.29470346890804205,
+      "fallAt": 122,
+      "success": false,
+      "reward": -0.7289639702183542
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 83,
+      "x": 0.37723660478510335,
+      "y": -0.20990284905324363,
+      "fallAt": 124,
+      "success": false,
+      "reward": -0.4588717512079619
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 110,
+      "x": 0.03972237302060744,
+      "y": -0.2695790146327666,
+      "fallAt": 174,
+      "success": false,
+      "reward": -0.8834544365092268
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 96,
+      "x": 0.438221025296127,
+      "y": 0.42933852972289044,
+      "fallAt": 149,
+      "success": false,
+      "reward": -0.4249451411781497
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 112,
+      "x": 0.565794011139406,
+      "y": -0.029185027739580253,
+      "fallAt": 139,
+      "success": false,
+      "reward": 0.010780222462486666
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 128,
+      "x": 0.6972121180293467,
+      "y": -0.1094623934427125,
+      "fallAt": 160,
+      "success": false,
+      "reward": 0.04624827644367524
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 79,
+      "x": 0.1289723918067484,
+      "y": -0.31776996416551395,
+      "fallAt": 115,
+      "success": false,
+      "reward": -0.7744493186633066
+    },
+    {
+      "scenario": "delay",
+      "policy": "rule",
+      "at": 99,
+      "x": 0.6202688540525032,
+      "y": -0.2988887169618334,
+      "fallAt": 132,
+      "success": false,
+      "reward": -0.42956868254049235
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 91,
+      "x": 0.07774709679437701,
+      "y": 1.0975440314839204,
+      "fallAt": 113,
+      "success": false,
+      "reward": -1.2287445559672077
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 140,
+      "x": 0.5120850219446947,
+      "y": 0.0844943346076109,
+      "fallAt": 172,
+      "success": false,
+      "reward": -0.19442788994799548
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 87,
+      "x": 0.0454184956422952,
+      "y": 0.5426366807940554,
+      "fallAt": 104,
+      "success": false,
+      "reward": -0.9261516002278289
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 90,
+      "x": -0.33560054917989174,
+      "y": 0.6313476931583542,
+      "fallAt": 114,
+      "success": false,
+      "reward": -1.380076214178875
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 133,
+      "x": 0.261084387816378,
+      "y": 0.3892735031614793,
+      "fallAt": 156,
+      "success": false,
+      "reward": -0.4564723621914091
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 109,
+      "x": -0.20890952697878043,
+      "y": 0.574097073107351,
+      "fallAt": 133,
+      "success": false,
+      "reward": -1.3338078472524688
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 107,
+      "x": 0.14101425200912332,
+      "y": 0.6238125880644521,
+      "fallAt": 134,
+      "success": false,
+      "reward": -0.8985193002797692
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 80,
+      "x": 0.24779347234001373,
+      "y": 0.4366985326860531,
+      "fallAt": 110,
+      "success": false,
+      "reward": -0.8572132508874132
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 71,
+      "x": -0.056594515473825824,
+      "y": 0.5391842091407193,
+      "fallAt": 94,
+      "success": false,
+      "reward": -1.2237395283075174
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 104,
+      "x": 0.5528847387794052,
+      "y": 0.734295761392793,
+      "fallAt": 135,
+      "success": false,
+      "reward": -0.49643105959126455
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 136,
+      "x": 0.6409963649090366,
+      "y": 0.5291720644343453,
+      "fallAt": 161,
+      "success": false,
+      "reward": -0.4046606724103153
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 138,
+      "x": 0.31064899626097536,
+      "y": -0.34479663434316427,
+      "fallAt": 166,
+      "success": false,
+      "reward": -0.5357992056752997
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 94,
+      "x": 0.6638276490235754,
+      "y": 0.3427391070659943,
+      "fallAt": 117,
+      "success": false,
+      "reward": -0.2467258448198843
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 83,
+      "x": -0.1831981634589711,
+      "y": 0.5309120404181162,
+      "fallAt": 113,
+      "success": false,
+      "reward": -1.4201231776758678
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 110,
+      "x": 0.19708922483710903,
+      "y": 1.0681829494199913,
+      "fallAt": 132,
+      "success": false,
+      "reward": -1.2206370603693804
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 96,
+      "x": -0.2128104784287368,
+      "y": 0.273573838241228,
+      "fallAt": 110,
+      "success": false,
+      "reward": -1.288618271849629
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 112,
+      "x": 0.26892308715548974,
+      "y": 0.3855392812596323,
+      "fallAt": 135,
+      "success": false,
+      "reward": -0.5606167012334785
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 128,
+      "x": -0.028339185125390076,
+      "y": 0.68256685208497,
+      "fallAt": 152,
+      "success": false,
+      "reward": -1.1042807362703981
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 79,
+      "x": 0.4510743901855971,
+      "y": -0.19575370307965162,
+      "fallAt": 106,
+      "success": false,
+      "reward": -0.4941752449993442
+    },
+    {
+      "scenario": "combined",
+      "policy": "rule",
+      "at": 99,
+      "x": 0.44038025165860606,
+      "y": 0.11594813229031675,
+      "fallAt": 126,
+      "success": false,
+      "reward": -0.35411405256219536
+    },
+    {
+      "scenario": "clean",
+      "policy": "learned",
+      "at": 100,
+      "x": 0.6465612537756261,
+      "y": 0.0301253971943938,
+      "fallAt": null,
+      "success": true,
+      "reward": 0.6011365123600954
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 91,
+      "x": 0.4216152711783285,
+      "y": 0.5185582173145324,
+      "fallAt": 117,
+      "success": false,
+      "reward": -0.0743599618238999
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 140,
+      "x": 0.20497775577024716,
+      "y": 0.17181475977209018,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.07223347002942704
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 87,
+      "x": 0.07131871934237707,
+      "y": 0.19312836869592753,
+      "fallAt": 108,
+      "success": false,
+      "reward": -0.3293142951251299
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 90,
+      "x": 0.3719363854268723,
+      "y": 0.6177656191192036,
+      "fallAt": 112,
+      "success": false,
+      "reward": -0.17779080137029343
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 133,
+      "x": -0.10212275985447583,
+      "y": 0.17310347438676355,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.23327966605211037
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 109,
+      "x": 0.3465418901404985,
+      "y": 0.5433231440783163,
+      "fallAt": 132,
+      "success": false,
+      "reward": -0.12963992450305103
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 107,
+      "x": 0.25449564940427183,
+      "y": 0.3419219376942702,
+      "fallAt": 127,
+      "success": false,
+      "reward": -0.11453726014806517
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 80,
+      "x": -0.04965812788620384,
+      "y": 0.18412070657264615,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.19645499149948034
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 71,
+      "x": 0.09070554478815666,
+      "y": 0.3561300804508671,
+      "fallAt": 103,
+      "success": false,
+      "reward": -0.4782146879712631
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 104,
+      "x": -0.14617041604114264,
+      "y": 0.32482229117606326,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.36181367720270835
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 136,
+      "x": 0.427660358821221,
+      "y": 0.35618590109046544,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.19391506994251678
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 138,
+      "x": 0.2574270296327213,
+      "y": 0.348118897650121,
+      "fallAt": 161,
+      "success": false,
+      "reward": -0.08824106069805152
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 94,
+      "x": 0.2351561346974395,
+      "y": 0.29472690275310337,
+      "fallAt": 138,
+      "success": false,
+      "reward": -0.15361912959434942
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 83,
+      "x": 0.08841257781651729,
+      "y": -0.07933073475251307,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.0015125578489685251
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 110,
+      "x": 0.3256052589990715,
+      "y": 0.4811210155309244,
+      "fallAt": 147,
+      "success": false,
+      "reward": -0.2742940329335998
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 96,
+      "x": 0.16141990666487063,
+      "y": -0.08537459463538209,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.06778777938201792
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 112,
+      "x": -0.32917569853166406,
+      "y": 0.45939897076758035,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.6128233419557996
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 128,
+      "x": 0.37719176337091004,
+      "y": 0.6267881128136784,
+      "fallAt": 150,
+      "success": false,
+      "reward": -0.180138536370235
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 79,
+      "x": 0.1005969231151598,
+      "y": -0.1556171960384463,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.021033618451859235
+    },
+    {
+      "scenario": "push",
+      "policy": "learned",
+      "at": 99,
+      "x": 0.03938511788123197,
+      "y": -0.10672193875491386,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.0562956748260308
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 91,
+      "x": 0.05398105659646481,
+      "y": 0.2589472518980921,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.40747400057722905
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 140,
+      "x": 0.1346731988382028,
+      "y": 0.10711149935588246,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.08164428354023072
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 87,
+      "x": 0.14319575646049712,
+      "y": 0.31308015253865384,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.10076899302511454
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 90,
+      "x": -0.45435893460768645,
+      "y": 0.8817846768533698,
+      "fallAt": 181,
+      "success": false,
+      "reward": -1.4490270764212243
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 133,
+      "x": 0.2661443783453047,
+      "y": -0.010528792502713588,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.046906546008863126
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 109,
+      "x": 0.08144769260236022,
+      "y": 0.24555544936738372,
+      "fallAt": 182,
+      "success": false,
+      "reward": -0.6738317653346895
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 107,
+      "x": -0.020450043125906817,
+      "y": 0.520938567450539,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.5377192417257983
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 80,
+      "x": -0.004502158442821176,
+      "y": 0.12755169246232814,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.3244074362019853
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 71,
+      "x": -0.18634070180620402,
+      "y": 0.38236215947819974,
+      "fallAt": 147,
+      "success": false,
+      "reward": -0.8940495557647692
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 104,
+      "x": 0.7879496085206463,
+      "y": 0.25958962603870767,
+      "fallAt": 255,
+      "success": false,
+      "reward": 0.27489188237749146
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 136,
+      "x": 0.05838600696883594,
+      "y": 0.10007616557115452,
+      "fallAt": null,
+      "success": false,
+      "reward": -0.2628724920855242
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 138,
+      "x": 0.6685239747290843,
+      "y": -0.3080189117334064,
+      "fallAt": 231,
+      "success": false,
+      "reward": 0.027223177939391607
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 94,
+      "x": 0.4475948903266286,
+      "y": -0.03548548384674134,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.1500174632229061
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 83,
+      "x": 0.3934922175380379,
+      "y": -0.09917616578681325,
+      "fallAt": 278,
+      "success": false,
+      "reward": 0.049686664329300245
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 110,
+      "x": 0.42646761301561675,
+      "y": 0.1466230878891431,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.04939745382025823
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 96,
+      "x": 0.06537070339949182,
+      "y": -0.6061918628253904,
+      "fallAt": 166,
+      "success": false,
+      "reward": -0.7829692435973941
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 112,
+      "x": -0.32418968854613234,
+      "y": 0.12256989869218217,
+      "fallAt": 179,
+      "success": false,
+      "reward": -0.7430110457556633
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 128,
+      "x": -0.11918202985257202,
+      "y": 0.044807509183022606,
+      "fallAt": 259,
+      "success": false,
+      "reward": -0.363376974293104
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 79,
+      "x": -0.14467261704784196,
+      "y": -0.8094530524063814,
+      "fallAt": 126,
+      "success": false,
+      "reward": -0.9598485681128072
+    },
+    {
+      "scenario": "slip",
+      "policy": "learned",
+      "at": 99,
+      "x": 0.7564729195302383,
+      "y": -0.8086151748730732,
+      "fallAt": 152,
+      "success": false,
+      "reward": -0.2946714517924186
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 91,
+      "x": 0.21292546441806928,
+      "y": 0.1300403966509313,
+      "fallAt": 120,
+      "success": false,
+      "reward": -0.4291063700132191
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 140,
+      "x": 0.4681239890026228,
+      "y": -0.2598843278755115,
+      "fallAt": 171,
+      "success": false,
+      "reward": -0.22504705677991765
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 87,
+      "x": 0.8641056165317775,
+      "y": -0.3924648362457542,
+      "fallAt": null,
+      "success": false,
+      "reward": 0.16336811318890054
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 90,
+      "x": 0.3332923344159527,
+      "y": 0.23668340207594316,
+      "fallAt": 119,
+      "success": false,
+      "reward": -0.6800276520138373
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 133,
+      "x": 0.2393312123071206,
+      "y": -0.024362985185439973,
+      "fallAt": 160,
+      "success": false,
+      "reward": -0.36880864222499404
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 109,
+      "x": 0.7487431992040101,
+      "y": -0.23692346988290058,
+      "fallAt": 138,
+      "success": false,
+      "reward": -0.41904398417102273
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 107,
+      "x": 0.37217608192136825,
+      "y": 0.26141259756077667,
+      "fallAt": 176,
+      "success": false,
+      "reward": -0.6822636417600357
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 80,
+      "x": 0.3825015591793716,
+      "y": 0.1778954218003997,
+      "fallAt": 112,
+      "success": false,
+      "reward": -0.3882176797136321
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 71,
+      "x": 0.0765564091241969,
+      "y": 0.2083744210426128,
+      "fallAt": 140,
+      "success": false,
+      "reward": -1.0705513057348304
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 104,
+      "x": 0.1410657309566926,
+      "y": -0.28291820485705355,
+      "fallAt": 133,
+      "success": false,
+      "reward": -0.8691389411900996
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 136,
+      "x": 0.8965674226402732,
+      "y": 0.22282097769676154,
+      "fallAt": 177,
+      "success": false,
+      "reward": 0.07559790003726585
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 138,
+      "x": 0.6945313288330848,
+      "y": -0.16298627841483365,
+      "fallAt": 172,
+      "success": false,
+      "reward": -0.10789402305106399
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 94,
+      "x": -0.05754192934048402,
+      "y": 0.1266085038678454,
+      "fallAt": 122,
+      "success": false,
+      "reward": -0.9595824488486842
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 83,
+      "x": 0.5179490576775648,
+      "y": -0.2693558032304588,
+      "fallAt": 115,
+      "success": false,
+      "reward": -0.46232949545719726
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 110,
+      "x": 0.5947512288727809,
+      "y": -0.09462821457231076,
+      "fallAt": 142,
+      "success": false,
+      "reward": -0.058759972476072675
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 96,
+      "x": -0.2885908670311687,
+      "y": 0.2973677150218369,
+      "fallAt": 280,
+      "success": false,
+      "reward": -0.9295526455165655
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 112,
+      "x": 0.33780268122638246,
+      "y": 0.19938252797342088,
+      "fallAt": 141,
+      "success": false,
+      "reward": -0.5083959394912224
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 128,
+      "x": 0.42702526424368886,
+      "y": -0.03480048254311224,
+      "fallAt": 158,
+      "success": false,
+      "reward": -0.4201105168744339
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 79,
+      "x": 0.11600696266561164,
+      "y": -0.05960071548137526,
+      "fallAt": 123,
+      "success": false,
+      "reward": -0.5854100202938675
+    },
+    {
+      "scenario": "delay",
+      "policy": "learned",
+      "at": 99,
+      "x": 0.18488693317427135,
+      "y": -0.1266233587567785,
+      "fallAt": 136,
+      "success": false,
+      "reward": -0.6710796825908599
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 91,
+      "x": -0.3730668516603447,
+      "y": 0.85220970621475,
+      "fallAt": 113,
+      "success": false,
+      "reward": -1.577963729183971
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 140,
+      "x": 0.3594579243077858,
+      "y": -0.1282988273153225,
+      "fallAt": 172,
+      "success": false,
+      "reward": -0.3347482367342015
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 87,
+      "x": 0.03862932142740168,
+      "y": 1.2112610109634943,
+      "fallAt": 115,
+      "success": false,
+      "reward": -1.3383686065945568
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 90,
+      "x": 0.12040489957284255,
+      "y": 0.6388903991859807,
+      "fallAt": 114,
+      "success": false,
+      "reward": -1.0072523029066744
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 133,
+      "x": 0.23217525237466793,
+      "y": 0.567144359943178,
+      "fallAt": 155,
+      "success": false,
+      "reward": -0.6467897838582062
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 109,
+      "x": -0.0548171033050533,
+      "y": 0.5402561578507272,
+      "fallAt": 138,
+      "success": false,
+      "reward": -1.080282310145816
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 107,
+      "x": 0.5039345484527387,
+      "y": 0.42281613272525104,
+      "fallAt": 136,
+      "success": false,
+      "reward": -0.3095623311392577
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 80,
+      "x": 0.4273645058100204,
+      "y": 0.4286423243195279,
+      "fallAt": 107,
+      "success": false,
+      "reward": -0.6647611561577121
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 71,
+      "x": 0.04041210062124935,
+      "y": 0.45455042737631335,
+      "fallAt": 92,
+      "success": false,
+      "reward": -1.0573745220770112
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 104,
+      "x": 0.8147916207863446,
+      "y": 0.6992377669796466,
+      "fallAt": 133,
+      "success": false,
+      "reward": -0.3038359726796024
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 136,
+      "x": 0.7301543453179655,
+      "y": 0.5744899010233477,
+      "fallAt": 160,
+      "success": false,
+      "reward": -0.2226219693140432
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 138,
+      "x": 0.400482965962569,
+      "y": 0.5343568829831642,
+      "fallAt": 166,
+      "success": false,
+      "reward": -0.742084955435415
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 94,
+      "x": 0.05053781919895655,
+      "y": 0.2833994129569743,
+      "fallAt": 118,
+      "success": false,
+      "reward": -0.8011738466082517
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 83,
+      "x": 0.5571307013038398,
+      "y": 0.7617600694258819,
+      "fallAt": 139,
+      "success": false,
+      "reward": -0.565949998811273
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 110,
+      "x": 0.37499984531380787,
+      "y": 0.47241667266466303,
+      "fallAt": 134,
+      "success": false,
+      "reward": -0.5862414616614482
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 96,
+      "x": 0.31088497670867327,
+      "y": 0.5792309382070253,
+      "fallAt": 120,
+      "success": false,
+      "reward": -0.6043001912741295
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 112,
+      "x": 0.40155405684143464,
+      "y": 0.44362355095311845,
+      "fallAt": 134,
+      "success": false,
+      "reward": -0.5313617500794829
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 128,
+      "x": 0.18567134135648122,
+      "y": 0.49383365078614316,
+      "fallAt": 158,
+      "success": false,
+      "reward": -0.7262913304773337
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 79,
+      "x": 0.44038289997829727,
+      "y": 0.44310018705566967,
+      "fallAt": 105,
+      "success": false,
+      "reward": -0.5513567305094368
+    },
+    {
+      "scenario": "combined",
+      "policy": "learned",
+      "at": 99,
+      "x": 0.1375072319735343,
+      "y": 0.4579142065482764,
+      "fallAt": 125,
+      "success": false,
+      "reward": -1.0992525409676537
+    }
+  ],
+  "limits": "One deterministic clean run per policy. Clean interval [0,1] means no uncertainty estimate. Disturbance intervals are descriptive Wilson 95% over sampled onset ticks only. One training search. No hardware inference."
+}

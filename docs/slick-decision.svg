@@ -1,0 +1,481 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178mm" height="238mm" viewBox="0 0 850 1137" role="img" aria-labelledby="title description" font-family="DejaVu Sans,sans-serif">
+  <title id="title">Low tilt gain · Keep Current · Aftermath</title>
+  <desc id="description">Development fleet. 80 matched missions. Current finished 36, the rule finished 33. Lost finishes 4, 6, 28, 32, 37, 39, 44, 65, 72. New falls none.</desc>
+  <rect width="850" height="1137" fill="#fff"/>
+  <rect width="850" height="65" fill="#172022"/>
+  <g transform="translate(36 16) scale(.8)" fill="#fff"><g fill="#ffce45">
+    <path d="M0 35 17 5h9L9 35Z"/>
+    <path d="M14 35 31 5h9L23 35Z"/>
+    <path fill="#78dbcb" d="m32 25 5-9 11 19H38Z"/>
+  </g><g transform="translate(58 9)" fill-rule="evenodd">
+    <path d="M0 22 8 0h7l8 22h-6l-1.4-4.4H7.3L6 22ZM8.7 13h5.5L11.5 5Z"/>
+    <path d="M25 22V0h17v5H31v4h9v5h-9v8Z"/>
+    <path d="M44 0h19v5h-6.5v17h-6V5H44Z"/>
+    <path d="M66 0h17v5H72v3.5h9v4.6h-9V17h11v5H66Z"/>
+    <path d="M86 0h15l4 4v8l-4 3 5 7h-7l-4.4-6.5H92V22h-6ZM92 5v6h6l1-1V6l-1-1Z"/>
+    <path d="M109 22V0h7l5 10 5-10h7v22h-5.5V9L122 19h-2l-5.5-10v13Z"/>
+    <path d="M135 22l8-22h7l8 22h-6l-1.4-4.4h-8.3L141 22ZM143.7 13h5.5l-2.7-8Z"/>
+    <path d="M155 0h19v5h-6.5v17h-6V5H155Z"/>
+    <path d="M177 0h6v8h7V0h6v22h-6v-9h-7v9h-6Z"/>
+  </g></g>
+  <text x="814" y="39" font-size="15" fill="#fff" font-weight="bold" text-anchor="end">DEVELOPMENT FLEET    /    SPEED RULE    /    SIMULATION</text>
+  <text x="36" y="111" font-size="32" fill="#172022" font-weight="bold">Keep Current</text>
+  <text x="36" y="140" font-size="16" fill="#48585c">Low tilt gain · Recorded pairs · 80 of 80 missions · Both controllers repeated from reset</text>
+  <text x="36" y="181" font-size="15" fill="#48585c" font-weight="bold">Current finishes</text><text x="36" y="216" font-size="28" fill="#00685e" font-weight="bold">36 of 80</text>
+  <text x="244" y="181" font-size="15" fill="#48585c" font-weight="bold">Rule finishes</text><text x="244" y="216" font-size="28" fill="#96540b" font-weight="bold">33 of 80</text>
+  <text x="452" y="181" font-size="15" fill="#48585c" font-weight="bold">Gained</text><text x="452" y="216" font-size="28" fill="#00685e" font-weight="bold">6</text>
+  <text x="579" y="181" font-size="15" fill="#48585c" font-weight="bold">Lost</text><text x="579" y="216" font-size="28" fill="#923217" font-weight="bold">9</text>
+  <text x="690" y="181" font-size="15" fill="#48585c" font-weight="bold">New falls</text><text x="690" y="216" font-size="28" fill="#172022" font-weight="bold">0</text>
+  <text x="36" y="245" font-size="15" fill="#48585c">Completion change -3.75 percentage points · Paired 95% interval -12.5 to +3.75 points</text>
+  <path d="M36 261H814" stroke="#acbbbc"/>
+  <text x="36" y="291" font-size="16" fill="#172022" font-weight="bold">FINISHES    /    CURRENT → RULE</text>
+  <text x="814" y="291" font-size="15" fill="#48585c" text-anchor="end">20 of 20 start times per condition</text>
+  <text x="36" y="323" font-size="14" fill="#48585c" font-weight="bold">Mission ID</text>
+  <path d="M194 311h21" stroke="#00685e" stroke-width="3"/><text x="222" y="323" font-size="14" fill="#00685e" font-weight="bold">Gain</text>
+  <path d="M302 325h21" stroke="#923217" stroke-width="3"/><text x="330" y="323" font-size="14" fill="#923217" font-weight="bold">Loss</text>
+  <rect x="403" y="310" width="15" height="15" stroke="#923217" stroke-width="2" fill="none"/><text x="429" y="323" font-size="14" fill="#923217" font-weight="bold">New fall</text>
+  <text x="814" y="323" font-size="14" fill="#48585c" text-anchor="end">Earlier starts → Later starts</text>
+  <text x="36" y="366" font-size="14" fill="#172022" font-weight="bold">Side push</text><text x="182" y="366" font-size="14" fill="#48585c" text-anchor="end">11 → 9</text><text x="36" y="401" font-size="14" fill="#172022" font-weight="bold">Sensor lag</text><text x="182" y="401" font-size="14" fill="#48585c" text-anchor="end">6 → 9</text><text x="36" y="436" font-size="14" fill="#172022" font-weight="bold">Slick floor</text><text x="182" y="436" font-size="14" fill="#48585c" text-anchor="end">1 → 0</text><text x="36" y="471" font-size="14" fill="#172022" font-weight="bold">Combined</text><text x="182" y="471" font-size="14" fill="#48585c" text-anchor="end">18 → 15</text><g data-mission="01" data-current="fb5f1c3171fc9bb99a5e0caedd64a0b4dfe03e4a55604ef6b60da9e7860a6860" data-rule="c18149702cf46bf62e818fddbc9e45d8e5734e5465b6ef984efdad48c6a5f396" transform="translate(194 347)">
+      <title>01 · Side push at 1.30 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">01</text>
+    </g><g data-mission="02" data-current="5d55a8de0ce482166daea9a3027e79c6c198f6ebf10ab31c6e9d9f1343abbc84" data-rule="6cb34fb1300f782df9a8da3f18f0d2144efc4ed609aa8fed96feb5ef7a39a0ed" transform="translate(194 382)">
+      <title>02 · Sensor lag at 1.30 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">02</text>
+    </g><g data-mission="03" data-current="96878e1a49f4a69267fac6741a9f75d9698e2262560f5c76fee992d5a21ba732" data-rule="36731f71f7fadff3fe511da3cdfe5a45167cb11e56ca9a766a5f24b190debf6c" transform="translate(194 417)">
+      <title>03 · Slick floor at 1.30 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">03</text>
+    </g><g data-mission="04" data-current="a2563cd69675866182a7db31a1c58824774a31792ce744440f06764746caa438" data-rule="b572010fb34bbe4d1c0e6175ba7143cf94140adb85bdc0fd7c61aac74edbd987" transform="translate(194 452)">
+      <title>04 · Combined at 1.30 s · Lost finish</title>
+      <rect width="28" height="27" fill="#fbe6dc"/>
+      <path d="M6 23h16" stroke="#923217" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#923217">04</text>
+    </g><g data-mission="05" data-current="3953fef22a610b25663c68bbea19bb46dabc1b5aafbd9dc3dc7f6f59f3f1e8b2" data-rule="a6a3a20b0fb81bbb2dc4439ec22bd13f69e0be02e72822825694f60a3c0bfa61" transform="translate(225 347)">
+      <title>05 · Side push at 1.36 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">05</text>
+    </g><g data-mission="06" data-current="5db536d6409fdccfec2ff411888ba578925a8f69d368f1ab1a59551e44bb4b36" data-rule="cb59e8b5c31dba37bc0a853f7db298a3a7f18e65df1079613c4de0bed9bcd349" transform="translate(225 382)">
+      <title>06 · Sensor lag at 1.36 s · Lost finish</title>
+      <rect width="28" height="27" fill="#fbe6dc"/>
+      <path d="M6 23h16" stroke="#923217" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#923217">06</text>
+    </g><g data-mission="07" data-current="df1bf6bc5fc75f73960635890a321b8fa6ac601a3269fbf0ae5c37839f382830" data-rule="e048f33944eee860b3ca3607e3c5a3423cf4eaa84c6ca13abf61c1a14e4cfd51" transform="translate(225 417)">
+      <title>07 · Slick floor at 1.36 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">07</text>
+    </g><g data-mission="08" data-current="4cba3dd9f1efc620ece3201d9b51595e2633709e4abe20754343bd9c30b6202c" data-rule="0a46338c318f0c820144f8dffc2faa45f80c3d73e27f079015797cdaeb5da9c4" transform="translate(225 452)">
+      <title>08 · Combined at 1.36 s · Gained finish</title>
+      <rect width="28" height="27" fill="#d3f0e7"/>
+      <path d="M6 4h16" stroke="#00685e" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#00685e">08</text>
+    </g><g data-mission="09" data-current="798a13ff47b6b86536a70f71722d8246834f8d2253bfd23d8932930fb592dc28" data-rule="9e5e8aa13a30315814db4c12e400c99f7731e87a80d7bbaa4ac9bdb9b8f9cd9a" transform="translate(256 347)">
+      <title>09 · Side push at 1.40 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">09</text>
+    </g><g data-mission="10" data-current="93af4315612e3862b90a192e9764b3abab7e07ac723ec7ad153b6ff728da0e08" data-rule="88c77a09411e0681a5b3ff4ea9e8b765b0fc4f996de3e1c8458ca5e74386dde7" transform="translate(256 382)">
+      <title>10 · Sensor lag at 1.40 s · Gained finish</title>
+      <rect width="28" height="27" fill="#d3f0e7"/>
+      <path d="M6 4h16" stroke="#00685e" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#00685e">10</text>
+    </g><g data-mission="11" data-current="09a342fc66437b89e05b0ac62da58bc837517349171883f57c8a18be0e40d163" data-rule="f9a19d0c7cb116a90cbd1ef2c3c5686be6fc467ffad25ed1ec6ffa1e52206322" transform="translate(256 417)">
+      <title>11 · Slick floor at 1.40 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">11</text>
+    </g><g data-mission="12" data-current="dc2fc078a643f2193fcf72e054660569695b40468a400d40d5296646030a7a35" data-rule="4ff3a4c18b3344090de8b9e19b30000677e1d5854a5c98b8ada1d6823869b77e" transform="translate(256 452)">
+      <title>12 · Combined at 1.40 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">12</text>
+    </g><g data-mission="13" data-current="58bd8b56c00f5552448c0e38c2280a010cc67a274a5054e1c36cc2163ebb2e15" data-rule="c011455542cf5f90cdf17d37889166488b42ddae6f31c2f97ec768d6146d7f2c" transform="translate(287 347)">
+      <title>13 · Side push at 1.50 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">13</text>
+    </g><g data-mission="14" data-current="8553f4b880a23fdde4ddffd5a3682b75690e41bee694573ee5398b178ada8315" data-rule="421e1636abe78a00351f368ced7dde7fd11044434dbb96439650057f4dda488f" transform="translate(287 382)">
+      <title>14 · Sensor lag at 1.50 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">14</text>
+    </g><g data-mission="15" data-current="7ed7582c91f0e7740ae13476f6647aec78f9c0cf3d21e3dea7b99588213a9d14" data-rule="fd1bae62bd3705519824d84181ec2f3a0a1d1a77915bb1ee19c97f7a129f0e7e" transform="translate(287 417)">
+      <title>15 · Slick floor at 1.50 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">15</text>
+    </g><g data-mission="16" data-current="1ebba1ce3992fe3127cd1a5b58353b9e2689ac4b368c2517b2fcd9597b73d06b" data-rule="c01346e3d21fb77c20a6c7db9a8ec7d19576ec8964a0440b6bdae215dc81cbd9" transform="translate(287 452)">
+      <title>16 · Combined at 1.50 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">16</text>
+    </g><g data-mission="17" data-current="361fbbb0bb70830cf19b1662280b2919e393bea4ec96995b4dacb311363721a9" data-rule="dbc0cb098925bb2ba870fedc5b643fb43dc1223aef532ab7e00a30b845e19f5b" transform="translate(318 347)">
+      <title>17 · Side push at 1.52 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">17</text>
+    </g><g data-mission="18" data-current="e2198f0e0a7e7a8fd426f4d2a8f146cf080f851dee7d4f0f3b6ef13a8cba9d23" data-rule="55856cdc5e13f411e072253eaf107b11e40da3fa57375f5579237a7efc9be228" transform="translate(318 382)">
+      <title>18 · Sensor lag at 1.52 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">18</text>
+    </g><g data-mission="19" data-current="fb9b958f99fb1af1b6c712dd231bfd791910306f24da38596b0b3cdc2f652812" data-rule="3283fc427011ff1fd77d46b0c5e9c17b2b94e84e02ef81f16151ac8861864558" transform="translate(318 417)">
+      <title>19 · Slick floor at 1.52 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">19</text>
+    </g><g data-mission="20" data-current="22be052f1881b1fe27a8abb821a2376a96d6560d18d743d20efe48da801d8dcc" data-rule="97006e758058712bb0232e88c0814ce1ae39a1e6df3aeb4a51c26877d328128a" transform="translate(318 452)">
+      <title>20 · Combined at 1.52 s · Gained finish</title>
+      <rect width="28" height="27" fill="#d3f0e7"/>
+      <path d="M6 4h16" stroke="#00685e" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#00685e">20</text>
+    </g><g data-mission="21" data-current="17709e0d1dee7c17b435bdb7bbe5040a03d6c39cd7a9fcdb079f3e8e1a95bdbd" data-rule="1a79f3bdeb73184b89502eb935d4c92afcc623588e7e347ac288da92a3252a5f" transform="translate(349 347)">
+      <title>21 · Side push at 1.62 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">21</text>
+    </g><g data-mission="22" data-current="7fba997058fa6cc6f09ceb1979edd53eb30377b42c7091a413f161acffb7af6c" data-rule="3b57a5c41a18948cd89e9e14caa352105605e7a3d8ea62308bf4c6e5808cbc51" transform="translate(349 382)">
+      <title>22 · Sensor lag at 1.62 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">22</text>
+    </g><g data-mission="23" data-current="9214c3490a958b32a15f9ec2d9f54d7bf18bc8105e020f72ac3f1b9621769388" data-rule="1857d9efc8e68b6bb696af243031019d81c6763d25ed28d82f64c68930e06078" transform="translate(349 417)">
+      <title>23 · Slick floor at 1.62 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">23</text>
+    </g><g data-mission="24" data-current="71196036a55edaa336088575950fe8be9f098ad5df1b6d159f3b568a8d9d0039" data-rule="6ac45d8365b890b444ddab0414a51d95efe1252d4d19bc52a22594212d74e4bf" transform="translate(349 452)">
+      <title>24 · Combined at 1.62 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">24</text>
+    </g><g data-mission="25" data-current="00925ba32682e95ea1122d169f4f6888aeb797c3cabc74f15256aa49a05bb733" data-rule="c6092a04076717ffcab4149cc403c886dac7f65402281ebdfac6e839d921eae0" transform="translate(380 347)">
+      <title>25 · Side push at 1.68 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">25</text>
+    </g><g data-mission="26" data-current="b2ad80c3baa17799e56cdf6d89ad6f1142439170a2220c05821014a32cb89241" data-rule="dcb82eebae6a844388660a40fd3c2b958fc7dc5f722d563834983fe88f0aa7af" transform="translate(380 382)">
+      <title>26 · Sensor lag at 1.68 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">26</text>
+    </g><g data-mission="27" data-current="2f14dd27f888806826edaa0fe6509939628fce6cb347ddc9900fbb3f3f9d9135" data-rule="743809718ac1ec13896efb512efb82bc00dc3987d11ef6699793234005c7b169" transform="translate(380 417)">
+      <title>27 · Slick floor at 1.68 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">27</text>
+    </g><g data-mission="28" data-current="0fd89f01f6398759325c36cbf8e92e0661b4b7b4da9c0a6244ec2741efb388c4" data-rule="66429f1a7ad89a3acf3c2646cf0536b8bbbd3eca7b3634bc533e5a58c45365f6" transform="translate(380 452)">
+      <title>28 · Combined at 1.68 s · Lost finish</title>
+      <rect width="28" height="27" fill="#fbe6dc"/>
+      <path d="M6 23h16" stroke="#923217" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#923217">28</text>
+    </g><g data-mission="29" data-current="8edded1eddc1a47e64fb0a37a31388702700d01aeb10fddb5a1bf95ecfa728cf" data-rule="1bfa0ae62f287f2bff76ce50e0a7b22213f1ab01245c0ebd998f05915923dc88" transform="translate(411 347)">
+      <title>29 · Side push at 1.72 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">29</text>
+    </g><g data-mission="30" data-current="2054c929509f7c1f13e2dbbea021071977de95addfb75be1a7f6abd58bfba7f6" data-rule="fa66f86b0ac1d164b90862ef6680d8c72a71ba4ad5e5fd4e9a356f551d31d292" transform="translate(411 382)">
+      <title>30 · Sensor lag at 1.72 s · Gained finish</title>
+      <rect width="28" height="27" fill="#d3f0e7"/>
+      <path d="M6 4h16" stroke="#00685e" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#00685e">30</text>
+    </g><g data-mission="31" data-current="50ba5df2e033954fadbb08edf7b5244adcad8708de94f3e0b0c3d6ed94ca2bb9" data-rule="3ae1422d62898eb0d1bc9f5c3bceee18a10741761da30fd2831e6cd89dd54ea6" transform="translate(411 417)">
+      <title>31 · Slick floor at 1.72 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">31</text>
+    </g><g data-mission="32" data-current="a70b3e7c74f1e57e727e7bcab8e70ffe6ed03413ca7ca05053d958b2ae5584df" data-rule="083efba4edb480be4cdddfb453ae7707579ebb318cfb024da32a007cf781acd2" transform="translate(411 452)">
+      <title>32 · Combined at 1.72 s · Lost finish</title>
+      <rect width="28" height="27" fill="#fbe6dc"/>
+      <path d="M6 23h16" stroke="#923217" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#923217">32</text>
+    </g><g data-mission="33" data-current="8ef096153c89e6765a18176648747ad7565018ec6a4853a01512b14bc6d329c9" data-rule="79605064f73ab9c01ce013b2233432475b5e98c83b92ad34a247a7686b16f692" transform="translate(442 347)">
+      <title>33 · Side push at 1.94 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">33</text>
+    </g><g data-mission="34" data-current="e34ef8b00810a51e08da6a82d6f0095b215489d10afb585013cdcbf01faa683a" data-rule="1faa1e0f780d1228e2f72226c8e5fdcfa41f296e0dc6c247a08773283e5f64ff" transform="translate(442 382)">
+      <title>34 · Sensor lag at 1.94 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">34</text>
+    </g><g data-mission="35" data-current="b5cbb23f23fe73ee3540f0446b3186d517cdd0856c70b851b03a6ebc5945785d" data-rule="b6b913ac43c37e52a718eb7e7fa41b2462d7c50acf029d0eb1f5c9bbbf236fa3" transform="translate(442 417)">
+      <title>35 · Slick floor at 1.94 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">35</text>
+    </g><g data-mission="36" data-current="b52647c4d68a9cdc19feffd4876754ae711ed3c37ccb20f2a3d04c7e41efa91e" data-rule="c252e18ce9af7e7e1cb7348a8f909238f1dba4449d14e115fc06754f675b02a1" transform="translate(442 452)">
+      <title>36 · Combined at 1.94 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">36</text>
+    </g><g data-mission="37" data-current="1ab63a57d70bbd7d52edec8eb8b11acef5e340e9f0d26884ed5430d08becfbeb" data-rule="f5e7b1aba333925e437c0416293e631662f331e1d833db4e84cfbe6d89e12ef8" transform="translate(473 347)">
+      <title>37 · Side push at 2.02 s · Lost finish</title>
+      <rect width="28" height="27" fill="#fbe6dc"/>
+      <path d="M6 23h16" stroke="#923217" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#923217">37</text>
+    </g><g data-mission="38" data-current="439133ddaffa1195e4801f925efdae7111a380002cd2e76fcbc531a6725fd211" data-rule="0d46661b61c201a02b1df91191c70ef7db306242d039c58f43b6475f7cbd2e46" transform="translate(473 382)">
+      <title>38 · Sensor lag at 2.02 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">38</text>
+    </g><g data-mission="39" data-current="0192135546137800d66ed3fae6df8ef343463a032ed2e91348051051a9dc9a6c" data-rule="fc59fca3f62f73838bc26ca7274c09454456affd718d1dcc1851260e307f7cc9" transform="translate(473 417)">
+      <title>39 · Slick floor at 2.02 s · Lost finish</title>
+      <rect width="28" height="27" fill="#fbe6dc"/>
+      <path d="M6 23h16" stroke="#923217" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#923217">39</text>
+    </g><g data-mission="40" data-current="4c213cf805cd23e5b2396ad15b43939222179c8b95e0fa0078e47321a3c5877c" data-rule="2d419b03adb8774e47517dd3efcfc80eef64d069668eba7ccf29f7faf9e14dad" transform="translate(473 452)">
+      <title>40 · Combined at 2.02 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">40</text>
+    </g><g data-mission="41" data-current="e94cd2e03b186ebd9d33f0dee38c6a1e25d35eea512435f0371d62a34b98cf2c" data-rule="9ddd03cfacf7e08a690487eb3e6dcb1ab585ccb7a47cf306d8300aa6704410e0" transform="translate(504 347)">
+      <title>41 · Side push at 2.06 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">41</text>
+    </g><g data-mission="42" data-current="86a578defca808df5e896ee0b8ab2a2c841e7c1d3b1d95a1401e9e2fa6d11ef6" data-rule="a80fe1e24a7e437ac3c127aa1c013f9e645bf3ba38aa19a6a64f1f97290457b0" transform="translate(504 382)">
+      <title>42 · Sensor lag at 2.06 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">42</text>
+    </g><g data-mission="43" data-current="8e7140b7c78cc4daeae6821d01cb67000403c79272748537017a64d2330a74e9" data-rule="8c60697bd899a25fd4ecf7f331d90bf05285d7b8c7082e92751cfa8ed0203e73" transform="translate(504 417)">
+      <title>43 · Slick floor at 2.06 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">43</text>
+    </g><g data-mission="44" data-current="feee53935f76f14ca9fb0daa171faecd7fe54f44b2b7a6d2bc6da2c918e1c994" data-rule="46efaacac9edbfb383e9994f21572efeb7d5f0981794631484b454281646526a" transform="translate(504 452)">
+      <title>44 · Combined at 2.06 s · Lost finish</title>
+      <rect width="28" height="27" fill="#fbe6dc"/>
+      <path d="M6 23h16" stroke="#923217" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#923217">44</text>
+    </g><g data-mission="45" data-current="549b7a0969b4b0b7ad939ec9d2e16ac15810c356050bd0aa39edc75b54ac872b" data-rule="016eab533c1b389e5e72e2f63ffb91aa95ae42ecba9fa9d49fd3b846d22f2646" transform="translate(535 347)">
+      <title>45 · Side push at 2.10 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">45</text>
+    </g><g data-mission="46" data-current="fc7f1469a732cb407ce9f8a36d8843c62ba85f075f24541a787cdb7c176769dc" data-rule="d80366a0909239a2997c0b927744a3b8a7860660afafd549eb73d3a1d8cafe86" transform="translate(535 382)">
+      <title>46 · Sensor lag at 2.10 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">46</text>
+    </g><g data-mission="47" data-current="dba97141de9de27030646c25403bf8628f61b1dd42f80ee6c0999d0624ff8a3c" data-rule="351692eb261925fc48abaca82f199356325ac1bf13b33dd91815602ef31a1ce8" transform="translate(535 417)">
+      <title>47 · Slick floor at 2.10 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">47</text>
+    </g><g data-mission="48" data-current="4d185334694e331c4709efd9d33492c37cf89c89bf19c331377b696cb720afab" data-rule="64c692a3df62af747155a4c82a70f66567eacd220864d3321b138128688ccd67" transform="translate(535 452)">
+      <title>48 · Combined at 2.10 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">48</text>
+    </g><g data-mission="49" data-current="c6dd34eb9279dbdd919b118d37128d2b67c475bf5f5e438500ab2dfa7633b383" data-rule="062652310d220fcd662aa000b4599d9fb0c1cebc3e13608fcde8bcd383505bef" transform="translate(566 347)">
+      <title>49 · Side push at 2.16 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">49</text>
+    </g><g data-mission="50" data-current="f17b141cc746dd4bb6cd4f9a81c7dc4fb774b9e4ea844099873736fa7886337c" data-rule="0123bdb81e3dbf90afbdbe999afb37a791f7a651a17711a16ba7c32540efc1d4" transform="translate(566 382)">
+      <title>50 · Sensor lag at 2.16 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">50</text>
+    </g><g data-mission="51" data-current="8bc7e86140932778b98bc7a2a9eb1e9c791bc6be2a86575b51e754b3a61c5c4b" data-rule="8ed6008c0b62ced0e66292d8e1537f80f420af1ca4055fac7cc1c1f977eb8204" transform="translate(566 417)">
+      <title>51 · Slick floor at 2.16 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">51</text>
+    </g><g data-mission="52" data-current="5e398c6a289daff4dba5e463ecfb261d68fe790d1f9ed3ecddf018a6dc68bc4c" data-rule="319cbbdbb628dd6e7a1854b3372f769b3e83b874abee5dee68204f1b6246c39a" transform="translate(566 452)">
+      <title>52 · Combined at 2.16 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">52</text>
+    </g><g data-mission="53" data-current="546a82a5e1c0661c8041a1fed641bd81e59f359f92d9f87b2495f79611c17ee5" data-rule="c56784d424e24486bb8c2f37eaea62882eed17f5144c4533bff4dbdbcfefadff" transform="translate(597 347)">
+      <title>53 · Side push at 2.22 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">53</text>
+    </g><g data-mission="54" data-current="c3a782ee4da1c92b518e854614e18abfdfa973cff8ea90ff970f3ef1549e1175" data-rule="80091c68d7a6dbb02c5b3c70222bd7d7bbc373a8aba709bc952bdadfe05dbf4a" transform="translate(597 382)">
+      <title>54 · Sensor lag at 2.22 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">54</text>
+    </g><g data-mission="55" data-current="4414e728641e773a7ff156c840cabc098966d39c68a98ddbf204b3c5c83b8e7b" data-rule="5e2a6391cb253b10621cf11b1d646029b606df1b1aa5bbf831293d0d743b8fab" transform="translate(597 417)">
+      <title>55 · Slick floor at 2.22 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">55</text>
+    </g><g data-mission="56" data-current="226135dfe4a8a3242cd42e051cd0d273e63aadec678185a2b7e0097e7f32c982" data-rule="442336cef15589e05200f1f91d7227ab9ece3a4e39c3baa0de7ccfa1607bcab6" transform="translate(597 452)">
+      <title>56 · Combined at 2.22 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">56</text>
+    </g><g data-mission="57" data-current="f3c56797ed492ca69b55444a11f03b77c606a959be12f79af578cbc2c9ef7ad9" data-rule="f332bd6f523e1dd81b3145f83c08e3b50405fef17ce06f35a4445c8015864167" transform="translate(628 347)">
+      <title>57 · Side push at 2.30 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">57</text>
+    </g><g data-mission="58" data-current="ce9b30203fd882a98473192c3ab1e898de6ca0c33d5364cf095b38b3c9579a7d" data-rule="49fd1162c9e112d59dd6bff427b26574a75dc7dcd75e8706772f4c6f786064d6" transform="translate(628 382)">
+      <title>58 · Sensor lag at 2.30 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">58</text>
+    </g><g data-mission="59" data-current="e539829c35db4bb9fd003bda2ce76e73893fe618304c6c071c9f3d44443d036f" data-rule="24bd36e6458aea412559149cf9d4be8508516a6136de661c0483d9f98c465d0d" transform="translate(628 417)">
+      <title>59 · Slick floor at 2.30 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">59</text>
+    </g><g data-mission="60" data-current="35c5636471125685ad5187695cc12aae4735eb0a579e164363b7e7b216964346" data-rule="7735e309d067463771017ecda19c5afdcd744288cb8b2baf32b5ab8d65dd16f0" transform="translate(628 452)">
+      <title>60 · Combined at 2.30 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">60</text>
+    </g><g data-mission="61" data-current="d8c870232d67dd8c7b00abfa921fa41e45bcc302864d6a74177a9da07614e45c" data-rule="2e4e4527212b0cd3c18ef24df8a0d8883692b0ac2f6f2961c21e674eb40c9c66" transform="translate(659 347)">
+      <title>61 · Side push at 2.34 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">61</text>
+    </g><g data-mission="62" data-current="4eb44ac35dd21f492c8b425f3b59cb586e8c4df9ab2f9661e85d7215be9bbe59" data-rule="d3fb25d0f752a0da5c1579cc9f7ab5a12ca97da921dc760ecd2dc939b5b0cb76" transform="translate(659 382)">
+      <title>62 · Sensor lag at 2.34 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">62</text>
+    </g><g data-mission="63" data-current="7bff385f706219e7793fa1c3627ea1a8ab5a00dd77a6391b455b930754f13536" data-rule="b5855469f672ab2b5c2e4e8f104005fce5f14eccb520f0386477ea3ef9409221" transform="translate(659 417)">
+      <title>63 · Slick floor at 2.34 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">63</text>
+    </g><g data-mission="64" data-current="349e0a7a598d0e634b81c477cedc945315937425aca6d57eee52fe5d5d0dbb2f" data-rule="5906df86b7da28a57e028f52ca25aed1dfb1b113ce5b9a4b205f9372ccffe2c9" transform="translate(659 452)">
+      <title>64 · Combined at 2.34 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">64</text>
+    </g><g data-mission="65" data-current="e807f8b64fd3b9782a4a99ac0a6246bdf06b5f3ca4036356102d5a83a78055f9" data-rule="cfa7e5f407235fc2c6eaefe5994ae197f26a439ae8658e1373b9c1e9be222168" transform="translate(690 347)">
+      <title>65 · Side push at 2.42 s · Lost finish</title>
+      <rect width="28" height="27" fill="#fbe6dc"/>
+      <path d="M6 23h16" stroke="#923217" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#923217">65</text>
+    </g><g data-mission="66" data-current="dfeb3977caeedc5814b7dc0dd6a3f57cf0085fd9d9dc5f2169e7b0c898aea6ee" data-rule="1290d2d0ef1684c73922048500d3907c0430599d7de069860af180531990b552" transform="translate(690 382)">
+      <title>66 · Sensor lag at 2.42 s · Gained finish</title>
+      <rect width="28" height="27" fill="#d3f0e7"/>
+      <path d="M6 4h16" stroke="#00685e" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#00685e">66</text>
+    </g><g data-mission="67" data-current="9cfca59e17727bb44c512019a21e3b4c97a8912035696b1dcd09485007479535" data-rule="7a119d22a30e103317d99b540cbb9a514eb4e50aaa6908d5e0cca32303836fa9" transform="translate(690 417)">
+      <title>67 · Slick floor at 2.42 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">67</text>
+    </g><g data-mission="68" data-current="7a53e491780621a9af4d9eb6dc3c8ed236d3316dde875c480e35e3b19074e94b" data-rule="102c507f95dc45ce817daafa026ccef1d63a281618fd5d1405bfc802c98516ad" transform="translate(690 452)">
+      <title>68 · Combined at 2.42 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">68</text>
+    </g><g data-mission="69" data-current="ff6095ccfa139ce05854207775b8823d527e8dc091f4487c60c15b597fbf3346" data-rule="8cbc7be6223041b43ebe9c41707c9dcc10de14e94e11cf2e14068f38827389eb" transform="translate(721 347)">
+      <title>69 · Side push at 2.50 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">69</text>
+    </g><g data-mission="70" data-current="fdabbde9263e5cef33162de43354f583eec2a921bdc012b39350c2d19ef18492" data-rule="ecbf5ac541c87c3eec3e50fa825c024efe75239b9a79408f8b93ee8cc209583c" transform="translate(721 382)">
+      <title>70 · Sensor lag at 2.50 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">70</text>
+    </g><g data-mission="71" data-current="a5785d75dc6a2b4862d54c9b7f015c7b380bdcce29adcd1198c952638545f9b8" data-rule="1ecdac93d2691bbe11bd1ee4d918fcd9da07e6088b307981c3858c3c60faeb06" transform="translate(721 417)">
+      <title>71 · Slick floor at 2.50 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">71</text>
+    </g><g data-mission="72" data-current="3b406379d044a29ce6841fd68e8ea44ed5e6cfc02b8fa5eadfb85f26e6c6bf0f" data-rule="f103dc2e23a792f6324ce960c69a4ce15ddf9e8b9bec62ea147184990c68eb07" transform="translate(721 452)">
+      <title>72 · Combined at 2.50 s · Lost finish</title>
+      <rect width="28" height="27" fill="#fbe6dc"/>
+      <path d="M6 23h16" stroke="#923217" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#923217">72</text>
+    </g><g data-mission="73" data-current="81cca43870255354da99e00b64e5bd5b92792b8232e9661a9a9cd2eeac18f931" data-rule="66f4694be80ddbed8dc59f2fd915c8ee9a4abf17454cdc33fdb962af21accda8" transform="translate(752 347)">
+      <title>73 · Side push at 2.68 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">73</text>
+    </g><g data-mission="74" data-current="e94c0ac96aa74f9b693499a2966a732ea0e4a8f6c97775254892f60a141ee08c" data-rule="36520b4893fde423a1e5406c11de531869762fcde28f7fd6e65af0789d06f4ff" transform="translate(752 382)">
+      <title>74 · Sensor lag at 2.68 s · Gained finish</title>
+      <rect width="28" height="27" fill="#d3f0e7"/>
+      <path d="M6 4h16" stroke="#00685e" stroke-width="3"/>
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#00685e">74</text>
+    </g><g data-mission="75" data-current="8f6e3752325795edb86355ccefaf0da23a21c4a6cb658b48d36b832c6eacdaaf" data-rule="55a87c3fd451f44ca41cca58c99fdc7baa6f693e8b47a270190da3052bb1dc2b" transform="translate(752 417)">
+      <title>75 · Slick floor at 2.68 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">75</text>
+    </g><g data-mission="76" data-current="e734be2145b2ec297b80ca1dc77096bcfc188d012b214c8c3eff3ff4e041cb23" data-rule="fdc8ccb8d4ae775c79e448b73539eb2009445b47b409afb6f2f9e66e2630cff2" transform="translate(752 452)">
+      <title>76 · Combined at 2.68 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">76</text>
+    </g><g data-mission="77" data-current="ffdffacdc287294f1cf19578dc53450edce81bb32b371948fac142000b5b33d7" data-rule="eb8f9a05968cd70d2f1a107efbde38ac03191ad43fd53f7ac30ea5208fd9df32" transform="translate(783 347)">
+      <title>77 · Side push at 2.78 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">77</text>
+    </g><g data-mission="78" data-current="155bd19856795f853a424f55fba705001c594e1309275aae35a58cd722a05aac" data-rule="69f67865fa80a9951b06fad96c123b61149787303ea82964f6bcb1a2787db459" transform="translate(783 382)">
+      <title>78 · Sensor lag at 2.78 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">78</text>
+    </g><g data-mission="79" data-current="1397f73e44b50350cdde0c72c8699bc3893be08590f6802d8b2834969c02ea4f" data-rule="a7650f385d5f57bd3c7141d2f9d5c8711cc39c4ff939dd8cfcb505f1b9533809" transform="translate(783 417)">
+      <title>79 · Slick floor at 2.78 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">79</text>
+    </g><g data-mission="80" data-current="554928242155030dd894842e1bd46723d0cf2751c3f02bd90c356ea998dfde1e" data-rule="b927ba4d96f201884b3c070f1b7284df010f74feb0ea638b9a61c94304505d9d" transform="translate(783 452)">
+      <title>80 · Combined at 2.78 s · Same finish result</title>
+      <rect width="28" height="27" fill="#edf2f0"/>
+
+      <text x="14" y="18" text-anchor="middle" font-size="13" font-weight="bold" fill="#48585c">80</text>
+    </g>
+  <text x="36" y="503" font-size="15" fill="#48585c">Loss means Current finished and the rule missed. A new fall can also count as a loss.</text>
+  <path d="M36 519H814" stroke="#acbbbc"/>
+  <text x="36" y="545" font-size="16" fill="#172022" font-weight="bold">PAIRED PATHS    /    TOP VIEW</text>
+  <path d="M546 540h36" stroke="#00685e" stroke-width="3" stroke-dasharray="6 4"/><text x="592" y="545" font-size="15" fill="#00685e" font-weight="bold">Current</text>
+  <path d="M693 540h36" stroke="#96540b" stroke-width="3"/><text x="739" y="545" font-size="15" fill="#96540b" font-weight="bold">Rule</text>
+  <g transform="translate(36 556)">
+      <text x="0" y="20" font-size="15" fill="#172022" font-weight="bold">04 · Combined · 1.30 s</text>
+      <text x="378" y="20" font-size="15" fill="#923217" font-weight="bold" text-anchor="end">Lost finish</text>
+      <rect y="32" width="378" height="160" fill="#f3f6f5"/>
+      <rect x="213.17" y="69.97" width="53.37000000000003" height="84.06" fill="#d6e6de" stroke="#879f95"/>
+      <path d="M10 112h358" stroke="#b3bfbe"/>
+      <polyline fill="none" stroke="#00685e" stroke-width="2.5" stroke-dasharray="6 4" points="118.6,112 119.44,112 120.7,111.58 121.33,111.79 123.22,114.94 124.7,113.89 126.8,110.11 129.95,110.11 132.47,113.47 134.36,113.05 136.25,109.27 139.2,109.06 141.93,112.42 143.82,112 146.34,105.49 147.81,101.07 146.97,99.81 145.29,101.07 142.14,104.86 143.61,107.17 149.7,107.17 151.59,108.64 150.75,113.26 151.59,115.57 156.85,114.73 160.21,115.57 159.37,119.99 159.79,121.88 164.41,119.99 168.41,119.57 169.25,123.35 168.62,126.71 170.72,125.87 175.76,123.77 177.44,126.08 177.65,130.7 179.33,130.7 184.8,128.18 187.11,130.07 187.32,135.12 188.58,135.33 193.62,132.38 196.57,133.43 197.2,138.48 198.88,139.53 203.29,136.17 206.65,135.96 207.07,140.16 207.49,142.47 210.64,140.58 215.06,138.69 216.74,141.84 217.58,146.04 219.68,144.78 224.51,141.42 226.62,143.1 227.67,147.72 229.14,147.72 233.97,144.57 236.91,146.04 237.54,150.67"/>
+      <circle cx="237.54" cy="150.67" r="5" fill="#fff" stroke="#00685e" stroke-width="2"/><polyline fill="none" stroke="#96540b" stroke-width="2.5" points="118.6,112 119.23,112 120.7,111.58 121.12,112 122.59,114.73 124.28,112.42 125.96,108.85 128.69,110.11 131,112.84 132.89,111.58 134.78,108.22 137.3,109.48 139.62,112 141.3,109.9 143.19,104.01 142.77,100.23 141.72,98.55 139.41,99.81 135.41,102.54 136.46,104.22 141.51,104.01 143.82,105.07 141.51,108.22 141.09,110.53 145.5,109.9 150.33,109.9 150.33,112.84 148.44,115.99 150.54,115.99 155.8,115.57 156.01,117.88 153.7,122.3 154.33,123.56 159.58,123.77 162.31,125.87 160.63,130.07 160.42,132.17 165.04,132.59 169.25,134.07 167.99,137.43 166.09,140.79 168.62,142.05 174.5,142.68 175.76,144.99 172.61,148.57 172.4,150.46 177.65,151.3 180.8,153.61 178.28,156.97 176.6,159.91 179.54,161.17 185.01,162.01 184.59,164.33 181.43,167.69 181.64,168.53 187.11,169.58 189.63,171.26 187.11,174.62 184.8,177.14 187.32,177.99 192.57,178.62"/>
+      <circle cx="192.57" cy="178.62" r="3.5" fill="#96540b" stroke="#96540b" stroke-width="2"/>
+      <text x="0" y="216" font-size="14" fill="#172022">Current finished · Rule short</text>
+    </g><g transform="translate(436 556)">
+      <text x="0" y="20" font-size="15" fill="#172022" font-weight="bold">08 · Combined · 1.36 s</text>
+      <text x="378" y="20" font-size="15" fill="#00685e" font-weight="bold" text-anchor="end">Gained finish</text>
+      <rect y="32" width="378" height="160" fill="#f3f6f5"/>
+      <rect x="213.17" y="69.97" width="53.37000000000003" height="84.06" fill="#d6e6de" stroke="#879f95"/>
+      <path d="M10 112h358" stroke="#b3bfbe"/>
+      <polyline fill="none" stroke="#00685e" stroke-width="2.5" stroke-dasharray="6 4" points="118.6,112 119.44,112 120.7,111.58 121.33,111.79 123.22,114.94 124.7,113.89 126.8,110.11 129.95,110.11 132.47,113.47 134.36,113.05 136.25,109.27 139.2,109.06 141.93,112.42 143.82,112 145.71,107.59 146.76,103.59 145.71,102.12 143.19,103.38 141.09,106.33 144.66,107.38 149.49,106.33 150.75,107.38 148.65,111.37 149.28,113.26 153.91,112 157.9,112 157.9,115.57 157.06,119.14 159.58,118.93 164.83,117.88 165.88,120.83 165.04,125.45 166.51,126.08 172.4,124.61 175.34,125.87 174.29,130.07 174.92,132.17 180.17,131.12 183.96,131.54 183.54,135.33 182.91,138.06 185.85,137.43 190.89,136.59 191.73,139.53 190.68,143.94 192.57,144.78 198.04,143.73 199.09,146.25 198.04,151.09 199.09,152.35 204.55,150.88 207.49,151.93 206.65,156.55 206.86,159.28 210.64,158.23 215.06,158.44 215.06,162.22 215.06,166.01 218.21,165.8 223.25,165.38 223.46,168.74"/>
+      <circle cx="223.46" cy="168.74" r="5" fill="#fff" stroke="#00685e" stroke-width="2"/><polyline fill="none" stroke="#96540b" stroke-width="2.5" points="118.6,112 119.23,112 120.7,111.58 121.12,112 122.59,114.73 124.28,112.42 125.96,108.85 128.69,110.11 131,112.84 132.89,111.58 134.78,108.22 137.3,109.48 139.62,112 141.3,109.9 143.19,106.33 144.24,103.59 142.35,103.59 140.04,106.12 142.14,108.01 146.97,105.49 149.49,106.12 149.49,110.32 150.54,111.79 155.38,109.27 158.95,108.64 159.79,112.63 160.21,115.15 163.15,113.47 167.78,111.58 169.04,114.73 169.67,118.51 171.77,117.04 176.18,114.1 177.65,116.62 178.28,120.41 180.38,119.14 184.8,115.78 186.69,117.67 187.53,122.51 188.79,122.72 192.99,118.72 195.93,118.93 196.78,123.77 197.83,125.03 201.61,121.88 205.18,120.2 206.44,123.77 207.7,126.71 210.64,124.4 214.85,121.46 216.95,124.19 217.37,128.18 218.84,127.76 223.04,123.98 225.57,124.4 226.2,129.23 227.25,130.91 231.24,127.55 233.97,126.92 234.81,131.33 236.49,133.22"/>
+      <circle cx="236.49" cy="133.22" r="3.5" fill="#96540b" stroke="#96540b" stroke-width="2"/>
+      <text x="0" y="216" font-size="14" fill="#172022">Current off course · Rule finished</text>
+    </g>
+  <text x="36" y="802" font-size="15" fill="#48585c">Finish in the shaded zone at 6 s · At least 45 cm forward, under 20 cm off center and no fall.</text>
+  <path d="M36 818H814" stroke="#acbbbc"/>
+  <text x="36" y="845" font-size="16" fill="#172022" font-weight="bold">SEPARATE CHECKS    /    EXCLUDED FROM FLEET TOTALS</text>
+  <text x="36" y="873" font-size="15" fill="#48585c" font-weight="bold">Your walk</text><text x="182" y="873" font-size="15" fill="#172022">Slick floor · Current fell at 4.30 s · Rule finished</text>
+  <text x="36" y="899" font-size="15" fill="#48585c" font-weight="bold">Five examples</text><text x="182" y="899" font-size="15" fill="#172022">Current 3/5 · Rule 3/5</text>
+  <path d="M36 916H814" stroke="#acbbbc"/>
+  <text x="36" y="945" font-size="16" fill="#172022" font-weight="bold">NEXT TEST</text>
+  <text x="36" y="972" font-size="16" fill="#172022">Combined · 5 flagged. Inspect mission 04 before changing one gain.</text>
+  <text x="36" y="998" font-size="15" fill="#48585c">A single lost finish or new fall blocks advancement. The published release study stays separate.</text>
+  <path d="M36 1015H814" stroke="#acbbbc"/>
+  <g><title>IMU v1 · Exact gains 1 / 0.25 / 0.12</title>
+  <text x="36" y="1044" font-size="15" fill="#172022" font-weight="bold">IMU v1 · Bias 1 · Tilt 0.25 · Gyro 0.12 · Frozen VelStand</text></g>
+  <text x="36" y="1071" font-size="13" fill="#48585c">Model SHA-256 · 17d4031d369e9229d914780ab100ab58bc169d36b5f1bb0569c0198e0bb73f0f</text>
+  <path d="M36 1102H814" stroke="#acbbbc"/>
+  <text x="36" y="1124" font-size="13" fill="#48585c" font-weight="bold">AFTERMATH    /    MICRODUCK    /    DEVELOPMENT ONLY</text>
+  <text x="814" y="1124" font-size="13" fill="#48585c" font-weight="bold" text-anchor="end">01 / 01</text>
+</svg>

@@ -1,0 +1,87 @@
+dialog:has(#decisionSheet) { --section: 'Release review'; width: min(740px, 96vw); }
+dialog #openDecision {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  text-align: left;
+  padding: 9px 12px;
+  background: var(--instrument);
+  color: var(--teal);
+  border-left: 2px solid var(--teal);
+}
+dialog #openDecision:hover { background: var(--wash); }
+#decisionSheet #backStudies { color: var(--teal); padding-left: 0; margin-bottom: 10px; }
+#decisionSheet :is(h2,h3) { margin: 10px 0 6px; }
+#decisionSheet p { margin: 6px 0 16px; }
+#decisionSheet h2:focus { outline: none; }
+#decisionSheet strong, #decisionSheet .failed { color: var(--alert); }
+#decisionSheet .met { color: var(--teal); }
+#pairedFinishes {
+  margin: 16px 0 22px;
+  padding: clamp(10px,2vw,22px);
+  background: var(--instrument);
+  border-block: 1px solid var(--line);
+  font-variant-numeric: tabular-nums;
+}
+#pairedFinishes figcaption, #pairedFinishes label, #studyCounts dd {
+  font: 500 12px/1.44 var(--mono);
+  color: var(--muted);
+}
+#pairedFinishes h3 { font-size: clamp(18px, 3vw, 24px); font-weight: 620; }
+#finishMarks { margin: 18px 0 12px; }
+#finishMarks > div, #finishScale {
+  display: grid; grid-template-columns: 7ch minmax(0,1fr) 5ch; align-items: center;
+  gap: 9px; margin-bottom: 6px; font: 550 13px var(--mono);
+}
+#finishMarks span { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 2px; }
+#finishMarks i {
+  display: grid; place-items: center; height: 24px;
+  font: 650 clamp(10px,2.5vw,17px)/1 var(--sans);
+  background: #29524e; color: var(--ink);
+}
+#finishMarks i.missed { color: var(--alert); background: #593829; }
+#finishMarks i[data-selected] { outline: 2px solid var(--gold); outline-offset: -1px; }
+#pairedFinishes label, #studyCounts > div { display: flex; justify-content: space-between; gap: 6px; }
+/* Align the 16px thumb centers to the first and last cells, including the 2px gaps. */
+#finishScale { margin: 0; }
+#finishScale > div { grid-column: 2; min-width: 0; }
+#pairedFinishes input {
+  appearance: none;
+  display: block;
+  padding: 0;
+  border: none;
+  --inset: calc((100% + 2px) / var(--pairs) / 2 - 9px);
+  margin: 0 0 0 var(--inset);
+  width: calc(100% - 2 * var(--inset));
+  height: 44px;
+  background: linear-gradient(var(--muted),var(--muted)) center / calc(100% - 16px) 2px no-repeat;
+  cursor: ew-resize;
+}
+#finishTime::-webkit-slider-thumb {
+  appearance: none; width: 16px; height: 22px; background: var(--gold); border-radius: 2px;
+}
+#finishTime::-moz-range-thumb {
+  width: 16px; height: 22px; background: var(--gold); border: 0; border-radius: 2px;
+}
+#pairedFinishes output { display: block; line-height: 1.5; margin: 0 0 12px; }
+#decisionSheet #inspectLoss { width: 100%; background: var(--gold); color: var(--field); }
+#decisionSheet #inspectLoss:hover { background: #ffde81; }
+#studyCounts { margin: 0; }
+#studyCounts > div { padding-block: 10px; border-top: 1px solid var(--line); }
+#studyCounts dd { margin: 0; color: var(--ink); font-size: 14px; }
+#decisionSheet details { margin-bottom: 24px; }
+#decisionSheet ul { padding: 0; list-style: none; }
+#decisionSheet li { margin-bottom: 8px; }
+#decisionSheet li b { display: inline-block; min-width: 5ch; font: 600 13px var(--mono); }
+#decisionSheet #exportDecision { border: 1px solid var(--line); color: var(--teal); }
+@media (max-width:420px) {
+  #finishMarks > div, #finishScale { font-size: 11px; gap: 6px; }
+  #pairedFinishes label { font-size: 11px; }
+}
+
+/* The named lost trial remains the primary action. Release review is a
+   second route to the matched study, even after the slider moves. */
+dialog .studyActions #openDecision { width: auto; flex-wrap: wrap; gap: 4px 8px; }
+dialog .studyActions #openDecision span { color: var(--muted); font-size: 13px; }

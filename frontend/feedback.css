@@ -1,0 +1,525 @@
+dialog:has(#feedback) {
+  width: min(97%, 1300px);
+  max-height: 94dvh;
+  padding: clamp(12px, 2vw, 26px);
+  border-radius: 12px;
+}
+#feedback {
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+#feedback .feedbackHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+#feedback .feedbackActions { margin-left: auto; }
+#feedback #feedbackReturn { color: var(--teal); }
+#feedbackOrigin { color: var(--ink); }
+.feedbackPanel dl .otherWalk { margin-top: 6px; color: #efebe0; font-family: var(--sans); font-size: 14px; }
+#feedback h2 { margin-block: 3px; font-size: clamp(22px, 2.3vw, 32px); }
+#feedback > p { margin-block: 4px 8px; font-size: 14px; }
+#feedback :is(button,select) {
+  border: 1px solid #8da39a;
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 7px;
+  padding: 5px 12px;
+  min-height: 44px;
+  max-width: 100%;
+}
+#feedback button:enabled:hover { background: var(--wash); }
+#feedback .feedbackBar, #feedback .feedbackActions, #feedback .feedbackChanges > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+#feedback .feedbackBar {
+  margin-block: 10px 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.feedbackBar label { display: flex; gap: 8px; align-items: center; }
+#feedbackWalk { width: min(24vw, 280px); }
+.feedbackBar > div {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+#feedbackTime {
+  display: inline-block;
+  text-align: center;
+  min-width: 8ch;
+  color: var(--ink);
+  font: 650 15px var(--mono);
+}
+.feedbackPanel {
+  border-radius: 9px;
+  background: #1b1a16;
+  padding: 0 16px 8px;
+  color: #efebe0;
+  --trace: #ffcb30;
+}
+.feedbackPanel dl {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-bottom: 1px solid #49473e;
+}
+.feedbackPanel dl div { padding: 14px 4px; }
+.feedbackPanel dt {
+  color: #d5cebe;
+  font-size: 14px;
+  font-weight: 600;
+}
+.feedbackPanel dd {
+  margin: 0;
+  color: #c2bcac;
+  font: 470 12px/1.4 var(--mono);
+}
+.feedbackPanel dd[id] {
+  margin-block: 3px 5px;
+  color: #efebe0;
+  font: 560 clamp(20px, 2.5vw, 28px)/1.3 var(--mono);
+  letter-spacing: -.035em;
+}
+#feedbackApplied { color: #5fd4c4; }
+#feedbackAngle { color: #ffcb30; }
+.feedbackLegend {
+  display: flex;
+  gap: 6px 18px;
+  flex-wrap: wrap;
+  padding: 12px 0;
+  font-size: 13px;
+}
+.feedbackLegend span:last-child {
+  margin-left: auto;
+  font: 450 12px var(--mono);
+  color: #c2bcac;
+}
+.feedbackLegend .targetKey::before, .feedbackLegend .targetKey + span::before {
+  content: '';
+  display: inline-block;
+  margin-right: 6px;
+  width: 20px;
+  border-top: 2px solid #ffcb30;
+  vertical-align: middle;
+}
+.feedbackLegend span.targetKey::before {
+  border-top: 2px dashed #5fd4c4;
+}
+.feedbackPanel .chart { height: 173px; }
+#feedbackTick { top: 0; height: 100%; }
+#feedbackTick::-webkit-slider-thumb { height: 100%; }
+#feedbackTick::-moz-range-thumb { height: 100%; }
+#feedbackTick:focus-visible { outline-color: #83cbff; }
+.feedbackPanel .chart text { font: 450 12px var(--mono); fill: #c2bcac; }
+.feedbackPanel .chart .annotation { font-family: var(--sans); fill: #ffab7d; }
+.feedbackPanel .chart .onset { stroke: #ffab7d; }
+.feedbackPanel .chart .grid { stroke: #57544c; stroke-dasharray: 1 4; }
+.feedbackPanel .chart .cursor line { stroke: #efebe0; }
+.feedbackPanel .chart .cursor circle { fill: #1b1a16; }
+.feedbackPanel .chart .appliedLine {
+  stroke: #5fd4c4;
+  fill: none;
+  stroke-dasharray: 6 3;
+  stroke-width: 1.75;
+}
+.feedbackPanel .chart .appliedDot { stroke: #5fd4c4; }
+#feedback #feedbackFollow {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+#feedback #feedbackFollow:enabled:hover { background: var(--teal); }
+#feedbackNote { margin-top: 12px; font-weight: 600; color: var(--ink); }
+.feedbackChanges {
+  margin-top: 16px;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+#feedback .feedbackChanges p { margin-block: 6px; }
+#feedback .feedbackChanges [aria-current] { background: var(--gold); }
+#feedback details, #feedback .feedbackChanges p:last-child { font-size: 14px; }
+#feedback summary { color: var(--teal); }
+@media (max-width: 720px) {
+  .feedbackPanel dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .feedbackPanel dl div { padding: 8px 2px; }
+  .feedbackPanel dd[id] { margin-block: 0; }
+  #feedback .feedbackBar { margin-top: 8px; }
+  .feedbackBar > div { margin-inline: auto; }
+}
+@media (max-width: 530px) {
+  #feedback { font-size: 14px; }
+  .feedbackPanel { padding-inline: 8px; }
+  .feedbackPanel dt, .feedbackLegend { font-size: 12px; }
+  .feedbackLegend { gap: 4px 12px; }
+  .feedbackLegend span:last-child { margin-left: 0; }
+  #feedback :is(button,select) { padding-inline: 6px; font-size: 13px; }
+  #feedback .feedbackBar { gap: 8px; }
+  #feedback .feedbackBar label { display: block; flex: 1 1 40%; }
+  .feedbackBar select { display: block; width: 100%; }
+  #feedbackWalk { width: 100%; }
+  #feedback .feedbackActions { width: 100%; }
+  #feedback .feedbackActions button { flex: 1 1 76px; }
+  #feedback :is(#feedbackPlay, #feedbackFollow, #feedbackLast) { flex-grow: 1; }
+  #feedback .feedbackBar > div { gap: 8px; }
+  #feedback .feedbackChanges button { flex: 1 1 70px; }
+}
+@media (forced-colors: active) {
+  .feedbackPanel .chart .appliedLine, .feedbackPanel .chart .appliedDot { stroke: CanvasText; }
+}
+
+/* MotionSim's signal path, scaled to one measured joint. The miniature
+   traces are registered to the same cursor as the large tracking plot. */
+#feedback > p:first-of-type { margin: 4px 0 8px; }
+/* Give the queue hand-off a persistent text equivalent and a local marker.
+   Keyboard focus stays on the action that advanced time. */
+dialog #feedback #feedbackLast,
+dialog #feedback #feedbackLast:enabled:hover {
+  color: var(--field);
+  border-color: var(--gold);
+  background: var(--gold);
+}
+#feedback #feedbackLast:focus-visible { outline-color: var(--field); }
+#feedback #feedbackFollow:disabled { background: var(--wash); color: var(--muted); opacity: 1; }
+#feedback .feedbackHead #feedbackAt[aria-current] { border-color: var(--teal); color: var(--teal); }
+dialog #feedback .feedbackHead #feedbackAt[aria-current]:hover { background: var(--instrument); }
+#feedback .feedbackHead #feedbackAt[aria-current]:focus-visible { outline-color: #a8eaff; }
+#feedback [data-change][aria-current] { box-shadow: inset 0 -3px currentColor; }
+#feedback [data-received] #feedbackApplied::after { content: ' ✓'; }
+#feedback .feedbackPanel dl div[data-received] { box-shadow: inset 0 -3px var(--teal); }
+/* Let users select readings and notes. Only the labelled heading acts as a
+   stage selector, with a separate outline for keyboard focus. */
+#feedback .feedbackPanel {padding:0 12px 6px}
+#feedback .feedbackPanel dl {
+  border: none;
+  gap:20px;
+  padding-top:10px;
+}
+#feedback .feedbackPanel dl div {
+  position:relative;
+  padding:0 9px 6px;
+  border:1px solid var(--rail);
+  display:flex;
+  flex-direction:column;
+}
+#feedback .feedbackPanel dl div:has([aria-pressed=true]) {
+  border-color:var(--teal);
+  background:var(--paper);
+}
+
+#feedback .feedbackPanel dl div:not(:last-child)::after {
+  position:absolute;
+  content:'→';
+  top:50%;
+  right:-21px;
+  width:20px;
+  transform:translateY(-50%);
+  text-align:center;
+  color:var(--teal)
+}
+#feedback button.probeKey {
+  background:none;
+  border:0;
+  color:var(--ink);
+  width:100%;
+  min-height:44px;
+  display:flex;
+  align-items:center;
+  gap:6px;
+  padding:0;
+  font:650 14px/1.15 var(--sans);
+  text-align:left
+}
+#feedback button.probeKey[aria-pressed=true]::after {content:"✓"; margin-left:auto}
+#feedback button.probeKey[aria-pressed=true] {color:var(--teal)}
+dialog #feedback button.probeKey:enabled:hover { background:var(--wash); }
+#feedback button.probeKey:focus-visible { outline-offset: 1px; outline-color: #a8eaff; }
+.probeKey svg {flex:none;width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.6}
+#feedback .feedbackPanel dt span {font:500 12px var(--sans);color:var(--muted)}
+#feedback .feedbackPanel dd[id] {margin:1px 0 2px;font-size:22px}
+#feedback .feedbackPanel dd:last-child {margin-top:auto;padding-top:4px}
+#feedback .otherWalk {font:500 12px/1.25 var(--sans);margin-block:3px}
+#feedback .loopTrace {display:block;width:100%;height:24px;fill:none;stroke:var(--muted);stroke-width:1.25}
+#feedback .loopTrace * {vector-effect: non-scaling-stroke}
+#feedback .loopTrace path {stroke:var(--ink);stroke-width:2}
+#feedback .feedbackPanel dl div:nth-child(3) polyline {stroke:var(--teal)}
+#feedback .feedbackPanel dl div:nth-child(4) polyline {stroke:var(--gold)}
+#feedback .loopReturn {
+  color:var(--teal);
+  font-size:12px;
+  line-height:1.2;
+  display:flex;
+  align-items:end;
+  gap:7px;
+  text-align:center;
+  justify-content:center
+}
+#feedback .loopReturn::before,
+#feedback .loopReturn::after {
+  content:'';
+  flex:1;
+  margin-bottom:.5em;
+  height:.9em;
+  border-bottom:1px solid var(--rail)
+}
+#feedback .loopReturn::before {
+  content:'↑';
+  margin-left:11%;
+  line-height:.5;
+  text-indent:-.42em;
+  text-align:left;
+  border-left:1px solid var(--rail)
+}
+#feedback .loopReturn::after {margin-right:11%;border-right:1px solid var(--rail)}
+#loopProbe {
+  margin-top:6px;
+  display:grid;
+  align-items:center;
+  grid-template-columns:78px minmax(0,1fr);
+  gap:16px;
+  padding-block:4px 6px;
+  border-bottom:1px solid var(--line);
+}
+#probeTitle {font:650 15px/1.3 var(--sans);color:var(--ink)}
+#feedback .probeReadout {display:grid;gap:4px}
+@media (min-width: 1020px) {
+  #feedback .probeReadout {grid-template-columns: 1fr 1fr; column-gap:24px; align-items:center}
+  #loopProbe .probeChain {grid-column:2;grid-row:1/3}
+  #feedback #loopProbe #probeExplanation {margin:0;min-height:2.6em}
+}
+#loopProbe .servoShaft svg {display:block;width:100%;stroke:var(--muted);fill:var(--instrument)}
+#loopProbe .shaftTarget {stroke:var(--teal);stroke-dasharray:5 2;stroke-width:3}
+#loopProbe .shaftAngle {stroke:var(--gold);stroke-width:4}
+#loopProbe .probeChain {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+#loopProbe .probeChain div {position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:3px}
+#loopProbe[data-stage=Angle] .probeChain div:not(:last-child)::after {
+  content:'→';position:absolute;right:-12px;top:20%;color:var(--teal)
+}
+#loopProbe span {font:500 13px/1.15 var(--sans);color:var(--muted)}
+#loopProbe b {font:600 clamp(14px,1.6vw,20px)/1.25 var(--mono);color:var(--ink)}
+#loopProbe[data-stage=Angle] .probeChain div:nth-child(2) b {color:var(--teal)}
+#loopProbe[data-stage=Angle] .probeChain div:nth-child(3) b {color:var(--gold)}
+#feedback #probeExplanation {font-size:13px;line-height:1.3;color:var(--muted);margin:5px 0 0}
+#feedback .feedbackLegend {padding-block:7px}
+#feedback #feedbackAll {margin-top:3px}
+#feedback #feedbackGap {white-space:nowrap}
+#feedback summary {cursor:pointer;min-height:44px;padding-block:12px}
+
+/* A motor's signed bar has a fixed zero and torque cap across all
+   joints and recordings. Do not auto-range small corrections. */
+.motorBank {margin-top:10px}
+.motorBank > div:first-child {display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 10px;justify-content:space-between;font-size:14px}
+.motorBank > div:first-child span {font:500 12px var(--mono);color:var(--muted)}
+#feedback .motorMeters {display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:8px;margin-top:8px}
+#feedback .motorMeters button {
+  font:550 12px/1.15 var(--mono);color:var(--muted);border:1px solid transparent;
+  padding:3px 0;background:var(--instrument)
+}
+#feedback .motorMeters button:is(:hover,:focus-visible) {background:var(--wash)}
+#feedback .motorMeters button[aria-pressed=true] {color:var(--gold);border-color:currentColor}
+#feedback .motorMeters button span {position:relative;display:block;width:100%;height:32px;margin-bottom:3px}
+#feedback .motorMeters button span::after {content:'';position:absolute;left:0;top:50%;width:100%;border-top:1px solid var(--rail)}
+#feedback .motorMeters i {position:absolute;left:25%;width:50%;background:var(--teal)}
+#feedback .motorMeters [data-limited] i {background:var(--alert)}
+@media (max-width:720px){
+  #feedback .feedbackPanel dl {gap:8px 16px;padding-top:8px}
+  #feedback .feedbackPanel dl div {padding:0 6px 4px}
+  #feedback .feedbackPanel dl div:nth-child(2)::after {display:none}
+  #feedback .feedbackPanel dl div:nth-child(odd)::after {right:-19px}
+  #feedback .loopTrace {height:18px}
+  #feedback .loopReturn {margin-top:6px}
+  #feedback .loopReturn::before,#feedback .loopReturn::after {display:none}
+  #feedback .loopReturn::before {display:block;content:'↶';border:none;margin:0;text-indent:0;flex:none;line-height:1}
+  #feedback .feedbackPanel dd[id] {font-size:18px}
+  #feedback .motorMeters {grid-template-columns:repeat(7,minmax(0,1fr))}
+  #loopProbe {grid-template-columns:54px 1fr;gap:8px}
+  #loopProbe .probeChain {gap:8px}
+  #loopProbe[data-stage=Angle] .probeChain div::after {display:none}
+}
+@media (max-width:540px) {
+  #feedback .feedbackPanel {padding-inline:6px}
+  #feedback button.probeKey {font-size:13px;gap:4px;min-height:44px}
+  #feedback .probeKey svg {width:16px;height:16px}
+  #loopProbe .probeReadout {display:contents}
+  #loopProbe {grid-template-columns:46px minmax(0,1fr)}
+  #loopProbe .servoShaft {grid-column:1;grid-row:1/3}
+  #feedback #probeExplanation {grid-column:1/-1;margin:0}
+  #loopProbe .probeChain {grid-template-columns:1fr 1.25fr 1fr}
+  #loopProbe span, #loopProbe b {font-size:12px}
+}
+@media (max-width:400px) {
+  #loopProbe .probeChain {grid-column:1/-1;grid-row:2}
+  #loopProbe .servoShaft {grid-column:1;grid-row:1}
+  #feedback .motorMeters {grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+#feedback .loopJoints {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+#feedback .loopJoints button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  justify-content: space-between;
+  font-size: 14px;
+  text-align: left;
+  border-color: var(--line);
+}
+#feedback .loopJoints b { font: 560 13px var(--mono); }
+#feedback .loopJoints i {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  background: var(--teal);
+  height: 3px;
+}
+#feedback .loopJoints [aria-pressed=true] {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+#feedback .loopJoints [aria-pressed=true] span::before { content: "✓ "; }
+#feedback .loopJoints [aria-pressed=true] i { background: var(--gold); }
+@media (max-width: 490px) {
+  #feedback .loopJoints button { display: grid; gap: 2px; font-size: 13px; }
+}
+@media (forced-colors: active) {
+  #feedback .loopTrace polyline, #feedback .loopTrace path { stroke: CanvasText; }
+}
+
+#feedbackWindow {
+  font: 520 12px/1.4 var(--mono);
+  color: var(--muted);
+  margin-left: auto;
+}
+#feedbackWindow:empty {
+  display: none;
+}
+@media (max-width: 720px) {
+  #feedbackWindow {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* The optional static response curve uses angle error instead of time. */
+.servoLab {
+  position: relative;
+  border-bottom: 1px solid var(--line);
+}
+#feedback .servoLab details { border-top: 0; }
+#feedback .servoLab summary { padding-right: 184px; }
+#servoCount { font: 500 13px/1.3 var(--sans); color: var(--muted); }
+#feedback #servoPeak {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 0 4px;
+  border: none;
+  font: 600 13px/1.2 var(--mono);
+  color: var(--ink);
+  background: transparent;
+}
+#feedback #servoPeak:is(:hover,:focus-visible) { color: var(--teal); background: var(--wash); }
+.servoMath {
+  display: grid;
+  grid-template-columns: minmax(230px, 36%) 1fr;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 10px;
+}
+.servoMath svg { display: block; width: 100%; max-width: 320px; margin: auto; }
+.servoMath text { font: 500 12px var(--mono); fill: var(--muted); }
+.servoMath path { stroke-width: 2.5px; fill: none; }
+.servoMath .servoGrid { stroke: var(--rail); stroke-width: 1px; }
+.servoSlope { stroke: var(--teal); }
+.servoCaps { stroke: var(--alert); }
+.servoDot { fill: var(--gold); stroke: var(--instrument); stroke-width: 2px; }
+#feedback .servoMath p { font-size: 13px; line-height: 1.35; margin: 4px 0 0; color: var(--muted); }
+@media (max-width: 650px) {
+  .servoMath { grid-template-columns: 1fr; gap: 8px; }
+  #feedback .servoLab summary { padding-right: 166px; }
+  #servoCount { display: block; }
+}
+@media (max-width: 370px) {
+  #feedback .servoLab { padding-top: 44px; }
+  #feedback .servoLab summary { padding-right: 0; }
+  #feedback #servoPeak { width: 100%; text-align: left; padding: 0; }
+  #servoCount { display: inline; }
+}
+@media (forced-colors: active) {
+  .servoMath text, .servoDot { fill: CanvasText; }
+  .servoMath path { stroke: CanvasText; }
+  .servoMath .servoCaps { stroke-dasharray: 6 3; }
+}
+
+/* Same time and transport as the loop. The selected trace owns the
+   main plot, with a simultaneous overview of all driven hinges. */
+dialog:has(#feedback[data-motors]) { --section: 'Motor graphs'; }
+dialog #feedback #feedbackView { color: var(--teal); }
+#feedback[data-motors] .feedbackPanel > :is(dl, .loopReturn, #loopProbe),
+#feedback:not([data-motors]) .feedbackLegend b { display: none; }
+#feedback[data-motors] .feedbackLegend { align-content: center; }
+#feedback[data-motors] .feedbackLegend b { font: 600 14px var(--mono); color: var(--gold); }
+#feedback[data-motors] .targetKey b { color: var(--teal); }
+#feedback[data-motors] .chart svg { position: absolute; inset: 0; }
+#feedback[data-motors] .chart { height: clamp(225px, 35dvh, 360px); }
+#motorBank:not([hidden]) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px 8px;
+  padding-top: 8px;
+}
+#motorBank::before {
+  content: 'Actual angles · Each trace has its own scale';
+  grid-column: 1/-1;
+  color: var(--muted);
+  font-size: 13px;
+}
+dialog #feedback #motorBank button {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  text-align: left;
+  min-width: 0;
+  padding: 4px 7px;
+  border: 1px solid transparent;
+  border-bottom-color: var(--line);
+  background: transparent;
+  font: 550 13px/1.2 var(--sans);
+  color: var(--ink);
+}
+dialog #feedback #motorBank button:hover { background: var(--wash); }
+dialog #feedback #motorBank button[aria-pressed=true] {
+  border-color: var(--gold);
+  background: var(--wash);
+  color: var(--gold);
+}
+#motorBank b { font: 540 13px var(--mono); }
+#motorBank svg { grid-column: 1/-1; width: 100%; height: clamp(24px, 3dvh, 42px); }
+#motorBank :is(polyline,path) { fill: none; stroke: currentColor; stroke-width: 1.3; vector-effect: non-scaling-stroke; }
+#motorBank path { stroke: var(--teal); }
+@media (min-width: 960px) {
+  #feedback[data-motors] .feedbackPanel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) clamp(368px, 32vw, 430px);
+    grid-template-rows: auto 1fr;
+    column-gap: 18px;
+    min-height: clamp(390px, calc(100dvh - 335px), 640px);
+  }
+  #feedback[data-motors] #motorBank { grid-area: 1/2/3/3; grid-template-rows: auto repeat(7, 1fr); }
+  #feedback[data-motors] .chart { height: 100%; min-height: 310px; min-width: 0; }
+  #feedback[data-motors] #feedbackPlotTitle { width: 100%; font-size: 16px; }
+}
+@media (max-width: 380px) {
+  #feedback #motorBank button span { grid-column: 1/-1; }
+}
+
+#feedback #feedbackTracePlay { min-height: 44px; color: var(--teal); background: var(--wash); }

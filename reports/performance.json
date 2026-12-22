@@ -1,0 +1,177 @@
+{
+  "command": "node --expose-gc experiments/benchmark.js",
+  "platform": {
+    "node": "v22.22.0",
+    "os": "linux",
+    "arch": "x64",
+    "cpu": "13th Gen Intel(R) Core(TM) i7-1365U"
+  },
+  "model": {
+    "engine": "3.5.1",
+    "mujocoSHA256": "ca22a3c3338c13bcfdbf8d9d19ebe698ac9bcab51af7cbab3d9cf57636998ea1",
+    "policySHA256": "ce894d30b3343036d499bfac1102bdaa58d59a21c1b58401ecb70fb6a2f63e0a",
+    "robotRevision": "1e79c29c97d8b38aee9eefde77a545860ba7658e"
+  },
+  "protocol": {
+    "order": [
+      "clean",
+      "push",
+      "delay",
+      "slip",
+      "combined"
+    ],
+    "warmupRounds": 1,
+    "measuredRounds": 5,
+    "onsetTick": 100,
+    "hz": 50,
+    "controlTicksPerEpisode": 300,
+    "scope": "Node wall time with a single warmed simulator, baseline policy and default disturbances. No rendering, browser, IPC or training.",
+    "intervals": "Control spans consecutive mj_forward returns, including sensing, recording, inference, physics, timer probes and scheduled yields. Physics sums four mj_step calls and one mj_forward per control.",
+    "episode": "Includes reset, validation and SHA-256. Forced GC runs outside timing after each round. Quantiles use nearest rank.",
+    "memory": "Bytes after GC. The process retains timing samples. Counters overlap. WASM reports linear memory capacity from the qpos view. Short run, no leak guarantee.",
+    "outcomes": "Each measured trace must match the corresponding warmup digest. Repetitions measure runtime variability only. Cost uses wall time for all five scenarios per completed walk."
+  },
+  "initMs": 7451.2765,
+  "timingsMs": {
+    "inference": {
+      "n": 7500,
+      "p50": 0.6757,
+      "p95": 1.0549,
+      "p99": 3.6028,
+      "max": 9.165,
+      "budget": 10,
+      "atOrAboveBudget": 0
+    },
+    "physics": {
+      "n": 7500,
+      "p50": 2.7066,
+      "p95": 5.9915,
+      "p99": 10.1691,
+      "max": 27.8046
+    },
+    "control": {
+      "n": 7500,
+      "p50": 4.2803,
+      "p95": 9.3656,
+      "p99": 14.868,
+      "max": 29.9217,
+      "budget": 20,
+      "atOrAboveBudget": 23
+    },
+    "episode": {
+      "n": 25,
+      "p50": 1515.8944,
+      "p95": 1905.9318,
+      "p99": 1912.3698,
+      "max": 1912.3698
+    },
+    "controlByScenario": {
+      "clean": {
+        "n": 1500,
+        "p50": 4.0938,
+        "p95": 8.3539,
+        "p99": 12.5668,
+        "max": 26.2892,
+        "budget": 20,
+        "atOrAboveBudget": 3
+      },
+      "push": {
+        "n": 1500,
+        "p50": 4.3108,
+        "p95": 8.7494,
+        "p99": 14.5705,
+        "max": 22.4658,
+        "budget": 20,
+        "atOrAboveBudget": 2
+      },
+      "delay": {
+        "n": 1500,
+        "p50": 4.3429,
+        "p95": 8.964,
+        "p99": 14.1,
+        "max": 24.2704,
+        "budget": 20,
+        "atOrAboveBudget": 3
+      },
+      "slip": {
+        "n": 1500,
+        "p50": 4.2448,
+        "p95": 10.8647,
+        "p99": 17.6422,
+        "max": 29.9217,
+        "budget": 20,
+        "atOrAboveBudget": 11
+      },
+      "combined": {
+        "n": 1500,
+        "p50": 4.3868,
+        "p95": 9.1509,
+        "p99": 14.9457,
+        "max": 24.6891,
+        "budget": 20,
+        "atOrAboveBudget": 4
+      }
+    }
+  },
+  "realtimeFactor": 4.0468,
+  "measuredEpisodes": 25,
+  "completed": 5,
+  "wallMsPerCompletion": 7413.3555,
+  "matchedTraceHashes": {
+    "clean": "d81e2f6074d2c65c3c125516f15a572d32befe070b834ebd5333265cc26f0cd0",
+    "push": "c458aaefb1ca2de91086a7fab5263c6243a91962df8f13e37f0d29f1727f6cbd",
+    "delay": "0b80ee47d7c68ec67351c9fe820c65d45403bba69b06597e38bece4bb78d5113",
+    "slip": "040f393ea1d4187b31b22be0907f236ed5857e197b5a0d4ce2c1417713f9da78",
+    "combined": "d351db82d132560fb0d81ccb4909b24c84ce8602c29f95f1c2fcd7177869ff2c"
+  },
+  "memory": [
+    {
+      "measuredEpisodes": 0,
+      "heapUsed": 10000040,
+      "rss": 839188480,
+      "external": 35445060,
+      "arrayBuffers": 31049260,
+      "wasmBytes": 539820032
+    },
+    {
+      "measuredEpisodes": 5,
+      "heapUsed": 10094408,
+      "rss": 813461504,
+      "external": 37685982,
+      "arrayBuffers": 31049260,
+      "wasmBytes": 539820032
+    },
+    {
+      "measuredEpisodes": 10,
+      "heapUsed": 9233048,
+      "rss": 794370048,
+      "external": 35439099,
+      "arrayBuffers": 31049260,
+      "wasmBytes": 539820032
+    },
+    {
+      "measuredEpisodes": 15,
+      "heapUsed": 9069592,
+      "rss": 783941632,
+      "external": 35449971,
+      "arrayBuffers": 33299682,
+      "wasmBytes": 539820032
+    },
+    {
+      "measuredEpisodes": 20,
+      "heapUsed": 9280240,
+      "rss": 785547264,
+      "external": 35438739,
+      "arrayBuffers": 31049260,
+      "wasmBytes": 539820032
+    },
+    {
+      "measuredEpisodes": 25,
+      "heapUsed": 9289624,
+      "rss": 790753280,
+      "external": 35449611,
+      "arrayBuffers": 31049260,
+      "wasmBytes": 539820032
+    }
+  ]
+}
