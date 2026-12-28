@@ -1,12 +1,12 @@
 # Aftermath
 
-### Know which robots get worse before you ship the update.
+### See how a controller update affects the routes your robots already run.
 
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-**Aftermath is an open-source reliability lab for robot fleets: break a walking robot in simulation, trace the failure back to a motor command, train a fix, and decide whether the update is ready to roll out.**
+**Aftermath is an open-source simulator for testing robot controllers. You can reproduce a fall, trace it back to a motor command and test a fix across a simulated fleet.**
 
-It is for robotics engineers who have to reproduce a failure, and for the product owners who decide which change earns a wider test. Both work from the same replay. A simulator shows one run and a benchmark gives one score. Aftermath runs the new controller and the old one from the same start, every time, so you see what the average hides: **the robots that got worse.**
+Aftermath runs each walk twice, once with each controller, from the same starting position and with the same disturbances. You can compare the replays to see where the update helped and which routes the robot could no longer finish.
 
 It runs in your browser, on your own machine, with [Pollen Robotics' Microduck](https://github.com/pollen-robotics/microduck) and [MuJoCo](https://github.com/google-deepmind/mujoco). There is no account, and nothing here drives hardware.
 
@@ -16,11 +16,11 @@ It runs in your browser, on your own machine, with [Pollen Robotics' Microduck](
 
 [Run it](#run-it) · [Ask it a question](#ask-it-a-question) · [How it works](#how-it-works) · [Results](#results) · [Lab guide](LAB.md)
 
-## Six more finishes. We kept the old controller.
+## Why we kept the original controller
 
-We trained an update to the walking controller and ran both on the same 80 disturbed walks. The current controller finished 41. The update finished 47.
+We tested both controllers on the same 80 walks with disturbances. The robot completed 41 walks with the original controller and 47 with the update.
 
-**On the total, you ship it.** Pair the walks and the decision changes:
+We also checked which walks the robot completed with each controller.
 
 | On the same 80 starts | Walks |
 | --- | ---: |
@@ -29,13 +29,13 @@ We trained an update to the walking controller and ran both on the same 80 distu
 | Only the current controller finished | 7 |
 | Neither finished | 26 |
 
-The update rescued 13 walks and lost seven the robot used to finish. If one of those seven is the route you run every morning, six more finishes somewhere else don't help you.
+The update helped the robot complete 13 walks it had previously failed. But it also caused the robot to fail **seven walks it used to complete**. Under our rollout rule, a single new failure is enough to stop the test.
 
-The rollout rehearsal catches it early. The first four missions pass. At 20 missions the update leads, 11 finishes to 7, and then you reach mission 08. Both robots stay upright. The current controller ends 19.4 cm off the centerline and the update ends 22.4 cm off. The limit is 20. **Three centimeters stopped the rollout.**
+The first four missions passed. By the end of the 20-mission test, the update led 11 to 7, but it had failed mission 08. The robot stayed upright with both controllers. It finished 19.4 cm from the centerline with the original controller and 22.4 cm away with the update, outside the 20 cm limit.
 
 ![Mission control after 20 simulated missions. The update gained five walks and lost one. The highlighted loss is in the combined disturbance row.](docs/images/rollout.png)
 
-That is what Aftermath is for. A score tells you how many robots finished. A release decision needs to know which ones. ([Read the decision](docs/decision.md))
+We stopped the rollout at 20 missions because of that failure. [Read the decision](docs/decision.md).
 
 ## Run it
 
@@ -54,11 +54,11 @@ The first setup downloads the robot model and the simulator and checks each file
 
 ### Your first five minutes
 
-1. **Break it.** Choose **Slick floor**. The robot falls in one press.
-2. **Ask why.** Choose **Compare walks**. The same walk runs again with normal grip. Stop at the first moment the two differ.
-3. **Try a fix.** Choose **Can it finish?** A rule that slows the robot as it tilts runs on the same walk. The robot stays up and finishes.
-4. **Ask if the fix lasts.** Test that rule on the development fleet. It gains six finishes and loses nine. Keep the current controller.
-5. **Rehearse the release.** Open **New experiment → Fleet test**. Replay four missions, then 16 more, and open mission 08.
+1. Try to throw the robot off course. Choose a disturbance such as **Slick floor** and watch where the robot loses its footing and falls.
+2. Select **Compare walks** to replay the route with normal grip. Pause when the walks start to differ and compare the motor commands to see how the controller responded to the slip.
+3. Select **Can it finish?** to test a rule that slows the robot down as it tilts. With this rule, the robot completes the walk on the slippery floor.
+4. Test the rule across the development fleet. The robot now completes six walks it previously failed, but fails nine it used to complete.
+5. To review the controller update from the 80-walk experiment, open **New experiment → Fleet test**. Replay four missions, then 16 more, and open mission 08.
 
 ### Check the decision without the simulator
 
@@ -90,11 +90,11 @@ Each part of the lab answers one question a team asks before a release.
 
 - **A failure you can explain.** One timeline from the fall back to the disturbance, the sensor reading, the request and the motor that followed it.
 - **An explanation you can test.** Change one thing and run the scene again. Take the pushes out of a four-condition walk and the robot still falls, 320 milliseconds later. Removing them bought time. It didn't solve the problem.
-- **The regressions an average hides.** Every result is a pair on the same start. Under combined disturbances both controllers finished 19 of 20, and they missed different walks.
+- **Side-by-side comparisons.** Under combined disturbances, both controllers completed 19 of 20 walks, but each failed a different walk.
 - **A release rule you can rehearse.** Four missions, then 20, then 80. A new fall or one lost finish sends the fleet back to the current controller.
 - **Failures that stay fixed.** Any pair saves as a file of about 1 KB that reruns the case and checks the outcome. Keep it as a regression test.
 - **A view of where to invest.** What a miss costs, and whether more grip, fresher sensor readings or more training is the better buy.
-- **Two depths.** A plain verdict first. The pair, the signals and the score behind it are one press away.
+- **Replay details.** Start with the test result, then open the paired runs to inspect the signals and scores.
 
 ## How it works
 
@@ -115,13 +115,13 @@ One simulation carries a question from a single step to a fleet decision.
 
 **The update that did not ship.** 47 finishes against 41 on 80 paired walks, a gain of 7.5 points. It gained 13 walks and lost seven, so the current controller stays.
 
-**A route controller that earned its next run.** On a factory route with a timed side push, the starting settings docked on 15 of 20 starts. The trained settings docked on 20 of 20 and lost none. All 40 repeats matched.
+**Docking after a side push.** On a factory route with a timed side push, the starting settings docked on 15 of 20 starts. The trained settings docked on 20 of 20 and lost none. All 40 repeats matched.
 
-**A faster controller, held.** Retrained under sensor lag, the controller was quicker on two deliveries and entered a restricted zone on the third. The saved controller stays.
+**Sensor lag.** Retrained under sensor lag, the controller was quicker on two deliveries and entered a restricted zone on the third. We kept the previous controller.
 
 **More training did not buy more deliveries.** Five rounds saved 0.19 seconds over three on the example route. On a separate 25-case screen both finished 17 deliveries, and the five-round winner entered a restricted zone that the shorter searches avoided. The next week goes to floors and sensor delays.
 
-**A fix that saved one walk and lost the fleet.** The slow-down rule that rescued the slick-floor walk gained six finishes and lost nine across the development fleet.
+**Slowing down on slippery floors.** The slow-down rule that rescued the slick-floor walk gained six finishes and lost nine across the development fleet.
 
 **Evidence that reproduces.** 180 of 180 unchanged replays matched. Four of four saved incidents rerun from reset. None of 365 unsupported diagnostic suggestions was accepted.
 
@@ -144,7 +144,7 @@ Aftermath is early and exploratory. Every result is from simulation, on one smal
 
 ## Why we built it
 
-Robots are leaving the lab faster than the ways we have to judge them. A learned controller arrives with a score, and a score cannot tell you which robot got worse.
+When we tested a new controller, we wanted to know whether the robot could still complete the routes it already handled reliably. The overall completion rate couldn’t tell us that.
 
 Aftermath started with a question about AI that explains video: what if you could test the explanation by running the scene again? In simulation you can. Start from the same instant, change one thing, and the explanation holds or it doesn't. Once that works for one fall, it works for a fleet, and the release decision can rest on evidence anyone on the team can replay.
 
