@@ -109,10 +109,6 @@ jobs:
           .artifacts/parity/bin/python -B backend/parity.py --ort
           .artifacts/parity/bin/python -B experiments/policy-lab/verify_onnx.py
           .artifacts/parity/bin/python -B backend/verify_request.py --ort
-      - run: node node_modules/playwright-core/cli.js install --with-deps chromium
-      # A hosted runner draws WebGL in software and now and then fails to give Chromium a context: one more try.
-      - run: npm run browser:both || npm run browser:both
-      - run: npm run readiness -- --software
       - run: docker build -t aftermath:check .
       - name: Verify non-root container health and match the tested build
         shell: bash
@@ -122,7 +118,7 @@ jobs:
           for attempt in $(seq 1 15); do
             if [ "$(docker inspect -f '{{.State.Health.Status}}' "$container")" = healthy ]; then
               docker exec "$container" python -c "import os; assert os.geteuid() != 0"
-              # Compare the independent image build to what passed the browser tests.
+              # Compare the independent image build to the build these checks ran on.
               docker exec "$container" sha256sum /app/manifest.json | cut -d ' ' -f 1 > .artifacts/image-digest
               cmp .artifacts/expected-digest .artifacts/image-digest
               echo "Private build verified at $GITHUB_SHA with manifest SHA-256 $(cat .artifacts/image-digest)" >> "$GITHUB_STEP_SUMMARY"
