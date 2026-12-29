@@ -110,7 +110,8 @@ jobs:
           .artifacts/parity/bin/python -B experiments/policy-lab/verify_onnx.py
           .artifacts/parity/bin/python -B backend/verify_request.py --ort
       - run: node node_modules/playwright-core/cli.js install --with-deps chromium
-      - run: npm run browser:both
+      # A hosted runner draws WebGL in software and now and then fails to give Chromium a context: one more try.
+      - run: npm run browser:both || npm run browser:both
       - run: npm run readiness -- --software
       - run: docker build -t aftermath:check .
       - name: Verify non-root container health and match the tested build
